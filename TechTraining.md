@@ -1,6 +1,6 @@
 ---
 title: Tech Training
-subtitle: "A Directory of 1,167 Free Video and Audio Presentations Teaching Topics on Technology and Access"
+subtitle: "A Directory of 1,237 Free Video and Audio Presentations Teaching Topics on Technology and Access"
 description: "A free directory of audio and video presentations for learning about technology and accessibility, each linking straight to the recording."
 author: "Jamal Mazrui"
 lang: en-US
@@ -12,7 +12,7 @@ license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 Tech Training is a free directory of audiovisual presentations for learning about technology and accessibility. Some people prefer to learn technology from demonstrations, webinars, podcasts, and other audio or video presentations rather than from electronic text alone; that preference inspired this project. Extensive collaboration between **Jamal Mazrui and ChatGPT** was used to search public sources, review and organize candidates, remove duplicates and material that was mainly promotional or noninstructional, and assemble the strongest results into one directory.
 
-The current release, dated 12 October 2026, contains **1167 unique presentations in 20 topic categories**. A presentation title links directly to the audio or video file, or to the actual free public presentation on a media host such as YouTube; none required a sign-in when the directory was assembled. Entries with a known year are from 2016 or later. For 151 entries the year could not be confirmed, and their titles say "Year unknown" in its place.
+The current release, dated 17 December 2026, contains **1237 unique presentations in 20 topic categories**. A presentation title links directly to the audio or video file, or to the actual free public presentation on a media host such as YouTube; none required a sign-in when the directory was assembled. Entries with a known year are from 2016 or later. For 151 entries the year could not be confirmed, and their titles say "Year unknown" in its place.
 
 The directory also comes as TechTraining, a database included with [DbDo](https://github.com/JamalMazrui/DbDo), a free database program designed for screen reader users. There, one key plays a presentation, several can be marked and played as a list, and the presentations can be sorted by length or filtered by topic.
 
@@ -38,7 +38,7 @@ In this directory, a **source** is the person, organization, project, or publish
 - Jonathan Mosen (16)
 - Microsoft (57)
 - Minnesota STAR Program (2)
-- National Federation of the Blind (8)
+- National Federation of the Blind (78)
 - National Library Service for the Blind and Print Disabled (30)
 - U.S. General Services Administration (61)
 - University of Washington (12)
@@ -55,26 +55,26 @@ The purpose of Tech Training is to make useful technology and accessibility inst
 ## Table of Contents
 
 - [By the Numbers](#by-the-numbers)
-- [Accessible Documents and PDFs (190)](#accessible-documents-and-pdfs)
-- [AI and Visual Assistance (13)](#ai-and-visual-assistance)
-- [Android and ChromeOS (10)](#android-and-chromeos)
+- [Accessible Documents and PDFs (191)](#accessible-documents-and-pdfs)
+- [AI and Visual Assistance (26)](#ai-and-visual-assistance)
+- [Android and ChromeOS (11)](#android-and-chromeos)
 - [Apple Watch, TV, HomePod, and AirPods (39)](#apple-watch-tv-homepod-and-airpods)
-- [Assistive Technology Devices (18)](#assistive-technology-devices)
-- [Audio, Music, and Recording (70)](#audio-music-and-recording)
-- [Braille, Reading, and OCR (49)](#braille-reading-and-ocr)
-- [Gaming Accessibility (34)](#gaming-accessibility)
-- [iPhone and iPad: Apps and Everyday Tasks (256)](#iphone-and-ipad-apps-and-everyday-tasks)
-- [iPhone and iPad: VoiceOver and System Features (82)](#iphone-and-ipad-voiceover-and-system-features)
+- [Assistive Technology Devices (19)](#assistive-technology-devices)
+- [Audio, Music, and Recording (77)](#audio-music-and-recording)
+- [Braille, Reading, and OCR (59)](#braille-reading-and-ocr)
+- [Gaming Accessibility (35)](#gaming-accessibility)
+- [iPhone and iPad: Apps and Everyday Tasks (257)](#iphone-and-ipad-apps-and-everyday-tasks)
+- [iPhone and iPad: VoiceOver and System Features (85)](#iphone-and-ipad-voiceover-and-system-features)
 - [Mac Accessibility (33)](#mac-accessibility)
 - [Microsoft Office: Excel and Other Office Apps (24)](#microsoft-office-excel-and-other-office-apps)
-- [Microsoft Office: PowerPoint (34)](#microsoft-office-powerpoint)
-- [Microsoft Office: Word (32)](#microsoft-office-word)
-- [Navigation and Transportation (25)](#navigation-and-transportation)
-- [Screen Readers and Magnification (116)](#screen-readers-and-magnification)
-- [Smart Home and Consumer Technology (13)](#smart-home-and-consumer-technology)
-- [Technology Basics and Productivity (6)](#technology-basics-and-productivity)
-- [Web Accessibility and Development (53)](#web-accessibility-and-development)
-- [Miscellaneous (70)](#miscellaneous)
+- [Microsoft Office: PowerPoint (35)](#microsoft-office-powerpoint)
+- [Microsoft Office: Word (33)](#microsoft-office-word)
+- [Navigation and Transportation (29)](#navigation-and-transportation)
+- [Screen Readers and Magnification (120)](#screen-readers-and-magnification)
+- [Smart Home and Consumer Technology (18)](#smart-home-and-consumer-technology)
+- [Technology Basics and Productivity (16)](#technology-basics-and-productivity)
+- [Web Accessibility and Development (57)](#web-accessibility-and-development)
+- [Miscellaneous (73)](#miscellaneous)
 
 - [Appendix A: Presentations by Year](#appendix-a-presentations-by-year)
 - [Appendix B: Presentations by Source](#appendix-b-presentations-by-source)
@@ -84,11 +84,11 @@ The purpose of Tech Training is to make useful technology and accessibility inst
 
 ## By the Numbers {#by-the-numbers}
 
-- 1,167 presentations; the largest category is iPhone and iPad: Apps and Everyday Tasks, with 256 (22%).
-- Of the 750 with a known length, half run 12 minutes or less.
+- 1,237 presentations; the largest category is iPhone and iPad: Apps and Everyday Tasks, with 257 (21%).
+- Of the 820 with a known length, half run 14 minutes or less.
 - The largest source is AppleVis, with 383 presentations.
 
-## Accessible Documents and PDFs (190) {#accessible-documents-and-pdfs}
+## Accessible Documents and PDFs (191) {#accessible-documents-and-pdfs}
 
 Training on creating, remediating, testing, and using accessible PDFs and other digital documents.
 
@@ -510,29 +510,35 @@ Training on creating, remediating, testing, and using accessible PDFs and other 
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-ensure-your-pdf-is-tagged-section-508-for-pdf/)
 
-### [How to Fix 'Document Language Metadata Primary Sub Tag Unknown Error' in PAC 2024 (2024)](https://www.youtube.com/watch?v=L3bo23SqA9A) {#presentation-how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024-2024}
-
-**Description:** Fix the "Document Language Metadata Primary Sub Tag is Unknown" error in PAC 2024 by correctly setting the ISO language code in a PDF.
-
-**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024/)
-
 ### [How to Fix "Link Annotation Not Nested" Error for WCAG Compliance (2024)](https://www.youtube.com/watch?v=7ZpJ6reYnpg) {#presentation-how-to-fix-link-annotation-not-nested-error-for-wcag-compliance-2024}
 
 **Description:** Explains how to fix "Link Annotation Not Nested" error for WCAG compliance and enhance document accessibility in our latest tutorial.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-link-annotation-not-nested-error-for-wcag-compliance/)
 
-### [How to Fix Missing Alternative Descriptions for Annotations in PDFs \| PAC 2024 (2024)](https://www.youtube.com/watch?v=LGao76vILAs) {#presentation-how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024-2024}
-
-**Description:** Explains how to fix the 'missing alternative descriptions for annotations' error found in the PAC 2024 tool for PDFs.
-
-**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024/)
-
 ### [How to Fix "Path Object Not Tagged" Error \| PAC 2024 (2024)](https://www.youtube.com/watch?v=bHC5xHugajk) {#presentation-how-to-fix-path-object-not-tagged-error-pac-2024-2024}
 
 **Description:** Explains how to Fix "Path Object Not Tagged" Error in the PAC 2024 Tool to achieve PDF UA and WCAG compliance.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-path-object-not-tagged-error-pac-2024/)
+
+### [How to Fix "Text Objects Not Tagged" Error in PDFs \| PAC 2024 (2024)](https://www.youtube.com/watch?v=Tp3Eqm8HIYw) {#presentation-how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024-2024}
+
+**Description:** This guide shows two methods of how to Fix "Text Objects Not Tagged" Error in PDFs, found in the PAC 2024 Tool.
+
+**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024/)
+
+### [How to Fix 'Document Language Metadata Primary Sub Tag Unknown Error' in PAC 2024 (2024)](https://www.youtube.com/watch?v=L3bo23SqA9A) {#presentation-how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024-2024}
+
+**Description:** Fix the "Document Language Metadata Primary Sub Tag is Unknown" error in PAC 2024 by correctly setting the ISO language code in a PDF.
+
+**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024/)
+
+### [How to Fix Missing Alternative Descriptions for Annotations in PDFs \| PAC 2024 (2024)](https://www.youtube.com/watch?v=LGao76vILAs) {#presentation-how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024-2024}
+
+**Description:** Explains how to fix the 'missing alternative descriptions for annotations' error found in the PAC 2024 tool for PDFs.
+
+**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024/)
 
 ### [How to Fix Poorly Scanned PDFs Using ABBYY FineReader OCR Editor (2025)](https://www.youtube.com/watch?v=hrZZEdA0kbI) {#presentation-how-to-fix-poorly-scanned-pdfs-using-abbyy-finereader-ocr-editor-2025}
 
@@ -545,12 +551,6 @@ Training on creating, remediating, testing, and using accessible PDFs and other 
 **Description:** Explains how to fix the "table header cell has no associated subcells" error in the PAC 2024 tool in both Adobe Acrobat and Microsoft Word.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-table-header-cell-issues-in-pdfs-pac-2024-tool/)
-
-### [How to Fix "Text Objects Not Tagged" Error in PDFs \| PAC 2024 (2024)](https://www.youtube.com/watch?v=Tp3Eqm8HIYw) {#presentation-how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024-2024}
-
-**Description:** This guide shows two methods of how to Fix "Text Objects Not Tagged" Error in PDFs, found in the PAC 2024 Tool.
-
-**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024/)
 
 ### [How to Fix the Focus Order Error in the PAC 2024 Tool (2024)](https://www.youtube.com/watch?v=kcehdpaMt1w) {#presentation-how-to-fix-the-focus-order-error-in-the-pac-2024-tool-2024}
 
@@ -938,15 +938,15 @@ Training on creating, remediating, testing, and using accessible PDFs and other 
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-use-style-elements-like-headings-in-a-hierarchical-manner-section-508-for-word/)
 
-### [How to Use the AI Assistant in Adobe Acrobat Pro DC (2025)](https://www.youtube.com/watch?v=58Q1y2A2mqE) {#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2025}
-
-**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2/)
-
 ### [How to Use the AI Assistant in Adobe Acrobat Pro DC (2024)](https://www.youtube.com/watch?v=CnArkbTqwTg) {#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2024}
 
 **Description:** Exploring the features, navigation, and the power of Adobe Acrobat's AI Assistant for document accessibility.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc/)
+
+### [How to Use the AI Assistant in Adobe Acrobat Pro DC (2025)](https://www.youtube.com/watch?v=58Q1y2A2mqE) {#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2025}
+
+**Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2/)
 
 ### [How to Use the AI Assistant in Foxit PDF Editor (2024)](https://www.youtube.com/watch?v=w9k4v9wSeI8) {#presentation-how-to-use-the-ai-assistant-in-foxit-pdf-editor-2024}
 
@@ -1144,6 +1144,18 @@ Training on creating, remediating, testing, and using accessible PDFs and other 
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/scan-and-ocr-a-pdf-in-adobe-acrobat-pro-dc/)
 
+### [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13) (2025)](https://pinecast.com/listen/d17fc548-5a7d-4c4a-823e-0d8a4ce9de47.mp3?source=rss&ext=asset.mp3) {#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025}
+
+**Description:** Explains when automatic document remediation such as Scribe for Documents is the right tool, and how to call ChatGPT by phone.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/d17fc548/scribe-for-documents-and-when-automated-remediation-is-the-right-answer-inaccessibility-limiting-our-tech-choices-and-making-a-phone-call-to-chatgpt)
+
 ### [Set up an Accessible Word Template for EASY Conversion to PDF (2025)](https://www.youtube.com/watch?v=S0vBKOIJm3U) {#presentation-set-up-an-accessible-word-template-for-easy-conversion-to-pdf-2025}
 
 **Description:** Create accessible Microsoft Word templates with headings, placeholders, and form fields ready for seamless PDF export.
@@ -1276,9 +1288,35 @@ Training on creating, remediating, testing, and using accessible PDFs and other 
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/widget-annotation-not-nested-inside-a-form-structure-element-pac-2021-error-pdf-ua-compliance/)
 
-## AI and Visual Assistance (13) {#ai-and-visual-assistance}
+## AI and Visual Assistance (26) {#ai-and-visual-assistance}
 
 Training on artificial intelligence and visual-assistance tools that help people with disabilities access information and complete tasks.
+
+### [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16) (2025)](https://pinecast.com/listen/fff5c313-dc37-4a02-a6ac-6d70d7f76c7c.mp3?source=rss&ext=asset.mp3) {#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025}
+
+**Description:** Highlights from NFB's boutique on writing prompts that get useful, accurate answers from AI tools.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/fff5c313/ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want)
+
+### [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102) (2026)](https://pinecast.com/listen/d6fa9fae-f7a6-4eec-9ba7-6359789256e2.mp3?source=rss&ext=asset.mp3) {#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026}
+
+**Description:** A panel of blind developers describe building their own apps with AI coding tools such as Claude Code and Codex.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/d6fa9fae/ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/ai-assisted-coding-or-vibe-coding-blindness)
 
 ### [Aira Goes Live! Instant Access to Information Demonstrated in Jacksonville Florida (2017)](http://traffic.libsyn.com/blindabilities/AiraTV.mp3) {#presentation-aira-goes-live-instant-access-to-information-demonstrated-in-jacksonville-florida-2017}
 
@@ -1296,6 +1334,18 @@ Training on artificial intelligence and visual-assistance tools that help people
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=3854)
 
+### [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](https://pinecast.com/listen/acae0d2f-f641-4564-8ef8-28f330e907c6.mp3?source=rss&ext=asset.mp3) {#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024}
+
+**Description:** Introduces Envision's Ally assistant and walks through using the Thunderbird email client with a screen reader.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/acae0d2f/ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-social-media-products)
+
 ### [AppleVis Extra #112: Stephen Lovely on Rethinking Visual Accessibility with Vision AI Assistant (2025)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast1698_0.mp3) {#presentation-applevis-extra-112-stephen-lovely-on-rethinking-visual-accessibility-with-vision-ai-assistant-2025}
 
 **Description:** Dave Nason and Thomas Domville talk with Stephen Lovely, blind since birth, who built Vision AI Assistant, a web app that lets users explore photos by touch, get brief live camera descriptions, track objects, and read signs and books. He explains why he chose a progressive web app over a native app, how he builds it by describing features in plain language on the Base44 platform, and how he handles privacy and running costs. A transcript is on the source page.
@@ -1309,6 +1359,32 @@ Training on artificial intelligence and visual-assistance tools that help people
 **Length:** 15 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=9534)
+
+### [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89) (2026)](https://pinecast.com/listen/a1e6bb69-5fec-4ac0-8321-1ee376545258.mp3?source=rss&ext=asset.mp3) {#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026}
+
+**Description:** Concludes the convention AI seminar with AI note taking and visual interpretation.
+
+**Length:** 1 hour 3 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/a1e6bb69/concluding-our-ai-seminar-and-we-take-you-to-the-technology-vendor-showcase)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/concluding-our-ai-seminar-and-we-take-you)
+
+### [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20) (2025)](https://pinecast.com/listen/2210a62f-40ca-4ac3-89a9-0b56ea3bf351.mp3?source=rss&ext=asset.mp3) {#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025}
+
+**Description:** Looks at the Echo Vision smart glasses from Agiga, choosing an accessible television, and tools for transcribing audio.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/2210a62f/echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions)
 
 ### [Enhancing Accessibility with AI: a Tutorial on Otter AI and GPT-4 Integration (2023)](https://www.youtube.com/watch?v=1tCjdiTx2_w) {#presentation-enhancing-accessibility-with-ai-a-tutorial-on-otter-ai-and-gpt-4-integration-2023}
 
@@ -1358,6 +1434,68 @@ Training on artificial intelligence and visual-assistance tools that help people
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/how-to-use-zooms-built-in-ai-and-collaboration-tools/)
 
+### [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39) (2025)](https://pinecast.com/listen/babb7381-9096-49a0-870c-0b510b4c1ba7.mp3?source=rss&ext=asset.mp3) {#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025}
+
+**Description:** Surveys recent AI innovations for blind users and shows how to adjust JAWS and system volume without leaving JAWS.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/babb7381/innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws)
+
+### [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74) (2026)](https://pinecast.com/listen/5d247d51-3545-4fe8-8ead-23096383c4bc.mp3?source=rss&ext=asset.mp3) {#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026}
+
+**Description:** Compares smartphone apps that describe what the camera sees, including Seeing AI, Be My Eyes, Gemini, ChatGPT, ScribeMe, Ally, Envision and Aira.
+
+**Length:** 1 hour 14 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/5d247d51/a-look-at-some-smartphone-visual-interpretation-apps)
+
+### [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68) (2026)](https://pinecast.com/listen/d4078482-5464-4db8-8e6d-0790f82d9a2e.mp3?source=rss&ext=asset.mp3) {#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026}
+
+**Description:** Demonstrates Omni Describer, which uses AI to add audio description to a video you choose.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/d4078482/machine-driven-custom-audio-description-with-omni-describer-and-listener-feedback-on-a-range-of-topics)
+
+### [More from Our AI Seminar (Access On Episode 88) (2026)](https://pinecast.com/listen/66110f0e-8c60-4408-bd18-f5255c872a32.mp3?source=rss&ext=asset.mp3) {#presentation-more-from-our-ai-seminar-access-on-episode-88-2026}
+
+**Description:** More highlights from NFB's 2026 convention seminar on what is new in artificial intelligence.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/66110f0e/more-from-our-ai-seminar)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/more-our-ai-seminar)
+
+### [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21) (2025)](https://pinecast.com/listen/e4b94071-acf4-4e40-a9a2-76c2ee9332f3.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025}
+
+**Description:** Gives more practical tips on AI tools, shows Innosearch's phone service, and compares Netflix's accessibility across devices.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/e4b94071/more-on-using-ai-tools-innosearch-is-a-phone-call-away-and-netflix-on-various-devices)
+
 ### [Tek Talk Welcomes Our Audience to Discuss AI and the Blindness Community (2025)](https://www.accessibleworld.org/podcast-download/10342/tek-talk-welcomes-our-audience-to-discuss-ai-and-the-blindness-community-08-04-2025.mp3?ref=download) {#presentation-tek-talk-welcomes-our-audience-to-discuss-ai-and-the-blindness-community-2025}
 
 **Description:** Artificial Intelligence is everywhere-and it's transforming the way we live, work, and communicate. People around the world are using AI in countless ways, and the blindness community is no exception. More and more organizations are hosting webinars and seminars exploring what AI can do and how it can enhance accessibility.
@@ -1376,7 +1514,43 @@ Training on artificial intelligence and visual-assistance tools that help people
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/transcribe-a-video-with-otter-ai/)
 
-## Android and ChromeOS (10) {#android-and-chromeos}
+### [Using AI to Improve Productivity on the Job (Access On Episode 63) (2026)](https://pinecast.com/listen/fc57fccc-f105-4af1-8b12-474b4ece214f.mp3?source=rss&ext=asset.mp3) {#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026}
+
+**Description:** Highlights of NFB's webinar on using AI tools to work more productively as a blind employee.
+
+**Length:** 1 hour 16 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/fc57fccc/using-ai-to-improve-productivity-on-the-job)
+
+### [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](https://pinecast.com/listen/3e6c83a6-ee48-4d1f-903e-da4ce2fc859b.mp3?source=rss&ext=asset.mp3) {#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024}
+
+**Description:** The first episode introduces NFB's technology podcast and shows how AI assistants can explain and troubleshoot the technology a blind person uses.
+
+**Length:** 1 hour 9 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/3e6c83a6/welcome-to-access-on-and-ai-to-help-you-use-your-technology)
+
+### [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](https://pinecast.com/listen/745eea9f-ecba-4ff6-bc51-8da6f27db3c2.mp3?source=rss&ext=asset.mp3) {#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025}
+
+**Description:** Discusses the limits of AI description and shows how to use Aira and Be My Eyes from a Windows computer.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/745eea9f/when-ai-isn-t-the-right-tool-aira-and-be-my-eyes-on-your-pc-and-more-ray-ban-meta-smart-glasses-feedback)
+
+## Android and ChromeOS (11) {#android-and-chromeos}
 
 Training on accessibility features, assistive technologies, apps, and tasks on Android and ChromeOS devices.
 
@@ -1399,6 +1573,18 @@ Training on accessibility features, assistive technologies, apps, and tasks on A
 **Series:** Many Faces of BARD
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/many-faces-of-bard/)
+
+### [Comparing Apples and Androids (Access On Episode 37) (2025)](https://pinecast.com/listen/c32b77d2-9459-4bbf-9809-96369512e9f2:d8554be7-7250-4358-89a1-c1452deeb214.mp3?source=rss&ext=asset.mp3) {#presentation-comparing-apples-and-androids-access-on-episode-37-2025}
+
+**Description:** Highlights of NFB's presentation comparing iPhone and Android for blind users, feature by feature.
+
+**Length:** 1 hour 5 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/c32b77d2/comparing-apples-and-androids)
 
 ### [Exploring Technology: Get the Most Out of Your Android Devices (Year unknown)](https://www.youtube.com/watch?v=PMh1jfEG_PQ) {#presentation-exploring-technology-get-the-most-out-of-your-android-devices-year-unknown}
 
@@ -1760,7 +1946,7 @@ Training on accessibility features and accessible use of Apple Watch, Apple TV, 
 
 **Source:** [AppleVis](https://applevis.com/podcasts/walkthrough-sleep-cycle-alarm-clock-ios)
 
-## Assistive Technology Devices (18) {#assistive-technology-devices}
+## Assistive Technology Devices (19) {#assistive-technology-devices}
 
 Training on specialized assistive technology hardware and software that supports access, communication, independence, or productivity.
 
@@ -1793,6 +1979,20 @@ Training on specialized assistive technology hardware and software that supports
 **Series:** Many Faces of BARD
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/many-faces-of-bard/)
+
+### [BlindShell Classic 3 Review (Access On Episode 103) (2026)](https://pinecast.com/listen/ea63b0de-fc4a-4d4d-926b-9fc9e36ff9e9.mp3?source=rss&ext=asset.mp3) {#presentation-blindshell-classic-3-review-access-on-episode-103-2026}
+
+**Description:** Reviews the BlindShell Classic 3, a phone with buttons designed for blind users.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/ea63b0de/blindshell-classic-3-and-listener-feedback)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/blindshell-classic-3-and-listener-feedback)
 
 ### [The Future of Accessibility: Tools for Success in Education and Beyond: Insights from Jesse Anderson (2024)](https://traffic.libsyn.com/secure/blindabilities/SSBJesseAnderson24.mp3) {#presentation-the-future-of-accessibility-tools-for-success-in-education-and-beyond-insights-from-jesse-anderson-2024}
 
@@ -1904,7 +2104,7 @@ Training on specialized assistive technology hardware and software that supports
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/many-faces-of-bard/)
 
-## Audio, Music, and Recording (70) {#audio-music-and-recording}
+## Audio, Music, and Recording (77) {#audio-music-and-recording}
 
 Training on accessible audio, music, recording, podcasting, multimedia, captioning, and related production tools and techniques.
 
@@ -1923,6 +2123,18 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Series:** The Blind Podmaker
 
 **Source:** [The Blind Podmaker](https://the-blind-podmaker.pinecast.co/)
+
+### [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70) (2026)](https://pinecast.com/listen/594a4958-5f25-41fc-81b2-852690de79d4.mp3?source=rss&ext=asset.mp3) {#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026}
+
+**Description:** Introduces an accessible web-based tool for students to create podcasts, and discusses concerns with the new Outlook.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/594a4958/brava-shuts-down-an-accessible-web-based-podcast-creation-tools-for-students-and-ongoing-concerns-with-the-new-outlook)
 
 ### [AmadeusPro: Part 4 -- the Process of Creating a Podcast (2016)](http://traffic.libsyn.com/blindabilities/BlindAbilitiesPresents_Part_4_-_The_Process_Of_Creating_A_Podcast.mp3) {#presentation-amadeuspro-part-4-the-process-of-creating-a-podcast-2016}
 
@@ -1995,6 +2207,18 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Source:** [AT3 Center](https://at3center.net/webinars/)
 
 - [Handout (PDF)](https://at3center.net/wp-content/uploads/webinars/j-brandt-at3-captioning-video-meetings-and-trainings.pdf)
+
+### [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35) (2025)](https://pinecast.com/listen/35b6aeff-e1d1-4564-b29e-a3f2bc6b1257.mp3?source=rss&ext=asset.mp3) {#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025}
+
+**Description:** Concludes the series on creating podcasts as a blind person, and explains Gmail's unsend feature.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/35b6aeff/concluding-our-series-on-creating-podcasts-issues-with-whatsapp-a-visit-to-the-tech-vendors-showcase-and-the-unsend-feature-in-gmail)
 
 ### [Discover D312U Microphone Headset Demonstration (Episode 9) (2021)](https://pinecast.com/listen/cd0ff725-e267-4005-a6ce-45f5cae69bad.mp3?source=rss&ext=asset.mp3) {#presentation-discover-d312u-microphone-headset-demonstration-episode-9-2021}
 
@@ -2250,6 +2474,44 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 
 **Source:** [AT3 Center](https://at3center.net/webinars/)
 
+### [Making Music with AI, and AI-Assisted Coding (Access On Episode 87) (2026)](https://pinecast.com/listen/cf12a7d2-a5e5-4f87-95c4-466a32359c29.mp3?source=rss&ext=asset.mp3) {#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026}
+
+**Description:** Covers making music with AI tools and writing code with AI help, from a blind user's point of view.
+
+**Length:** 1 hour 3 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/cf12a7d2/making-music-with-ai-and-ai-assisted-coding)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/making-music-ai-and-ai-assisted-coding)
+
+### [More on Podcast Creation from a Blindness Perspective (Access On Episode 34) (2025)](https://pinecast.com/listen/3142dd1e-a569-4368-b482-a8d52e9f389e.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025}
+
+**Description:** Continues the series on recording, editing and publishing a podcast with a screen reader.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/3142dd1e/more-on-podcast-creation-from-a-blindness-perspective)
+
+### [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33) (2025)](https://pinecast.com/listen/d22b738e-c76f-4faa-bec8-5e8debfcdf24.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025}
+
+**Description:** Continues the series on podcasting as a blind person and explains using smart glasses alongside hearing aids.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/d22b738e/feedback-on-jaws-pricing-communications-using-smart-glasses-with-your-hearing-aids-and-more-on-podcasting-as-a-blind-person)
+
 ### [Mpow 071 Headset Microphone Demonstration (Episode 8) (2021)](https://pinecast.com/listen/5888b8eb-54a9-4a25-a39f-e93dbfd12017.mp3?source=rss&ext=asset.mp3) {#presentation-mpow-071-headset-microphone-demonstration-episode-8-2021}
 
 **Description:** Demonstrates the Mpow 071 headset microphone for accessible podcast and computer-audio use.
@@ -2274,6 +2536,18 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 
 **Source:** [AppleVis](https://www.applevis.com/podcasts/podcast-chapters-os-x-separate-podcasts-chapters-easier-listening-navigation)
 
+### [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32) (2025)](https://pinecast.com/listen/d491ffda-483f-4b56-889a-f77b84a2498d.mp3?source=rss&ext=asset.mp3) {#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025}
+
+**Description:** Begins a series on making podcasts as a blind person, and shows the new NFB-NEWSLINE app for Android.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/d491ffda/nfb-newsline-s-new-android-app-podcasting-as-a-blind-person-and-when-you-close-the-wrong-tab-in-your-web-browser)
+
 ### [Practical Podcasting: an Introduction to Our Practical Podcasting Series (2016)](http://traffic.libsyn.com/blindabilities/Practical_Podcasting_-_An_Intro_to_the_New_Series.mp3) {#presentation-practical-podcasting-an-introduction-to-our-practical-podcasting-series-2016}
 
 **Description:** Cover a large number of topics surrounding the art of Podcasting and recording Audio. In this introduction Jeff Thompson, from the blind Abilities Team, lists the topics and the wide range of areas that make a Podcast what it is. Highlight a specific hardware, software, technique or process.
@@ -2281,6 +2555,14 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Length:** 19 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2063)
+
+### [The Process of Creating a Podcast (Part 2) (2016)](http://traffic.libsyn.com/blindabilities/BlindAbilitiesPresents_-_Part_2_The_Process_Of_Creating_A_Podcast.mp3) {#presentation-the-process-of-creating-a-podcast-part-2-2016}
+
+**Description:** Blind Abilities Presents Part 2 -- The Process Of Creating A Podcast. Pete Lane takes us through more editing of the interview: eliminating silences, ums, ahs and other unwanted portions of the interview. He then splits the track into two mono tracks and performs De-noising of some unwanted background noise on Erica's track.
+
+**Length:** 18 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=2058)
 
 ### [The Process of Creating a Podcast -- Part 3 -- Editing and Applying Effects (2016)](http://traffic.libsyn.com/blindabilities/Blind_Abilities_Presents_Part_3_-_The_Process_Of_Creating_A_Podcast.mp3) {#presentation-the-process-of-creating-a-podcast-part-3-editing-and-applying-effects-2016}
 
@@ -2297,14 +2579,6 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Length:** 9 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2210)
-
-### [The Process of Creating a Podcast (Part 2) (2016)](http://traffic.libsyn.com/blindabilities/BlindAbilitiesPresents_-_Part_2_The_Process_Of_Creating_A_Podcast.mp3) {#presentation-the-process-of-creating-a-podcast-part-2-2016}
-
-**Description:** Blind Abilities Presents Part 2 -- The Process Of Creating A Podcast. Pete Lane takes us through more editing of the interview: eliminating silences, ums, ahs and other unwanted portions of the interview. He then splits the track into two mono tracks and performs De-noising of some unwanted background noise on Erica's track.
-
-**Length:** 18 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=2058)
 
 ### [Quick Tip: Deleting Podcast Episodes in the Native Podcasts App in iOS11 (2017)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1114.mp3) {#presentation-quick-tip-deleting-podcast-episodes-in-the-native-podcasts-app-in-ios11-2017}
 
@@ -2362,6 +2636,18 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 
 **Source:** [The Blind Podmaker](https://the-blind-podmaker.pinecast.co/)
 
+### [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55) (2025)](https://pinecast.com/listen/6ea98baf-a27e-487d-b9e3-86df2d94bae5.mp3?source=rss&ext=asset.mp3) {#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025}
+
+**Description:** Samuel Greene of Zoom North America explains the company's accessible audio recorders and their spoken menus.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/6ea98baf/samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-and-our-new-accessibility-excellence-advocate-for-home-and-independent-living-ron-miller)
+
 ### [The Shure Moetive App and the MV-88 Stereo Lightning Port Microphone (2016)](http://traffic.libsyn.com/blindabilities/The_Shure_MV-88_and_the_Motiv_App_from_Shure.mp3) {#presentation-the-shure-moetive-app-and-the-mv-88-stereo-lightning-port-microphone-2016}
 
 **Description:** Jeff Thompson gives a brief demonstration of the Moetive App from Shure giving some demonstrations using the MV-88 Stereo Lightning Port microphone from Shure. The new line of microphone and interface units called the Moetive series is Shure's response to the popularity of mobile convenience and Shure did not drop their level of quality. The MV-88 is a rugged solidly built metal constructed piece of kit.
@@ -2369,18 +2655,6 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Length:** 13 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=1826)
-
-### [Tek Talk Welcomes Jeff Bishop to Discuss How to Demystify the Clutter of Microsoft Edge (2025)](https://www.accessibleworld.org/podcast-download/10330/tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-12-01-2025.mp3?ref=download) {#presentation-tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-2025}
-
-**Description:** Join Jeff Bishop on Tech Talk where we take a deep dive in decluttering your Microsoft Edge web browser so that you can be very clean, efficient and privacy focused in your web browsing activities. Provide a document, and if you are a member of BITS you already have it, and we will walk everyone through the steps necessary to accomplish this goal. See everyone on Tech Talk!
-
-**Length:** 1 hour
-
-**Presenter(s):** Jeff Bishop
-
-**Series:** Tek Talk
-
-**Source:** [Accessible World](https://www.accessibleworld.org/podcast/tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-12-01-2025/)
 
 ### [Tek Talk Welcomes J.J. Meddaugh of a. T. Guys to Discuss the Hable Easy and Hable One (2025)](https://www.accessibleworld.org/podcast-download/10158/tek-talk-welcomes-j-j-meddaugh-of-a-t-guys-to-discuss-the-hable-easy-and-hable-one-04-14-2025.mp3?ref=download) {#presentation-tek-talk-welcomes-j-j-meddaugh-of-a-t-guys-to-discuss-the-hable-easy-and-hable-one-2025}
 
@@ -2393,6 +2667,18 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 **Series:** Tek Talk
 
 **Source:** [Accessible World](https://www.accessibleworld.org/podcast/tek-talk-welcomes-j-j-meddaugh-of-a-t-guys-to-discuss-the-hable-easy-and-hable-one-04-14-2025/)
+
+### [Tek Talk Welcomes Jeff Bishop to Discuss How to Demystify the Clutter of Microsoft Edge (2025)](https://www.accessibleworld.org/podcast-download/10330/tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-12-01-2025.mp3?ref=download) {#presentation-tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-2025}
+
+**Description:** Join Jeff Bishop on Tech Talk where we take a deep dive in decluttering your Microsoft Edge web browser so that you can be very clean, efficient and privacy focused in your web browsing activities. Provide a document, and if you are a member of BITS you already have it, and we will walk everyone through the steps necessary to accomplish this goal. See everyone on Tech Talk!
+
+**Length:** 1 hour
+
+**Presenter(s):** Jeff Bishop
+
+**Series:** Tek Talk
+
+**Source:** [Accessible World](https://www.accessibleworld.org/podcast/tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-12-01-2025/)
 
 ### [Tek Talk Welcomes Ron Miller of Vispero to Discuss Tips for Using the Web (2024)](https://www.accessibleworld.org/podcast-download/4579/tek-talk-welcomes-ron-miller-of-vispero-to-discuss-tips-for-using-the-web-02-26-2024.mp3?ref=download) {#presentation-tek-talk-welcomes-ron-miller-of-vispero-to-discuss-tips-for-using-the-web-2024}
 
@@ -2482,7 +2768,7 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 
 **Source:** [The Blind Podmaker](https://the-blind-podmaker.pinecast.co/)
 
-## Braille, Reading, and OCR (49) {#braille-reading-and-ocr}
+## Braille, Reading, and OCR (59) {#braille-reading-and-ocr}
 
 Training on braille, accessible reading, optical character recognition, electronic books, and related literacy technologies.
 
@@ -2494,6 +2780,18 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2541)
 
+### [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](https://pinecast.com/listen/e6ab6284-27b9-469b-bfa9-8b055c4e76a5.mp3?source=rss&ext=asset.mp3) {#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026}
+
+**Description:** Explains what the NFB-NEWSLINE audio news service offers and the ways to reach it.
+
+**Length:** 1 hour 5 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/e6ab6284/all-the-news-about-nfbnewsline-)
+
 ### [BARD -- Braille and Audio Reading Download from the National Library Services (NLS): Free Downloadable Books and Magazines (2019)](http://traffic.libsyn.com/blindabilities/NLSBardNFB19.mp3) {#presentation-bard-braille-and-audio-reading-download-from-the-national-library-services-nls-free-downloadable-books-and-magazines-2019}
 
 **Description:** Blind Abilities Teen correspondent, Simon Bonenfant, was in the Exhibit Hall in Las Vegas attending the NFB Convention when he caught up with Tamra representing the National Library Service. Tamra fills us in on all the services NLS provides and who can apply for the free service of accessible books in Braille and Audio formats. Join Tamra and Simon in this brief introduction to the BARD service from NLS.
@@ -2502,7 +2800,7 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=5259)
 
-### [BARD 2.0: An Introduction and Demonstration (2024)](https://www.loc.gov/nls/wp-content/uploads/2024/04/April-2024-Many-Faces-of-BARD.mp3) {#presentation-bard-2-0-bard-2-0-an-introduction-and-demonstration-2024}
+### [BARD 2.0 Tips and Tricks to Improve Your Experience (2025)](https://www.loc.gov/nls/wp-content/uploads/2025/09/September-2025-Many-Faces-of-BARD-BARD-2.0-Tips-and-Tricks-to-Improve-Your-Experience.mp3) {#presentation-bard-2-0-tips-and-tricks-to-improve-your-experience-2025}
 
 **Length:** 55 min
 
@@ -2510,7 +2808,7 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/many-faces-of-bard/)
 
-### [BARD 2.0 Tips and Tricks to Improve Your Experience (2025)](https://www.loc.gov/nls/wp-content/uploads/2025/09/September-2025-Many-Faces-of-BARD-BARD-2.0-Tips-and-Tricks-to-Improve-Your-Experience.mp3) {#presentation-bard-2-0-tips-and-tricks-to-improve-your-experience-2025}
+### [BARD 2.0: An Introduction and Demonstration (2024)](https://www.loc.gov/nls/wp-content/uploads/2024/04/April-2024-Many-Faces-of-BARD.mp3) {#presentation-bard-2-0-bard-2-0-an-introduction-and-demonstration-2024}
 
 **Length:** 55 min
 
@@ -2598,6 +2896,34 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
+### [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](https://pinecast.com/listen/f2d89618-33c6-462e-9a38-1cbe88026a53.mp3?source=rss&ext=asset.mp3) {#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026}
+
+**Description:** A comprehensive review and demonstration of HumanWare's BrailleNote Evolve note-taker, which runs Windows 11.
+
+**Length:** 2 hours 3 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/f2d89618/the-braillenote-evolve-from-humanware)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/braillenote-evolve-humanware)
+
+### [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](https://pinecast.com/listen/222e3d09-e72e-478c-ba69-31ffc83f70ca.mp3?source=rss&ext=asset.mp3) {#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026}
+
+**Description:** Demonstrates the Cadence tablet, which shows braille and tactile graphics, with its makers from Tactile Engineering.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/222e3d09/the-cadence-tactile-graphics-tablet-from-tactile-engineering)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/cadence-tactile-graphics-tablet-tactile-engineering)
+
 ### [The Caliber Organizer and PermaBraille Index Cards from APH (2016)](http://traffic.libsyn.com/blindabilities/Organization_QuickTip_The_Caliber_Organiser_.mp3) {#presentation-the-caliber-organizer-and-permabraille-index-cards-from-aph-2016}
 
 **Description:** Lori Thompson returns to the Kitchen and gives a demonstration on how she organizes her canned goods, contacts, phone numbers and more by using a inexpensive device made by #Caliber. This accordion like case holds and indexes the PermaBraille index cards that she has Brailled her information upon. You can get the PermaBraille 3×5 index cards from the American Printing House web site by clicking here.
@@ -2605,6 +2931,30 @@ Training on braille, accessible reading, optical character recognition, electron
 **Length:** 6 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=1848)
+
+### [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99) (2026)](https://pinecast.com/listen/ab0f4488-5f68-46ff-9bbb-ab35e1d91e97.mp3?source=rss&ext=asset.mp3) {#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026}
+
+**Description:** A comprehensive review and demonstration of the BT Braille note-taker from Blazie Technologies.
+
+**Length:** 2 hours 30 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/ab0f4488/a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies)
+
+### [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48) (2025)](https://pinecast.com/listen/7e94b835-82cd-4ddd-8554-c1738cfdb5c8.mp3?source=rss&ext=asset.mp3) {#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025}
+
+**Description:** Reviews and demonstrates Orbit Speak, Orbit Research's braille note-taker, in depth.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/7e94b835/a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research)
 
 ### [Demonstrating the Orcam: OCR, Object and Facial Recognition (2017)](http://traffic.libsyn.com/blindabilities/Orcamdemo.mp3) {#presentation-demonstrating-the-orcam-ocr-object-and-facial-recognition-2017}
 
@@ -2629,6 +2979,18 @@ Training on braille, accessible reading, optical character recognition, electron
 **Length:** 54 min
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
+
+### [The Dot Pad Multiline Braille Tablet (Access On Episode 60) (2026)](https://pinecast.com/listen/7f8cec16-e70f-4abd-843b-18b692a8a4f3.mp3?source=rss&ext=asset.mp3) {#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026}
+
+**Description:** Demonstrates the Dot Pad, a multiline braille and tactile graphics tablet.
+
+**Length:** 1 hour 3 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/7f8cec16/the-dot-pad-multiline-braille-tablet-adobe-fixes-an-accessibility-regression-and-more-feedback-on-changes-at-vispero)
 
 ### [Drafts 5 for iOS, Quickly Capture Text to Save, Copy, Share or Deep Link into Other Apps and Services (2018)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1140.mp3) {#presentation-drafts-5-for-ios-quickly-capture-text-to-save-copy-share-or-deep-link-into-other-apps-and-services-2018}
 
@@ -2694,6 +3056,30 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
+### [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58) (2026)](https://pinecast.com/listen/3da78a59-4231-4531-9bce-42e791a769af.mp3?source=rss&ext=asset.mp3) {#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026}
+
+**Description:** Greg Stilson of the American Printing House for the Blind explains the Monarch multiline braille device, with an introduction to NFB's education and employment advocate.
+
+**Length:** 1 hour 7 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/3da78a59/introducing-the-nfb-s-accessibility-excellence-advocate-for-education-and-employment-charles-hiser-and-greg-stilson-from-aph-talks-all-things-monarch)
+
+### [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59) (2026)](https://pinecast.com/listen/381c2ac5-cecd-430b-b339-760969bbd126.mp3?source=rss&ext=asset.mp3) {#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026}
+
+**Description:** A hands-on demonstration of the Monarch multiline braille and tactile graphics device.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/381c2ac5/hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device)
+
 ### [How to Use NotebookLM for Accessible Research & Note-Taking (2025)](https://www.youtube.com/watch?v=kWXj78UFLlM) {#presentation-how-to-use-notebooklm-for-accessible-research-note-taking-2025}
 
 **Description:** Discover NotebookLM, an AI-powered research tool for organizing notes, summarizing sources, and creating study guides with ease.
@@ -2711,6 +3097,30 @@ Training on braille, accessible reading, optical character recognition, electron
 **Series:** Tek Talk
 
 **Source:** [Accessible World](https://www.accessibleworld.org/podcast/tek-talk-welcomes-ron-miller-of-vispero-to-discuss-tips-on-reading-electronic-books-with-jaws-including-reading-epub-books-using-thorium-reader-kindle-electronic-books-using-the-kindle-app-for-pc-an/)
+
+### [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106) (2026)](https://pinecast.com/listen/8a708e21-4361-4ba2-8bb0-0554bd3689ca.mp3?source=rss&ext=asset.mp3) {#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026}
+
+**Description:** Introduces the InsideSupra braille note-taker and shows how to change the gestures for the VoiceOver rotor.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/8a708e21/insidesupra-the-end-of-the-line-for-the-brava-app-and-changing-your-ios-rotor-gestures)
+
+### [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6) (2024)](https://pinecast.com/listen/17e6525b-ae44-4354-be57-b94d4ab92249.mp3?source=rss&ext=asset.mp3) {#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024}
+
+**Description:** Covers what iOS 18.2 changes for VoiceOver users and how AudibleSync brings Audible books to the Victor Reader Stream 3.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/17e6525b/ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology)
 
 ### [Jeff Bazer's Overview of the HIMS Braille Sense Polaris, Braille Sense U2 and the Blaze EZ. (#SSBCast Transcription Provided) (2017)](http://traffic.libsyn.com/blindabilities/hims3.mp3) {#presentation-jeff-bazer-s-overview-of-the-hims-braille-sense-polaris-braille-sense-u2-and-the-blaze-ez-ssbcast-transcription-provided-2017}
 
@@ -2890,7 +3300,7 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/that-all-may-eread/)
 
-## Gaming Accessibility (34) {#gaming-accessibility}
+## Gaming Accessibility (35) {#gaming-accessibility}
 
 Training on accessible games, gaming technologies, and techniques for making or using games with disabilities.
 
@@ -3026,6 +3436,20 @@ Training on accessible games, gaming technologies, and techniques for making or 
 
 **Source:** [AppleVis](https://www.applevis.com/podcasts/introducing-be-my-eyes-virtual-volunteer-demonstration-some-game-changing-real-world-use)
 
+### [An Overview of Some Accessible Games (Access On Episode 101) (2026)](https://pinecast.com/listen/4716540a-8a35-4df3-a967-54981e25f8db.mp3?source=rss&ext=asset.mp3) {#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026}
+
+**Description:** Surveys accessible games for blind players, from mainstream titles such as The Last of Us to RS Games.
+
+**Length:** 1 hour 18 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/4716540a/an-overview-of-some-accessible-games)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/overview-some-accessible-games)
+
 ### [Player Spotlight: Learn about Ben's Adaptive Gaming Setup (Year unknown)](https://www.youtube.com/watch?v=2AgsTNBM65I) {#presentation-player-spotlight-learn-about-ben-s-adaptive-gaming-setup-year-unknown}
 
 **Description:** Explains and demonstrates the technology topic covered in “Player Spotlight: Learn about Ben's Adaptive Gaming Setup.”
@@ -3094,14 +3518,6 @@ Training on accessible games, gaming technologies, and techniques for making or 
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=0kx_EeZAKw0)
 
-### [Xbox Adaptive Controller: How to Remap Joystick Buttons (Year unknown)](https://www.youtube.com/watch?v=uroBr_EKAy8) {#presentation-xbox-adaptive-controller-how-to-remap-joystick-buttons-year-unknown}
-
-**Description:** Joysticks connected to an Xbox Adaptive Controller now accepts 12 buttons and a HAT switch! Explains those buttons default assignments and how to remap them using the Xbox Accessories App.
-
-**Length:** 7 min
-
-**Source:** [Microsoft](https://www.youtube.com/watch?v=uroBr_EKAy8)
-
 ### [Xbox Adaptive Controller User Guide: Advanced functionalities (Year unknown)](https://www.youtube.com/watch?v=VuomjNhHYew) {#presentation-xbox-adaptive-controller-user-guide-advanced-functionalities-year-unknown}
 
 **Description:** While the Xbox Adaptive Controller can be fully setup and customized with basic plug and play, it also offers additional functionalities like Shift, unmapping, action mapping, and more to further customize your play.
@@ -3142,7 +3558,15 @@ Training on accessible games, gaming technologies, and techniques for making or 
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=kWE773VCqKk)
 
-## iPhone and iPad: Apps and Everyday Tasks (256) {#iphone-and-ipad-apps-and-everyday-tasks}
+### [Xbox Adaptive Controller: How to Remap Joystick Buttons (Year unknown)](https://www.youtube.com/watch?v=uroBr_EKAy8) {#presentation-xbox-adaptive-controller-how-to-remap-joystick-buttons-year-unknown}
+
+**Description:** Joysticks connected to an Xbox Adaptive Controller now accepts 12 buttons and a HAT switch! Explains those buttons default assignments and how to remap them using the Xbox Accessories App.
+
+**Length:** 7 min
+
+**Source:** [Microsoft](https://www.youtube.com/watch?v=uroBr_EKAy8)
+
+## iPhone and iPad: Apps and Everyday Tasks (257) {#iphone-and-ipad-apps-and-everyday-tasks}
 
 Training on accessible iPhone and iPad apps and practical tasks that extend beyond core VoiceOver operation.
 
@@ -3153,6 +3577,18 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 **Length:** 42 min
 
 **Source:** [AppleVis](https://applevis.com/podcasts/access-explore-read-learn-bible)
+
+### [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8) (2025)](https://pinecast.com/listen/cf283ae0-d61d-44c0-af19-ff90131b116b.mp3?source=rss&ext=asset.mp3) {#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025}
+
+**Description:** Demonstrates shopping by conversation with Innosearch.ai, compares iPhone podcast apps, and shows how TripIt keeps travel plans together.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/cf283ae0/accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organize-your-travel-with-tripit)
 
 ### [Apple AirTag; Locating a Lost or Misplaced Item (2021)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1402.mp3) {#presentation-apple-airtag-locating-a-lost-or-misplaced-item-2021}
 
@@ -3184,14 +3620,6 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [AppleVis](https://www.applevis.com/podcasts/beginners-guide-iphone-exploring-facetime-section-ios-settings)
 
-### [Beginners' Guide to the iPhone: Exploring the iOS Background App Refresh Settings (2016)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast925.mp3) {#presentation-beginners-guide-to-the-iphone-exploring-the-ios-background-app-refresh-settings-2016}
-
-**Description:** Of his introductory series, Thomas Domville discusses and explores the background app refresh settings in iOS.
-
-**Length:** 8 min
-
-**Source:** [AppleVis](https://applevis.com/podcasts/beginners-guide-iphone-exploring-ios-background-app-refresh-settings)
-
 ### [Beginners' Guide to the iPhone: Exploring the 'Touch ID & Passcode' Section of the iOS Settings (2016)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast943.mp3) {#presentation-beginners-guide-to-the-iphone-exploring-the-touch-id-passcode-section-of-the-ios-settings-2016}
 
 **Description:** Of his introductory series, Thomas Domville discusses and explores what's available from within the 'Touch ID & Passcode' area of iOS Settings. This Apple Support page provides more information on how to set up and use Touch ID, a fingerprint identity sensor that makes it easy for you to get into your device.
@@ -3199,6 +3627,14 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 **Length:** 27 min
 
 **Source:** [AppleVis](https://applevis.com/podcasts/beginners-guide-iphone-exploring-touch-id-passcode-section-ios-settings)
+
+### [Beginners' Guide to the iPhone: Exploring the iOS Background App Refresh Settings (2016)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast925.mp3) {#presentation-beginners-guide-to-the-iphone-exploring-the-ios-background-app-refresh-settings-2016}
+
+**Description:** Of his introductory series, Thomas Domville discusses and explores the background app refresh settings in iOS.
+
+**Length:** 8 min
+
+**Source:** [AppleVis](https://applevis.com/podcasts/beginners-guide-iphone-exploring-ios-background-app-refresh-settings)
 
 ### [Beginners' Guide to the iPhone: Share Your Internet Connection with Personal Hotspot (2016)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast914.mp3) {#presentation-beginners-guide-to-the-iphone-share-your-internet-connection-with-personal-hotspot-2016}
 
@@ -4270,6 +4706,86 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2448)
 
+### [iPhone101 QuickByte: Adding Locations to the Weather App. How's Your Weather? How About Montreal, Jacksonville and Colorado Springs? (2021)](https://traffic.libsyn.com/secure/blindabilities/WeatherLocation.mp3) {#presentation-iphone101-quickbyte-adding-locations-to-the-weather-app-how-s-your-weather-how-about-montreal-jacksonville-and-colorado-springs-2021}
+
+**Description:** In this iPhone101 QuickByte, Jeff Thompson takes us through the native Weather App and demonstrates how to add locations such as cities or airports to the location list. How to arrange the locations in a preferred order and how to change from Fahrenheit to Celsius or Celsius to Fahrenheit.
+
+**Length:** 5 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7026)
+
+### [iPhone101 QuickByte: Pinning People and Groups in the Messages App: Organizing Your Favs by Pinning Their Messages to the Top of the List (2022)](https://traffic.libsyn.com/secure/blindabilities/PinningMessages.mp3) {#presentation-iphone101-quickbyte-pinning-people-and-groups-in-the-messages-app-organizing-your-favs-by-pinning-their-messages-to-the-top-of-the-list-2022}
+
+**Description:** In this iPhone101 Quickbyte, Pete Lane takes us through the Messages App and shows how to Pin a person or group to the top of the messages list. When using the iOS Messages App your list can become cluttered with individuals and groups which makes it difficult to locate someone in your ever-growing list of recipients.
+
+**Length:** 5 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7145)
+
+### [iPhone101 QuickByte: Revealing and Copying and Pasting Your Password Made Easy (2022)](https://traffic.libsyn.com/secure/blindabilities/PasswordCopyDemo.mp3) {#presentation-iphone101-quickbyte-revealing-and-copying-and-pasting-your-password-made-easy-2022}
+
+**Description:** This quick yet handy demonstration can be useful in many applications. If you need to use a password elsewhere and the password is a jumble of characters, numbers and symbols, then this method will do you well. Go to settings, swipe down to Passwords and then to the particular password you want to grab.
+
+**Length:** 4 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7418)
+
+### [iPhone101 QuickByte: Safari Ticking Be Gone! You Won't Miss It! (2022)](https://traffic.libsyn.com/secure/blindabilities/TickingSafariQuickByte.mp3) {#presentation-iphone101-quickbyte-safari-ticking-be-gone-you-won-t-miss-it-2022}
+
+**Description:** Blind Abilities presents another QuickByte offering some troubleshooting for a possible problem you may be having in the Safari app on your iDevice.
+
+**Length:** 8 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7639)
+
+### [iPhone101 QuickByte: Setting a Sleep Focus for a Good Night Sleep for All Concerned, and Siri Announcing All Notifications (2021)](https://traffic.libsyn.com/secure/blindabilities/SleepFocus.mp3) {#presentation-iphone101-quickbyte-setting-a-sleep-focus-for-a-good-night-sleep-for-all-concerned-and-siri-announcing-all-notifications-2021}
+
+**Description:** Come through. And, setting up weekday and Weekend settings for the times of your choosing. Basic Settings: Open "Settings" with Siri or a Single finger double tap on the Settings icon.
+
+**Length:** 9 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7097)
+
+### [iPhone101 QuickByte: Speeding up a YouTube Video Just Like Speeding up an Audio Book, Sort of, Kind Of (2022)](https://traffic.libsyn.com/secure/blindabilities/VariableSpeedYouTube.mp3) {#presentation-iphone101-quickbyte-speeding-up-a-youtube-video-just-like-speeding-up-an-audio-book-sort-of-kind-of-2022}
+
+**Description:** In this iPhone101 Quickbyte, Pete Lane takes us through the Messages App and shows how to speed up a YouTube Video if you so desire. Are you wondering why you can't speed up the playback speed of a YouTube video like you can with one of your audio books? Well you can, and it's simple and fast.
+
+**Length:** 5 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7142)
+
+### [iPhone101 QuickBytes: 6 Quick Bytes for the iPhone, and More! Searching in Settings, Back Tapping Double Tap and Triple Tap, Keyboard Clicks, Lock Sound and System Haptics. (2021)](https://traffic.libsyn.com/secure/blindabilities/2QuickByteSettings.mp3) {#presentation-iphone101-quickbytes-6-quick-bytes-for-the-iphone-and-more-searching-in-settings-back-tapping-double-tap-and-triple-tap-keyboard-clicks-lock-sound-and-system-haptics-2021}
+
+**Description:** The iPhone101 Series is growing and now we are adding Quick Bytes to the ever growing series. In this Quick Byte we have 3 quick demos broking into Chapters: Searching in Settings. 00:43 Back Tap -- Double and Triple Tap.
+
+**Length:** 7 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=6961)
+
+### [iPhone101, Episode 2, How To's, and Resource Books (2017)](http://traffic.libsyn.com/blindabilities/iPhone101_EP2.mp3) {#presentation-iphone101-episode-2-how-to-s-and-resource-books-2017}
+
+**Description:** Blind Abilities presents Episode 2 in their new series: iPhone 101. In this segment, we address those who are still on the fence about whether or not to take the leap and buy that first iPhone. Pete introduces some feedback from other blind individuals who were also unsure if they should make the plunge, but later decided to do so, and they weren't disappointed!
+
+**Length:** 18 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=2399)
+
+### [iPhone101/QuickByte: Get Your Widgets Moving! the Battery Widget Is a Must and You Want It Where? You Want It How Big? OK, Let's Do It! (2021)](https://traffic.libsyn.com/secure/blindabilities/WidgetMove.mp3) {#presentation-iphone101-quickbyte-get-your-widgets-moving-the-battery-widget-is-a-must-and-you-want-it-where-you-want-it-how-big-ok-let-s-do-it-2021}
+
+**Description:** In this iPhone101/QuickByte demonstration from Blind Abilities, Jeff Thompson will Add the Battery Widget to the Today View and then move the Battery widget to where he wants it located on the screen. With a few swipes and flicks, you can pick the widget, choose the size of the widget and move the widget to the location that suits your needs.
+
+**Length:** 5 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7109)
+
+### [iPhone101/QuickByte: MagSafe Battery Pack from Apple: Not the Fastest, nor the Juiciest, It Just Works... and Works Smart! (2021)](https://traffic.libsyn.com/secure/blindabilities/MagSafeBattery.mp3) {#presentation-iphone101-quickbyte-magsafe-battery-pack-from-apple-not-the-fastest-nor-the-juiciest-it-just-works-and-works-smart-2021}
+
+**Description:** Reverse charge with the iPhone when charging. The MagSafe Battery Pack may not be that mega charger that makes a hero out of itself when you forget to charge your iPhone the night before, however, using the MagSafe Battery Pack will ensure you have juice for an extended period of time. It just works and it works smart.
+
+**Length:** 4 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7106)
+
 ### [iPhone101: 2 Ways to Skin This Cat! Managing Your Subscriptions with iTunes and Apps on Your iPhone (2019)](http://traffic.libsyn.com/blindabilities/SubscriptionDemo.mp3) {#presentation-iphone101-2-ways-to-skin-this-cat-managing-your-subscriptions-with-itunes-and-apps-on-your-iphone-2019}
 
 **Description:** In this iPhone101 demonstration, Jeff takes us through the process to manage your subscriptions so you can change or cancel subscriptions and not be surprised by another monthly charge. There are 2 ways to Manage your subscriptions and thanks to Peggy's and Scott's feedback, an easier way is demonstrated first. Thanks Peggy and Scott!
@@ -4358,14 +4874,6 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=6671)
 
-### [iPhone101, Episode 2, How To's, and Resource Books (2017)](http://traffic.libsyn.com/blindabilities/iPhone101_EP2.mp3) {#presentation-iphone101-episode-2-how-to-s-and-resource-books-2017}
-
-**Description:** Blind Abilities presents Episode 2 in their new series: iPhone 101. In this segment, we address those who are still on the fence about whether or not to take the leap and buy that first iPhone. Pete introduces some feedback from other blind individuals who were also unsure if they should make the plunge, but later decided to do so, and they weren't disappointed!
-
-**Length:** 18 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=2399)
-
 ### [iPhone101: Getting Your Home Screens Organized -- Part 1 (2021)](https://traffic.libsyn.com/secure/blindabilities/iPhone101_MovingApps.mp3) {#presentation-iphone101-getting-your-home-screens-organized-part-1-2021}
 
 **Description:** Blind Abilities is committed to meeting your needs as a listener and a dedicated iDevice user. As a part of our effort to do so, we are fine-tuning our focus on our iPhone 101 series towards addressing real life situations in which you might apply some of the features and techniques we present.
@@ -4414,62 +4922,6 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=6683)
 
-### [iPhone101 QuickByte: Adding Locations to the Weather App. How's Your Weather? How About Montreal, Jacksonville and Colorado Springs? (2021)](https://traffic.libsyn.com/secure/blindabilities/WeatherLocation.mp3) {#presentation-iphone101-quickbyte-adding-locations-to-the-weather-app-how-s-your-weather-how-about-montreal-jacksonville-and-colorado-springs-2021}
-
-**Description:** In this iPhone101 QuickByte, Jeff Thompson takes us through the native Weather App and demonstrates how to add locations such as cities or airports to the location list. How to arrange the locations in a preferred order and how to change from Fahrenheit to Celsius or Celsius to Fahrenheit.
-
-**Length:** 5 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7026)
-
-### [iPhone101 QuickByte: Pinning People and Groups in the Messages App: Organizing Your Favs by Pinning Their Messages to the Top of the List (2022)](https://traffic.libsyn.com/secure/blindabilities/PinningMessages.mp3) {#presentation-iphone101-quickbyte-pinning-people-and-groups-in-the-messages-app-organizing-your-favs-by-pinning-their-messages-to-the-top-of-the-list-2022}
-
-**Description:** In this iPhone101 Quickbyte, Pete Lane takes us through the Messages App and shows how to Pin a person or group to the top of the messages list. When using the iOS Messages App your list can become cluttered with individuals and groups which makes it difficult to locate someone in your ever-growing list of recipients.
-
-**Length:** 5 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7145)
-
-### [iPhone101 QuickByte: Revealing and Copying and Pasting Your Password Made Easy (2022)](https://traffic.libsyn.com/secure/blindabilities/PasswordCopyDemo.mp3) {#presentation-iphone101-quickbyte-revealing-and-copying-and-pasting-your-password-made-easy-2022}
-
-**Description:** This quick yet handy demonstration can be useful in many applications. If you need to use a password elsewhere and the password is a jumble of characters, numbers and symbols, then this method will do you well. Go to settings, swipe down to Passwords and then to the particular password you want to grab.
-
-**Length:** 4 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7418)
-
-### [iPhone101 QuickByte: Safari Ticking Be Gone! You Won't Miss It! (2022)](https://traffic.libsyn.com/secure/blindabilities/TickingSafariQuickByte.mp3) {#presentation-iphone101-quickbyte-safari-ticking-be-gone-you-won-t-miss-it-2022}
-
-**Description:** Blind Abilities presents another QuickByte offering some troubleshooting for a possible problem you may be having in the Safari app on your iDevice.
-
-**Length:** 8 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7639)
-
-### [iPhone101 QuickByte: Setting a Sleep Focus for a Good Night Sleep for All Concerned, and Siri Announcing All Notifications (2021)](https://traffic.libsyn.com/secure/blindabilities/SleepFocus.mp3) {#presentation-iphone101-quickbyte-setting-a-sleep-focus-for-a-good-night-sleep-for-all-concerned-and-siri-announcing-all-notifications-2021}
-
-**Description:** Come through. And, setting up weekday and Weekend settings for the times of your choosing. Basic Settings: Open "Settings" with Siri or a Single finger double tap on the Settings icon.
-
-**Length:** 9 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7097)
-
-### [iPhone101 QuickByte: Speeding up a YouTube Video Just Like Speeding up an Audio Book, Sort of, Kind Of (2022)](https://traffic.libsyn.com/secure/blindabilities/VariableSpeedYouTube.mp3) {#presentation-iphone101-quickbyte-speeding-up-a-youtube-video-just-like-speeding-up-an-audio-book-sort-of-kind-of-2022}
-
-**Description:** In this iPhone101 Quickbyte, Pete Lane takes us through the Messages App and shows how to speed up a YouTube Video if you so desire. Are you wondering why you can't speed up the playback speed of a YouTube video like you can with one of your audio books? Well you can, and it's simple and fast.
-
-**Length:** 5 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7142)
-
-### [iPhone101 QuickBytes: 6 Quick Bytes for the iPhone, and More! Searching in Settings, Back Tapping Double Tap and Triple Tap, Keyboard Clicks, Lock Sound and System Haptics. (2021)](https://traffic.libsyn.com/secure/blindabilities/2QuickByteSettings.mp3) {#presentation-iphone101-quickbytes-6-quick-bytes-for-the-iphone-and-more-searching-in-settings-back-tapping-double-tap-and-triple-tap-keyboard-clicks-lock-sound-and-system-haptics-2021}
-
-**Description:** The iPhone101 Series is growing and now we are adding Quick Bytes to the ever growing series. In this Quick Byte we have 3 quick demos broking into Chapters: Searching in Settings. 00:43 Back Tap -- Double and Triple Tap.
-
-**Length:** 7 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=6961)
-
 ### [iPhone101: SeeingAI Update: Channel Switching and Exploring a Photo (2019)](http://traffic.libsyn.com/blindabilities/SeeingAIUpdate.mp3) {#presentation-iphone101-seeingai-update-channel-switching-and-exploring-a-photo-2019}
 
 **Description:** Upon popular demand, we bring you the SeeingAI Update. This demo was previously published on That Blind Tech Show and to break it out and let it breathe on its own, we bring you the iPhone101 SeeingAI Update. You can find all the iPhone101 series in our extensive library of over 500 episodes and you can find That Blind Tech Shows there as well.
@@ -4509,22 +4961,6 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 **Length:** 24 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2521)
-
-### [iPhone101/QuickByte: Get Your Widgets Moving! the Battery Widget Is a Must and You Want It Where? You Want It How Big? OK, Let's Do It! (2021)](https://traffic.libsyn.com/secure/blindabilities/WidgetMove.mp3) {#presentation-iphone101-quickbyte-get-your-widgets-moving-the-battery-widget-is-a-must-and-you-want-it-where-you-want-it-how-big-ok-let-s-do-it-2021}
-
-**Description:** In this iPhone101/QuickByte demonstration from Blind Abilities, Jeff Thompson will Add the Battery Widget to the Today View and then move the Battery widget to where he wants it located on the screen. With a few swipes and flicks, you can pick the widget, choose the size of the widget and move the widget to the location that suits your needs.
-
-**Length:** 5 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7109)
-
-### [iPhone101/QuickByte: MagSafe Battery Pack from Apple: Not the Fastest, nor the Juiciest, It Just Works... and Works Smart! (2021)](https://traffic.libsyn.com/secure/blindabilities/MagSafeBattery.mp3) {#presentation-iphone101-quickbyte-magsafe-battery-pack-from-apple-not-the-fastest-nor-the-juiciest-it-just-works-and-works-smart-2021}
-
-**Description:** Reverse charge with the iPhone when charging. The MagSafe Battery Pack may not be that mega charger that makes a hero out of itself when you forget to charge your iPhone the night before, however, using the MagSafe Battery Pack will ensure you have juice for an extended period of time. It just works and it works smart.
-
-**Length:** 4 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7106)
 
 ### [It Takes a Gamer to Raise a Community: a Walk-through of Knight Commander for iOS (2018)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast1177.mp3) {#presentation-it-takes-a-gamer-to-raise-a-community-a-walk-through-of-knight-commander-for-ios-2018}
 
@@ -5132,14 +5568,6 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/that-all-may-eread/)
 
-### [A Walkthrough and Demonstration of Bible Gateway for iOS (2017)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1109.mp3) {#presentation-a-walkthrough-and-demonstration-of-bible-gateway-for-ios-2017}
-
-**Description:** Abby is back to introduce us to and walk us through some of the key features of Bible Gateway for iOS, which is available for iPhone, iPod Touch and iPad.
-
-**Length:** 8 min
-
-**Source:** [AppleVis](https://www.applevis.com/podcasts/walkthrough-demonstration-bible-gateway-ios)
-
 ### [A Walk-Through and Demonstration of Dropbox for iOS (2016)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast921.mp3) {#presentation-a-walk-through-and-demonstration-of-dropbox-for-ios-2016}
 
 **Description:** Scott Davert demonstrates the Dropbox app for iOS and demonstrates many of its features. The app and service are free, and it is a powerful solution to help bridge the gap between iOS devices and those devices on other platforms.
@@ -5147,6 +5575,14 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 **Length:** 46 min
 
 **Source:** [AppleVis](https://www.applevis.com/podcasts/walk-through-demonstration-dropbox-ios)
+
+### [A Walkthrough and Demonstration of Bible Gateway for iOS (2017)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1109.mp3) {#presentation-a-walkthrough-and-demonstration-of-bible-gateway-for-ios-2017}
+
+**Description:** Abby is back to introduce us to and walk us through some of the key features of Bible Gateway for iOS, which is available for iPhone, iPod Touch and iPad.
+
+**Length:** 8 min
+
+**Source:** [AppleVis](https://www.applevis.com/podcasts/walkthrough-demonstration-bible-gateway-ios)
 
 ### [A Walkthrough of Connecting the Braille Actilino Smart Braille Display to an iOS Device (2017)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1107.mp3) {#presentation-a-walkthrough-of-connecting-the-braille-actilino-smart-braille-display-to-an-ios-device-2017}
 
@@ -5180,9 +5616,21 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=7441)
 
-## iPhone and iPad: VoiceOver and System Features (82) {#iphone-and-ipad-voiceover-and-system-features}
+## iPhone and iPad: VoiceOver and System Features (85) {#iphone-and-ipad-voiceover-and-system-features}
 
 Training on VoiceOver and built-in iPhone and iPad accessibility features, gestures, commands, settings, and navigation.
+
+### [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](https://pinecast.com/listen/c511c09c-0f32-4960-ba35-f0a0a296ce95.mp3?source=rss&ext=asset.mp3) {#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025}
+
+**Description:** Shows how to assign a VoiceOver command to a braille keyboard shortcut and how to work around a Braille Screen Input bug in the Uber app.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/c511c09c/workaround-for-the-braille-screen-input-uber-bug-android-becomes-more-restrictive-and-assigning-a-braille-keyboard-command-to-sound-curtin)
 
 ### [Backpack Live for Accessible Podcasting and Streaming (Episode 18) (2021)](https://pinecast.com/listen/fb366dcd-47ec-4271-bf45-d29604118e18.mp3?source=rss&ext=asset.mp3) {#presentation-backpack-live-for-accessible-podcasting-and-streaming-episode-18-2021}
 
@@ -5392,6 +5840,18 @@ Training on VoiceOver and built-in iPhone and iPad accessibility features, gestu
 
 **Source:** [AppleVis](https://applevis.com/podcasts/how-explore-people-objects-text-tables-within-images-more-detail-voiceover-ios)
 
+### [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75) (2026)](https://pinecast.com/listen/60035bbc-69e1-468b-80dc-340b4982a558.mp3?source=rss&ext=asset.mp3) {#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026}
+
+**Description:** Shows how to make iPhone dictation more accurate, with new research on how blind people use AI.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/60035bbc/new-research-on-blind-people-and-ai-and-how-to-make-ios-dictation-more-accurate)
+
 ### [How to Play the Popular Wordle Game Using VoiceOver on iOS (2022)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1450.mp3) {#presentation-how-to-play-the-popular-wordle-game-using-voiceover-on-ios-2022}
 
 **Description:** Wordle is a popular daily word game being enjoyed by millions and shared widely on social media. While not originally accessible, in this podcast, Dave Nason demonstrates how the game is made accessible through a web extension or bookmarklet, and the simple steps to do it.
@@ -5488,6 +5948,22 @@ Training on VoiceOver and built-in iPhone and iPad accessibility features, gestu
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=6906)
 
+### [Iphone101 QuickByte: a Refreshing Look at the App Store Setting and 2 Refreshing Gestures (2021)](https://traffic.libsyn.com/secure/blindabilities/AppStorePull2Refresh.mp3) {#presentation-iphone101-quickbyte-a-refreshing-look-at-the-app-store-setting-and-2-refreshing-gestures-2021}
+
+**Description:** Two Refresh Gesture Techniques First, get the screens attention by touching a random area on the screen or page you want to refresh, then use one of the following gestures: The single finger double tap and hold then slide down and let go. The 3 finger pull down. This is my fav.
+
+**Length:** 8 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7019)
+
+### [iPhone101 QuickByte: Pronunciation -- Let Your VoiceOver Voices Pronounce Words and Names the Way You Want Them Pronounced. Is It Aira or Ira? Jeff or Jawff? You Decide. (2021)](https://traffic.libsyn.com/secure/blindabilities/PronunciationsQB.mp3) {#presentation-iphone101-quickbyte-pronunciation-let-your-voiceover-voices-pronounce-words-and-names-the-way-you-want-them-pronounced-is-it-aira-or-ira-jeff-or-jawff-you-decide-2021}
+
+**Description:** In this iPhone101 QuickByte demonstration, Jeff Thompson demonstrates how to change how vvoiceover pronounces words that just don't sound right. You can also change the word completely, the choice is yours. Do you have an App or particular word or name that gets mis-pronounced by your VoiceOver voice?
+
+**Length:** 6 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=7104)
+
 ### [iPhone101: a Review of Locking Screen Rotation, Auto Lock and Raise to Wake Features (2018)](http://traffic.libsyn.com/blindabilities/IPhone101Locking.mp3) {#presentation-iphone101-a-review-of-locking-screen-rotation-auto-lock-and-raise-to-wake-features-2018}
 
 **Description:** Blind Abilities presents another episode in our iPhone101 series. As we move past our in depth review of all of the various Voiceover gestures, Pete shares three simple iPhone settings which he ensures are in place whenever he sets up a new iPhone.
@@ -5519,22 +5995,6 @@ Training on VoiceOver and built-in iPhone and iPad accessibility features, gestu
 **Length:** 12 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2483)
-
-### [Iphone101 QuickByte: a Refreshing Look at the App Store Setting and 2 Refreshing Gestures (2021)](https://traffic.libsyn.com/secure/blindabilities/AppStorePull2Refresh.mp3) {#presentation-iphone101-quickbyte-a-refreshing-look-at-the-app-store-setting-and-2-refreshing-gestures-2021}
-
-**Description:** Two Refresh Gesture Techniques First, get the screens attention by touching a random area on the screen or page you want to refresh, then use one of the following gestures: The single finger double tap and hold then slide down and let go. The 3 finger pull down. This is my fav.
-
-**Length:** 8 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7019)
-
-### [iPhone101 QuickByte: Pronunciation -- Let Your VoiceOver Voices Pronounce Words and Names the Way You Want Them Pronounced. Is It Aira or Ira? Jeff or Jawff? You Decide. (2021)](https://traffic.libsyn.com/secure/blindabilities/PronunciationsQB.mp3) {#presentation-iphone101-quickbyte-pronunciation-let-your-voiceover-voices-pronounce-words-and-names-the-way-you-want-them-pronounced-is-it-aira-or-ira-jeff-or-jawff-you-decide-2021}
-
-**Description:** In this iPhone101 QuickByte demonstration, Jeff Thompson demonstrates how to change how vvoiceover pronounces words that just don't sound right. You can also change the word completely, the choice is yours. Do you have an App or particular word or name that gets mis-pronounced by your VoiceOver voice?
-
-**Length:** 6 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=7104)
 
 ### [iPhone101: Screen Recordings and Screen Shots -- Setting up, Creating, Taking and Sharing with Siri and Voiceover Accessibility (2021)](https://traffic.libsyn.com/secure/blindabilities/screen_recording_iPhone101.mp3) {#presentation-iphone101-screen-recordings-and-screen-shots-setting-up-creating-taking-and-sharing-with-siri-and-voiceover-accessibility-2021}
 
@@ -5717,6 +6177,18 @@ Training on VoiceOver and built-in iPhone and iPad accessibility features, gestu
 **Length:** 24 min
 
 **Source:** [AppleVis](https://www.applevis.com/podcasts/reach-out-touch-new-braille-features-ios-11)
+
+### [A Review of iOS 27 (Access On Episode 95) (2026)](https://pinecast.com/listen/fb68fab4-15d2-4813-960d-d45b83ed3e05.mp3?source=rss&ext=asset.mp3) {#presentation-a-review-of-ios-27-access-on-episode-95-2026}
+
+**Description:** Reviews the accessibility changes in iOS 27 for blind iPhone users.
+
+**Length:** 1 hour 15 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/fb68fab4/a-review-of-ios-27)
 
 ### [Setting up Face ID on the iPhone X with VoiceOver (2017)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1099.mp3) {#presentation-setting-up-face-id-on-the-iphone-x-with-voiceover-2017}
 
@@ -6302,7 +6774,7 @@ Training on accessibility in Microsoft Excel and Office applications other than 
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=5146)
 
-## Microsoft Office: PowerPoint (34) {#microsoft-office-powerpoint}
+## Microsoft Office: PowerPoint (35) {#microsoft-office-powerpoint}
 
 Training on creating, remediating, testing, and using accessible Microsoft PowerPoint presentations.
 
@@ -6333,6 +6805,18 @@ Training on creating, remediating, testing, and using accessible Microsoft Power
 **Length:** 3 min
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/presentations/aed-cop-pptx08/)
+
+### [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19) (2025)](https://pinecast.com/listen/31ceaa39-bdf5-4b7c-833b-e4d5c7fe0c8b.mp3?source=rss&ext=asset.mp3) {#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025}
+
+**Description:** Walks through building a PowerPoint presentation with a screen reader, from layouts and slide content to checking it.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/31ceaa39/creating-powerpoint-presentations-with-a-screen-reader)
 
 ### [Creating PowerPoint Templates (Year unknown)](https://www.section508.gov/~assets/videos/create-video-pptx-template-oc.mp4) {#presentation-creating-powerpoint-templates-year-unknown}
 
@@ -6546,7 +7030,7 @@ Training on creating, remediating, testing, and using accessible Microsoft Power
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/presentations/aed-cop-pptx06/)
 
-## Microsoft Office: Word (32) {#microsoft-office-word}
+## Microsoft Office: Word (33) {#microsoft-office-word}
 
 Training on creating, remediating, testing, and using accessible Microsoft Word documents.
 
@@ -6738,15 +7222,41 @@ Training on creating, remediating, testing, and using accessible Microsoft Word 
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/resolving-content-navigation-issues-in-microsoft-word-a-practical-guide/)
 
+### [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78) (2026)](https://pinecast.com/listen/4297b907-d1aa-4a3e-9d43-4c281f9f1e76.mp3?source=rss&ext=asset.mp3) {#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026}
+
+**Description:** Highlights of NFB's webinar on formatting Word documents so they look right, with a screen reader.
+
+**Length:** 1 hour 25 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/4297b907/tips-for-creating-well-formatted-microsoft-word-documents)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/tips-creating-well-formatted-microsoft-word)
+
 ### [What Are Headings and Why Do I Need Them? (2022)](https://www.youtube.com/watch?v=DfAIXdocOyY) {#presentation-what-are-headings-and-why-do-i-need-them-2022}
 
 **Description:** Headings are an important accessibility feature for people using assistive technology. Consider adding headings to google and word documents.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/what-are-headings-and-do-i-need-them/)
 
-## Navigation and Transportation (25) {#navigation-and-transportation}
+## Navigation and Transportation (29) {#navigation-and-transportation}
 
 Training on accessible navigation, wayfinding, transportation, GPS, mapping, and travel technologies.
+
+### [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](https://pinecast.com/listen/be7f8c4c-5158-4be7-8230-39d61eeb84a5.mp3?source=rss&ext=asset.mp3) {#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025}
+
+**Description:** Brandon Biggs explains Audiom, a map viewer that presents maps in sound and text, with more on learning a language accessibly.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/be7f8c4c/meta-rolls-out-some-accessibility-fixes-to-facebook-audiom-provides-accessible-maps-and-learning-a-language)
 
 ### [A Comprehensive Demonstration of the Be My Eyes Virtual Volunteer, and Chat GPT Pontificates on the Pros and Cons of Being Blind (Episode 222) (2023)](https://pinecast.com/listen/d678056f-008a-4a85-a8d9-bfa48e9a760c.mp3?aid=b8fe9045-11fe-4234-8a04-6d22f4499794.mp3) {#presentation-a-comprehensive-demonstration-of-the-be-my-eyes-virtual-volunteer-and-chat-gpt-pontificates-on-the-pros-and-cons-of-being-blind-episode-222-2023}
 
@@ -6755,6 +7265,18 @@ Training on accessible navigation, wayfinding, transportation, GPS, mapping, and
 **Length:** 2 hours
 
 **Source:** [Jonathan Mosen](https://mosen.org/episode-222-a-comprehensive-demonstration-of-the-be-my-eyes-virtual-volunteer-and-chat-gpt-pontificates-on-the-pros-and-cons-of-being-blind/)
+
+### [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50) (2025)](https://pinecast.com/listen/10dce027-be4e-4888-9b0f-4a7eaaec3286.mp3?source=rss&ext=asset.mp3) {#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025}
+
+**Description:** Evaluates indoor navigation systems such as GoodMaps, RightHear, NaviLens and WayMap, and introduces Zoom's new accessible recorders.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/10dce027/new-accessible-recorders-from-zoom-and-an-evaluation-of-in-door-navigation-solutions)
 
 ### [Exploring Technology: Getting Out and About (Year unknown)](https://www.youtube.com/watch?v=GxnBpLKUcPQ) {#presentation-exploring-technology-getting-out-and-about-year-unknown}
 
@@ -6815,6 +7337,32 @@ Training on accessible navigation, wayfinding, transportation, GPS, mapping, and
 **Length:** 18 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2042)
+
+### [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3) (2024)](https://pinecast.com/listen/17e4e4b4-ac5b-4dff-80e6-8828edfee23f.mp3?source=rss&ext=asset.mp3) {#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024}
+
+**Description:** Explains HapticNav, which guides a walker by vibration rather than speech, and how to get back Apple Notes that seem to have disappeared.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/17e4e4b4/noise-free-navigation-with-hapticnav-what-to-do-if-your-apple-notes-have-vanished-and-feedback-on-the-ray-ban-meta-smart-glasses)
+
+### [An Overview of Outdoor Wayfinding Technology (Access On Episode 104) (2026)](https://pinecast.com/listen/7831b18e-e89b-4ac5-8ae0-a34c0272c02a.mp3?source=rss&ext=asset.mp3) {#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026}
+
+**Description:** Surveys outdoor wayfinding technology for blind travelers, including HumanWare's StellarTrek.
+
+**Length:** 1 hour 9 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/7831b18e/an-overview-of-outdoor-wayfinding-technology)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/overview-outdoor-wayfinding-technology)
 
 ### [The Process of Creating a Podcast -- Part 7 (2016)](http://traffic.libsyn.com/blindabilities/Blind_Abilities_Presents_Part_7_-_The_Process_Of_Creating_A_Podcast.mp3) {#presentation-the-process-of-creating-a-podcast-part-7-2016}
 
@@ -6894,6 +7442,14 @@ Training on accessible navigation, wayfinding, transportation, GPS, mapping, and
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/smart-speaking-to-the-smart-speaker/)
 
+### [We're with U Coming This Saturday, a Comprehensive Review of Fantastical for iOS, What's Your Favourite Food Delivery Service and Why (Episode 173) (2022)](https://pinecast.com/listen/402ebc19-2ef1-484e-a014-32a958830b82.mp3) {#presentation-we-re-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-what-s-your-favourite-food-delivery-service-and-why-episode-173-2022}
+
+**Description:** Chapters support quick navigation.
+
+**Length:** 1 hour 59 min
+
+**Source:** [Jonathan Mosen](https://mosen.org/episode-173-were-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-whats-your-favourite-food-delivery-service-and-why/)
+
 ### [Web Accessibility Perspectives: Clear Layout and Design (2019)](https://www.w3.org/WAI/perspective-videos/layout/) {#presentation-web-accessibility-perspectives-clear-layout-and-design-2019}
 
 **Description:** Explains how clear page structure, consistent design, headings, labels, and navigation improve web accessibility.
@@ -6905,14 +7461,6 @@ Training on accessible navigation, wayfinding, transportation, GPS, mapping, and
 **Description:** Explains how plain language, structure, consistent navigation, and clear design make web content easier to understand.
 
 **Source:** [World Wide Web Consortium](https://www.w3.org/WAI/perspective-videos/)
-
-### [We're with U Coming This Saturday, a Comprehensive Review of Fantastical for iOS, What's Your Favourite Food Delivery Service and Why (Episode 173) (2022)](https://pinecast.com/listen/402ebc19-2ef1-484e-a014-32a958830b82.mp3) {#presentation-we-re-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-what-s-your-favourite-food-delivery-service-and-why-episode-173-2022}
-
-**Description:** Chapters support quick navigation.
-
-**Length:** 1 hour 59 min
-
-**Source:** [Jonathan Mosen](https://mosen.org/episode-173-were-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-whats-your-favourite-food-delivery-service-and-why/)
 
 ### [Zoom H1essential Accessible Voice Recorder: Button Layout and Audio Demo (2024)](https://support.atguys.com/hc/en-us/article_attachments/25294952990100) {#presentation-zoom-h1essential-accessible-voice-recorder-button-layout-and-audio-demo-2024}
 
@@ -6942,9 +7490,17 @@ Training on accessible navigation, wayfinding, transportation, GPS, mapping, and
 
 **Source:** [The Blind Podmaker](https://the-blind-podmaker.pinecast.co/)
 
-## Screen Readers and Magnification (116) {#screen-readers-and-magnification}
+## Screen Readers and Magnification (120) {#screen-readers-and-magnification}
 
 Training on screen readers, screen magnifiers, and related techniques for nonvisual or low-vision computer access.
+
+### [(e)Mailing It In: JAWS and Gmail in Standard View (2021)](https://www.youtube.com/watch?v=ISuwv-57NZQ) {#presentation-e-mailing-it-in-jaws-and-gmail-in-standard-view-2021}
+
+**Description:** Gmail Standard view is the default setting and allows you to use all included Gmail features. Explains how to navigate your inbox, read and compose messages, work with folders, and access Google Workspace apps directly from your Gmail account with JAWS.
+
+**Length:** 1 hour 21 min
+
+**Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
 ### [20 Minute Tech Tips: Chat with Picture Smart AI (Year unknown)](https://www.youtube.com/watch?v=i8UkqNteUOQ) {#presentation-20-minute-tech-tips-chat-with-picture-smart-ai-year-unknown}
 
@@ -6963,6 +7519,18 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 **Description:** Boost your workflow with 5 expert PDF accessibility tips to streamline remediation and improve screen reader compatibility in Adobe Acrobat.
 
 **Source:** [The Accessibility Guy](https://theaccessibilityguy.com/5-pdf-accessibility-pro-tips-adobe-acrobat/)
+
+### [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](https://pinecast.com/listen/f877f438-ae4a-44be-a636-9c5361a603e6.mp3?source=rss&ext=asset.mp3) {#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025}
+
+**Description:** Highlights from the live convention session, and a clear explanation of the new JAWS licensing options.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/f877f438/access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained)
 
 ### [Alternate Text and Decorative Images in PowerPoint (2022)](https://www.youtube.com/watch?v=UWvjXuc3dJg) {#presentation-alternate-text-and-decorative-images-in-powerpoint-2022}
 
@@ -7032,14 +7600,6 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
-### [(e)Mailing It In: JAWS and Gmail in Standard View (2021)](https://www.youtube.com/watch?v=ISuwv-57NZQ) {#presentation-e-mailing-it-in-jaws-and-gmail-in-standard-view-2021}
-
-**Description:** Gmail Standard view is the default setting and allows you to use all included Gmail features. Explains how to navigate your inbox, read and compose messages, work with folders, and access Google Workspace apps directly from your Gmail account with JAWS.
-
-**Length:** 1 hour 21 min
-
-**Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
-
 ### [Export Google Docs to Tagged PDF \| Google Docs Update (2025)](https://www.youtube.com/watch?v=ndLCvJEdgbQ) {#presentation-export-google-docs-to-tagged-pdf-google-docs-update-2025}
 
 **Description:** Discover how Google Docs now exports tagged PDFs, making documents more accessible and screen reader-friendly.
@@ -7063,6 +7623,20 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 **Length:** 1 hour 21 min
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
+
+### [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51) (2025)](https://pinecast.com/listen/0545521b-2fd7-4dd0-9aa2-eadc146993f5.mp3?source=rss&ext=asset.mp3) {#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025}
+
+**Description:** Takes a fresh look at Microsoft Narrator's recent improvements and shows how to get an AI summary of a web page in Edge.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/0545521b/the-nfb-communicates-concerns-to-vispero-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/nfb-communicates-concerns-vispero-fresh-look)
 
 ### [From Gestures to Jobs: Learning Assistive Tech That Actually Matters (2026)](https://traffic.libsyn.com/blindabilities/TeachingWithCherylAndSree.mp3) {#presentation-from-gestures-to-jobs-learning-assistive-tech-that-actually-matters-2026}
 
@@ -7240,6 +7814,18 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
+### [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46) (2025)](https://pinecast.com/listen/a1532936-87cf-4f7c-8ca9-4be5c520c765.mp3?source=rss&ext=asset.mp3) {#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025}
+
+**Description:** Glen Gordon and Ryan Jones of Vispero trace JAWS from its beginnings to its plans, with a look at Target's accessible self-checkout.
+
+**Length:** 1 hour 4 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/a1532936/jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target)
+
 ### [JAWS Settings Center (2021)](https://www.youtube.com/watch?v=2rgALdbBUBg) {#presentation-jaws-settings-center-2021}
 
 **Description:** Explains how to navigate the JAWS Settings Center and customize JAWS behavior for tasks such as reading web pages, PDFs, and forms.
@@ -7296,14 +7882,6 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
-### [Keyboard Ninja: JAWS Commands Series Part 1 (2016)](http://traffic.libsyn.com/blindabilities/KeyBoard_Ninja_with_JAWS_Commands_Part_1.mp3) {#presentation-keyboard-ninja-jaws-commands-series-part-1-2016}
-
-**Description:** As part of the College/Career category we hope that this Keyboard Ninja series enhances your experience with JAWS and the Microsoft line of software. Cheryl demonstrates a variety of commands to help you navigate your document and how to research and define the content within a document.
-
-**Length:** 19 min
-
-**Source:** [Blind Abilities](https://blindabilities.com/?p=2213)
-
 ### [Keyboard Ninja Jaws Commands: Text Analyzer and Formatting (2016)](http://traffic.libsyn.com/blindabilities/Keyboard_Ninja_Text_Analyzer.mp3) {#presentation-keyboard-ninja-jaws-commands-text-analyzer-and-formatting-2016}
 
 **Description:** As part of the College/Career category we hope that this Keyboard Ninja series enhances your experience with JAWS and the Microsoft line of software. In the 3rd episode Cheryl demonstrates a variety of commands to help you Format and check for errors that Jaws may not notice. She uses the Text Analyzer Feature to look for multiple fonts, font sizes, and other formatting discrepancies.
@@ -7319,6 +7897,14 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 **Length:** 10 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=2242)
+
+### [Keyboard Ninja: JAWS Commands Series Part 1 (2016)](http://traffic.libsyn.com/blindabilities/KeyBoard_Ninja_with_JAWS_Commands_Part_1.mp3) {#presentation-keyboard-ninja-jaws-commands-series-part-1-2016}
+
+**Description:** As part of the College/Career category we hope that this Keyboard Ninja series enhances your experience with JAWS and the Microsoft line of software. Cheryl demonstrates a variety of commands to help you navigate your document and how to research and define the content within a document.
+
+**Length:** 19 min
+
+**Source:** [Blind Abilities](https://blindabilities.com/?p=2213)
 
 ### [Language Accessibility - At a Glance (Year unknown)](https://www.youtube.com/watch?v=y9RFMuNgHfM) {#presentation-language-accessibility-at-a-glance-year-unknown}
 
@@ -7471,6 +8057,20 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 **Length:** 26 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=9490)
+
+### [NVDA in the Past, Present, and Future (Access On Episode 66) (2026)](https://pinecast.com/listen/ec320614-bfed-426c-bce0-d9d8d3031ccc.mp3?source=rss&ext=asset.mp3) {#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026}
+
+**Description:** Three people from NV Access describe how the NVDA screen reader began, where it stands, and where it is going.
+
+**Length:** 1 hour 11 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/ec320614/nvda-in-the-past-present-and-future)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/nvda-past-present-and-future)
 
 ### [Orientation and Basic Navigation in Google Docs with JAWS (2019)](https://www.youtube.com/watch?v=QYa44N46I1k) {#presentation-orientation-and-basic-navigation-in-google-docs-with-jaws-2019}
 
@@ -7825,9 +8425,21 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
-## Smart Home and Consumer Technology (13) {#smart-home-and-consumer-technology}
+## Smart Home and Consumer Technology (18) {#smart-home-and-consumer-technology}
 
 Training on accessible smart-home devices, consumer electronics, voice assistants, and related technologies.
+
+### [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](https://pinecast.com/listen/f13878c2-a1d7-4cfa-9174-d9098e8baaed.mp3?source=rss&ext=asset.mp3) {#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025}
+
+**Description:** Surveys kitchen appliances a blind cook can operate independently, with news of an AI visual interpretation pilot.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/f13878c2/google-and-aira-announce-an-ai-visual-interpretation-pilot-and-accessible-kitchen-appliances)
 
 ### [Alexa with Amazon Music VS. Siri with Apple Music (2016)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast1023.mp3) {#presentation-alexa-with-amazon-music-vs-siri-with-apple-music-2016}
 
@@ -7844,6 +8456,42 @@ Training on accessible smart-home devices, consumer electronics, voice assistant
 **Length:** 22 min
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=3715)
+
+### [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](https://pinecast.com/listen/36431e69-4f07-447c-b10f-c747c2262117.mp3?source=rss&ext=asset.mp3) {#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026}
+
+**Description:** Begins a series on setting up and controlling an accessible smart home with Alexa, Google and Apple Home.
+
+**Length:** 1 hour 7 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/36431e69/beginning-our-series-on-the-smart-home)
+
+### [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](https://pinecast.com/listen/a6d30ac3-f372-49c9-8e0e-1d8ca173eeb7.mp3?source=rss&ext=asset.mp3) {#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025}
+
+**Description:** Compares earbuds from a blind listener's point of view and looks at changes to Gmail sign-in and Alexa.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/a6d30ac3/choosing-the-earbuds-that-are-right-for-you-could-gmail-be-about-to-get-more-difficult-to-log-into-and-amazon-upgrades-alexa)
+
+### [Concluding Our Look at the Smart Home (Access On Episode 73) (2026)](https://pinecast.com/listen/3ebdd77a-a101-49b4-9f5b-a3a113f1ddac.mp3?source=rss&ext=asset.mp3) {#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026}
+
+**Description:** Concludes the series on the accessible smart home.
+
+**Length:** 1 hour 2 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/3ebdd77a/john-ternus-to-become-apples-nextceo-and-concluding-our-look-at-the-smart-home)
 
 ### [Create Your Own Accessible Smart Home (2025)](https://www.youtube.com/watch?v=Wf2FUhh_aKw) {#presentation-create-your-own-accessible-smart-home-2025}
 
@@ -7905,6 +8553,20 @@ Training on accessible smart-home devices, consumer electronics, voice assistant
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/smart-speaking-to-the-smart-speaker/)
 
+### [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72) (2026)](https://pinecast.com/listen/f4e91241-f269-4682-891f-5aa192d50c30.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026}
+
+**Description:** Continues the smart home series with security systems, doorbells, the kitchen and health devices, and explains braille status cells in iOS.
+
+**Length:** 1 hour 5 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/f4e91241/more-on-the-smart-home-an-inaccessible-ray-bam-meta-repair-experience-and-ios-status-cells-explained)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/more-smart-home-inaccessible-ray-ban-meta-repair)
+
 ### [Review and Demonstration of the Samsung TU8500 Smart TV from a Blindness Perspective (Episode 43) (2020)](https://pinecast.com/listen/bc32db13-c4e2-4481-8e8d-0123379c0f07.mp3?aid=dfb4a4d9-e559-4b00-8ebe-9ead3ab470a5.mp3) {#presentation-review-and-demonstration-of-the-samsung-tu8500-smart-tv-from-a-blindness-perspective-episode-43-2020}
 
 **Description:** It was necessary to return our Sony X8500G and replace it with one from the Samsung 2020 range, the 55-inch TU8500.
@@ -7929,9 +8591,37 @@ Training on accessible smart-home devices, consumer electronics, voice assistant
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/many-faces-of-bard/)
 
-## Technology Basics and Productivity (6) {#technology-basics-and-productivity}
+## Technology Basics and Productivity (16) {#technology-basics-and-productivity}
 
 Training on general computer skills, productivity tools, common applications, and practical technology workflows.
+
+### [A Comprehensive Look at 1Password (Access On Episode 65) (2026)](https://pinecast.com/listen/1b1eb9d0-fd98-4443-bc8f-b1e7233fb66e.mp3?source=rss&ext=asset.mp3) {#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026}
+
+**Description:** Highlights of NFB's webinar on 1Password: a unique password for every sign-in, passkeys, and storing other sensitive data with a screen reader.
+
+**Length:** 1 hour 14 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/1b1eb9d0/a-comprehensive-look-at-1password)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/comprehensive-look-1password)
+
+### [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76) (2026)](https://pinecast.com/listen/5de0a82d-3765-4713-a238-c0ffa61ecfd3.mp3?source=rss&ext=asset.mp3) {#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026}
+
+**Description:** Explains how to set up a private network with Tailscale and how to rearrange apps on the Windows taskbar with a screen reader.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/5de0a82d/create-your-own-private-secure-network-with-tailscale-a-new-smart-scale-from-renpho-and-moving-apps-on-the-windows-taskbar)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/create-your-own-private-secure-network-tailscale)
 
 ### [Focus Element (Module 2) (Year unknown)](https://www.section508.gov/~assets/videos/training-video-andi-02-oc.mp4) {#presentation-focus-element-module-2-year-unknown}
 
@@ -7940,6 +8630,42 @@ Training on general computer skills, productivity tools, common applications, an
 **Length:** 2 min
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/web-software/andi-training-videos/focus-element/)
+
+### [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25) (2025)](https://pinecast.com/listen/bbabddfa-fad9-4686-b0be-58fef61eef24.mp3?source=rss&ext=asset.mp3) {#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025}
+
+**Description:** Guides a screen reader user through Google Meet and shows how to control a Bosch dishwasher accessibly.
+
+**Length:** 59 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/bbabddfa/a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers)
+
+### [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24) (2025)](https://pinecast.com/listen/2be9515e-2294-462c-932b-793ee54ac4ee.mp3?source=rss&ext=asset.mp3) {#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025}
+
+**Description:** Guides a screen reader user through joining and taking part in Microsoft Teams meetings, and finding audio description on YouTube TV.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/2be9515e/a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-samsung-smart-things-accessibility-regression)
+
+### [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28) (2025)](https://pinecast.com/listen/beba83c2-e382-4faa-90c9-8131d39adf72.mp3?source=rss&ext=asset.mp3) {#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025}
+
+**Description:** Explains how to host and attend Zoom meetings with a screen reader and how to shop the NFB's Independence Market online.
+
+**Length:** 1 hour 5 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/beba83c2/shop-online-at-the-nfb-s-independence-market-and-hosting-and-attending-zoom-meetings)
 
 ### [How to Change Your AppleID Email Address (2019)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1207.mp3) {#presentation-how-to-change-your-appleid-email-address-2019}
 
@@ -7955,6 +8681,32 @@ Training on general computer skills, productivity tools, common applications, an
 
 **Source:** [Dolphin Computer Access](https://yourdolphin.com/SuperNova-Training)
 
+### [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91) (2026)](https://pinecast.com/listen/b4ee0cfc-18ad-4cd6-a536-50d89af81a45.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026}
+
+**Description:** Concludes the seminar on structured discovery in learning technology, with ways blind people scan and keep printed receipts.
+
+**Length:** 58 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/b4ee0cfc/more-on-structured-discovery-in-tech-processing-printed-receipts-and-touch-screens-on-airlines)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/more-structured-discovery-tech-processing)
+
+### [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23) (2025)](https://pinecast.com/listen/9bd70df2-48a8-48a8-b35d-af76ecf519ea.mp3?source=rss&ext=asset.mp3) {#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025}
+
+**Description:** Shares tips for taking part in online meetings with a screen reader, with a look at Perplexity's assistant on iPhone.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/9bd70df2/online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control)
+
 ### [Productivity Tools in Windows 11 (Year unknown)](https://www.youtube.com/watch?v=TIpFJz-WFzM) {#presentation-productivity-tools-in-windows-11-year-unknown}
 
 **Description:** Introduces two new features in Windows 11 -- Focus Assist and Focus Sessions -- and reveals how they can help you be more productive at work.
@@ -7967,6 +8719,20 @@ Training on general computer skills, productivity tools, common applications, an
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=ImAkoHXqHXg)
 
+### [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30) (2025)](https://pinecast.com/listen/fa8d2639-afe9-4482-9310-dc799429885e.mp3?source=rss&ext=asset.mp3) {#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025}
+
+**Description:** Compares Windows email clients for screen reader users, with a preview of convention tech events and autonomous vehicle advocacy.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/fa8d2639/plenty-of-tech-discussion-at-national-convention-our-advocacy-on-autonomous-vehicles-and-the-search-for-the-perfect-windows-email-client)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/plenty-tech-discussion-national-convention-our)
+
 ### [Unbox Your Code Jumper: Out-of-the-Box Ideas for Getting Started with STEM (2022)](https://www.youtube.com/watch?v=GjNSTRLA9ig) {#presentation-unbox-your-code-jumper-out-of-the-box-ideas-for-getting-started-with-stem-2022}
 
 **Description:** You’ve purchased a Code Jumper, now what? Get out your kit and play along with Robin Lowell and APH. We’ll unbox our Code Jumpers, examine the components, and build a program in this hands-on webinar.
@@ -7975,7 +8741,33 @@ Training on general computer skills, productivity tools, common applications, an
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
-## Web Accessibility and Development (53) {#web-accessibility-and-development}
+### [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](https://pinecast.com/listen/4d8acb39-9a8b-49b0-afdc-62daab1a6e32.mp3?source=rss&ext=asset.mp3) {#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026}
+
+**Description:** Applies structured discovery, a way of learning by exploring and reasoning, to learning new technology.
+
+**Length:** 1 hour 4 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/4d8acb39/using-principles-of-structured-discovery-when-learning-technology)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/using-principles-structured-discovery-when-learning)
+
+### [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](https://pinecast.com/listen/40964d81-ee02-4865-93b5-2ce2b95cfa7d.mp3?source=rss&ext=asset.mp3) {#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025}
+
+**Description:** Guides a screen reader user through Webex meetings, with news of the NFB's partnership with Innosearch.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/40964d81/the-nfb-and-innosearch-announce-a-strategic-partnership-working-with-webex-online-meetings-and-would-people-use-dectalk-on-an-iphone)
+
+## Web Accessibility and Development (57) {#web-accessibility-and-development}
 
 Training on designing, developing, testing, and maintaining accessible websites, web applications, and digital content.
 
@@ -8239,6 +9031,20 @@ Training on designing, developing, testing, and maintaining accessible websites,
 
 **Source:** [AT3 Center](https://at3center.net/webinars/)
 
+### [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85) (2026)](https://pinecast.com/listen/a6b79ff8-4404-4b23-8e5d-ca027d29488d.mp3?source=rss&ext=asset.mp3) {#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026}
+
+**Description:** Concludes the website series with site builders such as Ghost and Micro.blog, and reviews the Plaud Note Pro recorder.
+
+**Length:** 1 hour 1 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/a6b79ff8/more-on-creating-websites-from-a-blindness-perspective-and-the-bitter-sweet-experience-of-using-plaud-note-pro)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/more-creating-websites-blindness-perspective-and)
+
 ### [Nice Threads! Code Jumper Lesson 4 and Core Practices in Computer Science Instruction (2021)](https://www.youtube.com/watch?v=KZ-Iufqd3a4) {#presentation-nice-threads-code-jumper-lesson-4-and-core-practices-in-computer-science-instruction-2021}
 
 **Description:** Code Jumper supports all students in developing the seven core practices identified in the K-12 Computer Science Framework. Through an examination of Lesson 4: Threads, we will highlight each core practice. Also discuss how students can collaborate with Code Jumper to develop a foundation of computer coding knowledge.
@@ -8263,6 +9069,34 @@ Training on designing, developing, testing, and maintaining accessible websites,
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/web-software/andi-training-videos/page-language/)
 
+### [Part One of Our Look at Creating Websites (Access On Episode 83) (2026)](https://pinecast.com/listen/9af44b6d-1645-42bc-9c82-a9e232592cd0.mp3?source=rss&ext=asset.mp3) {#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026}
+
+**Description:** Begins the highlights of NFB's webinar on creating websites as a blind person, from how the web works to semantic structure.
+
+**Length:** 56 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/9af44b6d/part-one-of-our-look-at-creating-websites)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-podcast/part-one-our-look-creating-websites)
+
+### [Part Two of Our Look at Creating Websites (Access On Episode 84) (2026)](https://pinecast.com/listen/ca7457e5-acb7-4cf0-a237-8e447200593d.mp3?source=rss&ext=asset.mp3) {#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026}
+
+**Description:** Continues the webinar on creating websites, covering content management systems such as WordPress and Drupal.
+
+**Length:** 1 hour 10 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/ca7457e5/part-two-of-our-look-at-creating-websites)
+
+- [Transcript](https://nfb.org/resources/publications-and-media/access-on-podcast/part-two-our-look-creating-websites)
+
 ### [Principles of Accessibility Testing (Part 3) (2025)](https://www.youtube.com/watch?v=sS-m67aZdL4) {#presentation-principles-of-accessibility-testing-part-3-2025}
 
 **Description:** Introduces principles for evaluating software and websites for accessibility, including examples of accessible and inaccessible experiences and how accessibility information supports technology procurement.
@@ -8272,6 +9106,18 @@ Training on designing, developing, testing, and maintaining accessible websites,
 **Series:** § 7-910 Equivalent Access Training Modules
 
 **Source:** [National Federation of the Blind](https://www.youtube.com/@NationsBlind)
+
+### [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62) (2026)](https://pinecast.com/listen/ba88abd5-4352-4d85-aba4-779ba1679219.mp3?source=rss&ext=asset.mp3) {#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026}
+
+**Description:** Explains what Section 508 requires of federal technology and how well it is enforced, with guests from the U.S. Access Board.
+
+**Length:** 1 hour 5 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/ba88abd5/change-of-leadership-at-vispero-and-section-508-of-the-rehabilitation-act-what-are-its-provisions-and-how-well-is-it-being-enforced)
 
 ### [Social Media and Email Marketing Accessibility (2021)](https://www.youtube.com/watch?v=q9QjKEEpH-w) {#presentation-social-media-and-email-marketing-accessibility-2021}
 
@@ -8365,7 +9211,7 @@ Training on designing, developing, testing, and maintaining accessible websites,
 
 **Source:** [University of Washington](https://www.washington.edu/accesstech/training/webinars/web20220217/)
 
-## Miscellaneous (70) {#miscellaneous}
+## Miscellaneous (73) {#miscellaneous}
 
 Instructional technology and accessibility presentations that meet the directory criteria but do not fit another category well.
 
@@ -8395,14 +9241,6 @@ Instructional technology and accessibility presentations that meet the directory
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=ZoOW8NThdX4)
 
-### [Accessible Design is Good Design -- At a Glance (Year unknown)](https://www.youtube.com/watch?v=gUmZdCo8ZIk) {#presentation-accessible-design-is-good-design-at-a-glance-year-unknown}
-
-**Description:** This short video examines the first three rules of Schneiderman's Eight Golden Rules of User Interface Design, and provides examples of each.
-
-**Length:** 2 min
-
-**Source:** [Microsoft](https://www.youtube.com/watch?v=gUmZdCo8ZIk)
-
 ### [Accessible Design is Good Design (Part 2) -- At a Glance (Year unknown)](https://www.youtube.com/watch?v=9TtHDqByMEM) {#presentation-accessible-design-is-good-design-part-2-at-a-glance-year-unknown}
 
 **Description:** This short video examines rules four through six of Schneiderman's Eight Golden Rules of User Interface Design, and provides examples of each.
@@ -8418,6 +9256,26 @@ Instructional technology and accessibility presentations that meet the directory
 **Length:** 1 min
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=WiIh1EzfBGc)
+
+### [Accessible Design is Good Design -- At a Glance (Year unknown)](https://www.youtube.com/watch?v=gUmZdCo8ZIk) {#presentation-accessible-design-is-good-design-at-a-glance-year-unknown}
+
+**Description:** This short video examines the first three rules of Schneiderman's Eight Golden Rules of User Interface Design, and provides examples of each.
+
+**Length:** 2 min
+
+**Source:** [Microsoft](https://www.youtube.com/watch?v=gUmZdCo8ZIk)
+
+### [Accessible Online Shopping (Access On Episode 53) (2025)](https://pinecast.com/listen/5f04fc73-31ac-44f8-8337-04fc73813fb1:5c4dc251-b422-41a4-8656-692eee6c8051.mp3?source=rss&ext=asset.mp3) {#presentation-accessible-online-shopping-access-on-episode-53-2025}
+
+**Description:** Explains ways to shop online accessibly, including AI shopping assistants such as Innosearch, Amazon Rufus and Walmart Sparky.
+
+**Length:** 1 hour 10 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/5f04fc73/accessible-online-shopping)
 
 ### [Adding Alternate Text to Images in Google Slides (2024)](https://www.youtube.com/watch?v=myu0LWOthRE) {#presentation-adding-alternate-text-to-images-in-google-slides-2024}
 
@@ -8503,15 +9361,15 @@ Instructional technology and accessibility presentations that meet the directory
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/spreadsheets/aed-cop-xlsx02/)
 
-### [Exploring Technology: Different Ways of Accessing the Printed Word (Year unknown)](https://www.youtube.com/watch?v=ecXIAgGF1F0) {#presentation-exploring-technology-different-ways-of-accessing-the-printed-word-year-unknown}
-
-**Source:** [Vision Australia](https://visionaustralia.org/technology-products/resources/webinars)
-
 ### [Exploring Technology Webinar 5 - Apple (Year unknown)](https://www.youtube.com/watch?v=57-rws8kjtw) {#presentation-exploring-technology-webinar-5-apple-year-unknown}
 
 **Source:** [Vision Australia](https://visionaustralia.org/technology-products/resources/webinars)
 
 ### [Exploring Technology with David Woodbridge - Back to School (Year unknown)](https://www.youtube.com/watch?v=9TV_37ByNRo) {#presentation-exploring-technology-with-david-woodbridge-back-to-school-year-unknown}
+
+**Source:** [Vision Australia](https://visionaustralia.org/technology-products/resources/webinars)
+
+### [Exploring Technology: Different Ways of Accessing the Printed Word (Year unknown)](https://www.youtube.com/watch?v=ecXIAgGF1F0) {#presentation-exploring-technology-different-ways-of-accessing-the-printed-word-year-unknown}
 
 **Source:** [Vision Australia](https://visionaustralia.org/technology-products/resources/webinars)
 
@@ -8701,6 +9559,18 @@ Instructional technology and accessibility presentations that meet the directory
 
 **Source:** [U.S. General Services Administration](https://www.section508.gov/training/web-software/andi-training-videos/andi-page-title/)
 
+### [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7) (2025)](https://pinecast.com/listen/1f2a3fb8-c687-43a4-9f55-b731195d22ec.mp3?source=rss&ext=asset.mp3) {#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025}
+
+**Description:** Reviews the Plaud NotePin wearable recorder and compares accessible ways to learn another language.
+
+**Length:** 1 hour
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/1f2a3fb8/the-plaud-notepin-what-s-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback)
+
 ### [Saving in the .xlsx Format with a Descriptive Filename (Module 10) (Year unknown)](https://www.section508.gov/~assets/videos/training-video-xlsx-10-oc.mp4) {#presentation-saving-in-the-xlsx-format-with-a-descriptive-filename-module-10-year-unknown}
 
 **Description:** Discover how a descriptive file name identifying the worksheet or its purpose helps everyone, including people with disabilities, locate, open, and switch between documents.
@@ -8777,6 +9647,18 @@ Instructional technology and accessibility presentations that meet the directory
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=dLCz7RLhM-E)
 
+### [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49) (2025)](https://pinecast.com/listen/6b212171-434a-41ed-8994-42257a822d65.mp3?source=rss&ext=asset.mp3) {#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025}
+
+**Description:** Highlights of NFB's webinar on technology self-advocacy, with a survey of the smart glasses market.
+
+**Length:** 1 hour 9 min
+
+**Presenter:** Jonathan Mosen
+
+**Series:** Access On
+
+**Source:** [National Federation of the Blind](https://accesson.pinecast.co/episode/6b212171/tips-on-advocating-for-better-technology-outcomes-meta-ai-comes-to-puerto-rico-and-a-look-at-the-smart-glasses-market)
+
 ### [UIA Element Properties - At a Glance (Part 2) (Year unknown)](https://www.youtube.com/watch?v=DTRQkZ6C9AM) {#presentation-uia-element-properties-at-a-glance-part-2-year-unknown}
 
 **Description:** Explains and demonstrates the technology topic covered in “Part 2 UIA Element Properties - At a Glance.”
@@ -8839,36 +9721,67 @@ Instructional technology and accessibility presentations that meet the directory
 
 ### 2026
 
+- [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70)](#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026)
 - [Advanced Searching on the DA2](#presentation-advanced-searching-on-the-da2-2026)
+- [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102)](#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026)
 - [Aira Goes Wearable Again: Unlocking Freedom with Meta Glasses](#presentation-aira-goes-wearable-again-unlocking-freedom-with-meta-glasses-2026)
+- [All the News About NFB-NEWSLINE (Access On Episode 98)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
 - [AppleVis Extra 114: Blind Developer Showcase: A Chat with Ashley Cox of Simulcast](#presentation-applevis-extra-114-blind-developer-showcase-a-chat-with-ashley-cox-of-simulcast-2026)
 - [AppleVis Extra 115: Blind Developer Showcase: A Chat with Quinton Williams of VAL: Voice, Alarm & Chimes](#presentation-applevis-extra-115-blind-developer-showcase-a-chat-with-quinton-williams-of-val-voice-alarm-chimes-2026)
 - [Automatic Downloading on the DA2](#presentation-automatic-downloading-on-the-da2-2026)
 - [BARD Mobile for Android](#presentation-bard-mobile-for-android-2026)
+- [Beginning Our Series on the Smart Home (Access On Episode 71)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
+- [BlindShell Classic 3 Review (Access On Episode 103)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
 - [Braille Brain 101: Introduction to Units, Lessons and Navigation](#presentation-braille-brain-101-introduction-to-units-lessons-and-navigation-2026)
+- [The BrailleNote Evolve from HumanWare (Access On Episode 80)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
 - [Building the Future: Jenine Stanley Explains Aira's New Build AI Program](#presentation-building-the-future-jenine-stanley-explains-aira-s-new-build-ai-program-2026)
+- [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
+- [A Comprehensive Look at 1Password (Access On Episode 65)](#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026)
+- [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99)](#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026)
+- [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89)](#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026)
+- [Concluding Our Look at the Smart Home (Access On Episode 73)](#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026)
 - [Create accessible forms in Acrobat](#presentation-create-accessible-forms-in-acrobat-2026)
 - [Create an accessible PDF from Word](#presentation-create-an-accessible-pdf-from-word-2026)
 - [Create an accessible PDF in Acrobat](#presentation-create-an-accessible-pdf-in-acrobat-2026)
+- [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76)](#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026)
 - [A Demonstration and Walkthrough of Be My Eyes for Mac](#presentation-a-demonstration-and-walkthrough-of-be-my-eyes-for-mac-2026)
 - [Deyesfree : an Accessible Dice Roller for iPhone and Apple Watch](#presentation-deyesfree-an-accessible-dice-roller-for-iphone-and-apple-watch-2026)
+- [The Dot Pad Multiline Braille Tablet (Access On Episode 60)](#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026)
 - [Explore the importance of accessible PDF files](#presentation-explore-the-importance-of-accessible-pdf-files-2026)
 - [From Gestures to Jobs: Learning Assistive Tech That Actually Matters](#presentation-from-gestures-to-jobs-learning-assistive-tech-that-actually-matters-2026)
+- [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58)](#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026)
+- [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59)](#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026)
 - [How to Disable Hot Corners on macOS: and Why You Might Wish to as a VoiceOver User](#presentation-how-to-disable-hot-corners-on-macos-and-why-you-might-wish-to-as-a-voiceover-user-2026)
 - [How to Limit the Maximum Charge of Your Mac's Battery](#presentation-how-to-limit-the-maximum-charge-of-your-mac-s-battery-2026)
+- [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75)](#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026)
 - [How to Manage Login Items on macOS](#presentation-how-to-manage-login-items-on-macos-2026)
 - [How to Use the Microsoft Word Accessibility Checker (and Its Real Limitations)](#presentation-how-to-use-the-microsoft-word-accessibility-checker-and-its-real-limitations-2026)
+- [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106)](#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026)
 - [iPhone 17e: Unboxing, First Impressions, and Hands-On with VoiceOver](#presentation-iphone-17e-unboxing-first-impressions-and-hands-on-with-voiceover-2026)
 - [July 2026 Smart Speaking To The Smart Speaker, Updated Preference Options in the My Talking Books Skill on Alexa Part 1](#presentation-july-2026-smart-speaking-to-the-smart-speaker-updated-preference-options-in-the-my-talking-books-skill-on-alexa-part-1-2026)
 - [Learn the basics of tagging for accessibility](#presentation-learn-the-basics-of-tagging-for-accessibility-2026)
 - [Let Acrobat help you make accessible PDFs](#presentation-let-acrobat-help-you-make-accessible-pdfs-2026)
+- [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74)](#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026)
+- [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68)](#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026)
 - [Make scanned documents accessible in Acrobat](#presentation-make-scanned-documents-accessible-in-acrobat-2026)
 - [Make your PDF accessible with a guided action](#presentation-make-your-pdf-accessible-with-a-guided-action-2026)
+- [Making Music with AI, and AI-Assisted Coding (Access On Episode 87)](#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026)
 - [March 2026 Smart Speaking To The Smart Speaker, More About Searching for Books in the My Talking Book Skill on Alexa](#presentation-march-2026-smart-speaking-to-the-smart-speaker-more-about-searching-for-books-in-the-my-talking-book-skill-on-alexa-2026)
+- [More from Our AI Seminar (Access On Episode 88)](#presentation-more-from-our-ai-seminar-access-on-episode-88-2026)
+- [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85)](#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026)
+- [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91)](#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026)
+- [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72)](#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026)
 - [Navigating DAISY Files on Your eReader](#presentation-navigating-daisy-files-on-your-ereader-2026)
 - [NVDA Coach: from First Keystroke to Confidence---A Free Tool Changing How NVDA Is Learned](#presentation-nvda-coach-from-first-keystroke-to-confidence-a-free-tool-changing-how-nvda-is-learned-2026)
+- [NVDA in the Past, Present, and Future (Access On Episode 66)](#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026)
+- [An Overview of Outdoor Wayfinding Technology (Access On Episode 104)](#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026)
+- [An Overview of Some Accessible Games (Access On Episode 101)](#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026)
+- [Part One of Our Look at Creating Websites (Access On Episode 83)](#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026)
+- [Part Two of Our Look at Creating Websites (Access On Episode 84)](#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026)
 - [Research Reimagined: Mastering Google's NotebookLM with JAWS](#presentation-research-reimagined-mastering-google-s-notebooklm-with-jaws-2026)
+- [A Review of iOS 27 (Access On Episode 95)](#presentation-a-review-of-ios-27-access-on-episode-95-2026)
 - [Road to the National Coding Symposium 2026: BT Code](#presentation-road-to-the-national-coding-symposium-2026-bt-code-2026)
+- [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62)](#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026)
 - [Set up your workspace for accessible PDFs](#presentation-set-up-your-workspace-for-accessible-pdfs-2026)
 - [Signing Up For The My Talking Book Skill On Alexa Post Beta](#presentation-signing-up-for-the-my-talking-book-skill-on-alexa-post-beta-2026)
 - [Six Tips for Managing Complex Documents with JAWS](#presentation-six-tips-for-managing-complex-documents-with-jaws-2026)
@@ -8882,9 +9795,12 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tek Talk Welcomes Joel Zimba and Rachel Ramos, HumanWare Product Specialists, to Discuss the New BrailleNote Evolve](#presentation-tek-talk-welcomes-joel-zimba-and-rachel-ramos-humanware-product-specialists-to-discuss-the-new-braillenote-evolve-2026)
 - [Ten Tips for Accessing OneDrive Online with JAWS](#presentation-ten-tips-for-accessing-onedrive-online-with-jaws-2026)
 - [Tiera Confident Independent Navigation with AI](#presentation-tiera-confident-independent-navigation-with-ai-2026)
+- [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78)](#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026)
 - [Typing Special Characters Using Your NLS eReader](#presentation-typing-special-characters-using-your-nls-ereader-2026)
 - [Typing Text Using the DA2](#presentation-typing-text-using-the-da2-2026)
 - [Use Track Changes and Comments to Revise Word Documents with JAWS](#presentation-use-track-changes-and-comments-to-revise-word-documents-with-jaws-2026)
+- [Using AI to Improve Productivity on the Job (Access On Episode 63)](#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026)
+- [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
 - [Using Your eReader with Your Android Phone](#presentation-using-your-ereader-with-your-android-phone-2026)
 - [Using Your eReader with Your iPhone](#presentation-using-your-ereader-with-your-iphone-2026)
 - [WikiTrip: VoiceOver-Accessible Wikipedia-Powered Audio Guide for Road Trips on iOS](#presentation-wikitrip-voiceover-accessible-wikipedia-powered-audio-guide-for-road-trips-on-ios-2026)
@@ -8896,31 +9812,42 @@ Instructional technology and accessibility presentations that meet the directory
 - [3 Ways to Enhance PDF Accessibility with AI](#presentation-3-ways-to-enhance-pdf-accessibility-with-ai-2025)
 - [4 Ways to Tag a PDF Using Adobe Acrobat Pro DC](#presentation-4-ways-to-tag-a-pdf-using-adobe-acrobat-pro-dc-2025)
 - [5 PDF Accessibility Pro Tips \| Adobe Acrobat](#presentation-5-pdf-accessibility-pro-tips-adobe-acrobat-2025)
-- [A Demonstration and Walkthrough of Multi-User Support on macOS](#presentation-a-demonstration-and-walkthrough-of-multi-user-support-on-macos-2025)
-- [A Demonstration of Screen Sharing with VoiceOver on macOS](#presentation-a-demonstration-of-screen-sharing-with-voiceover-on-macos-2025)
-- [A Look into Alfred for Mac: Part 1 Overview of Alfred's Features and Functionalities](#presentation-a-look-into-alfred-for-mac-part-1-overview-of-alfred-s-features-and-functionalities-2025)
-- [A Look into Alfred for Mac: Part 2 Guide to the Settings Window and Overall Settings](#presentation-a-look-into-alfred-for-mac-part-2-guide-to-the-settings-window-and-overall-settings-2025)
-- [A Look into Alfred for Mac: Part 3 How to Clear the Trash, Reboot the Computer, and Perform Other Tasks Using Alfred Keywords](#presentation-a-look-into-alfred-for-mac-part-3-how-to-clear-the-trash-reboot-the-computer-and-perform-other-tasks-using-alfred-keywords-2025)
-- [A Look into Alfred for Mac: Part 4 Power User Tips for System Control & Clipboard Magic](#presentation-a-look-into-alfred-for-mac-part-4-power-user-tips-for-system-control-clipboard-magic-2025)
+- [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
 - [Accessibility First: How to choose the right phone or computer](#presentation-accessibility-first-how-to-choose-the-right-phone-or-computer-2025)
 - [Accessibility Testing Demonstrations (Part 4)](#presentation-accessibility-testing-demonstrations-part-4-2025)
+- [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
+- [Accessible Online Shopping (Access On Episode 53)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
 - [Accessible PDF Forms Made Easy \| Word to PDF](#presentation-accessible-pdf-forms-made-easy-word-to-pdf-2025)
+- [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8)](#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025)
 - [ADA Title II 2024 Rule: PDF Accessibility Requirements for U.S. Government Websites](#presentation-ada-title-ii-2024-rule-pdf-accessibility-requirements-for-u-s-government-websites-2025)
 - [Advanced PDF Tagging Techniques: Forms](#presentation-advanced-pdf-tagging-techniques-forms-2025)
 - [AI apps for everyday accessibility. 25-Feb-2025](#presentation-ai-apps-for-everyday-accessibility-25-feb-2025-2025)
+- [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16)](#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025)
+- [The Alt Media Files \| Accommodations for Students \| Episode 1](#presentation-the-alt-media-files-accommodations-for-students-episode-1-2025)
+- [The Alt Media Files \| Accommodations for Students \| Episode 2](#presentation-the-alt-media-files-accommodations-for-students-episode-2-2025)
+- [The Alt Media Files \| Accommodations for Students \| Episode 3](#presentation-the-alt-media-files-accommodations-for-students-episode-3-2025)
 - [Analyzing Data When You Are Blind or Have Low Vision](#presentation-analyzing-data-when-you-are-blind-or-have-low-vision-2025)
 - [AppleVis Extra #112: Stephen Lovely on Rethinking Visual Accessibility with Vision AI Assistant](#presentation-applevis-extra-112-stephen-lovely-on-rethinking-visual-accessibility-with-vision-ai-assistant-2025)
+- [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43)](#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025)
+- [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
 - [BARD 2.0 Tips and Tricks to Improve Your Experience](#presentation-bard-2-0-tips-and-tricks-to-improve-your-experience-2025)
 - [BARD 2.0 Website](#presentation-on-bard-2-0-website-2025)
 - [BITS Has the Solutions: Empowering Blind Tech Users Through Community, Training, and Opportunity](#presentation-bits-has-the-solutions-empowering-blind-tech-users-through-community-training-and-opportunity-2025)
 - [Bridging Access to Braille: an In-Depth Look at Braille Access on iOS 26](#presentation-bridging-access-to-braille-an-in-depth-look-at-braille-access-on-ios-26-2025)
+- [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
 - [Classic Vs. Unified: Choosing Your Phone View on iOS](#presentation-classic-vs-unified-choosing-your-phone-view-on-ios-2025)
 - [Comments and Formatting Marks Are Not Accessible \| MS Word Accessibility](#presentation-comments-and-formatting-marks-are-not-accessible-ms-word-accessibility-2025)
 - [Compact Vs Classic: Choosing Your Safari Tab Style](#presentation-compact-vs-classic-choosing-your-safari-tab-style-2025)
+- [Comparing Apples and Androids (Access On Episode 37)](#presentation-comparing-apples-and-androids-access-on-episode-37-2025)
+- [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48)](#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025)
+- [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35)](#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025)
 - [Convert PowerPoint to PDF and Maintain Document Structure](#presentation-convert-powerpoint-to-pdf-and-maintain-document-structure-2025)
 - [Create Your Own Accessible Smart Home](#presentation-create-your-own-accessible-smart-home-2025)
 - [Creating Accessible Documents and Slides: Microsoft, Google, and Canva](#presentation-creating-accessible-documents-and-slides-microsoft-google-and-canva-2019)
 - [Creating Accessible Math Content in Canvas LMS](#presentation-creating-accessible-math-content-in-canvas-lms-2025)
+- [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19)](#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025)
+- [A Demonstration and Walkthrough of Multi-User Support on macOS](#presentation-a-demonstration-and-walkthrough-of-multi-user-support-on-macos-2025)
+- [A Demonstration of Screen Sharing with VoiceOver on macOS](#presentation-a-demonstration-of-screen-sharing-with-voiceover-on-macos-2025)
 - [Digital Accessibility and Equivalent Access Requirements (Part 1)](#presentation-digital-accessibility-and-equivalent-access-requirements-part-1-2025)
 - [Digitize Your Braille Writer: Introducing Paige Connect](#presentation-digitize-your-braille-writer-introducing-paige-connect-2025)
 - [Document Accessibility Boutique](#presentation-document-accessibility-boutique-2025)
@@ -8929,12 +9856,16 @@ Instructional technology and accessibility presentations that meet the directory
 - [Duxbury Braille Translator: Macros and Math](#presentation-duxbury-braille-translator-macros-and-math-2025)
 - [Duxbury Braille Translator: My First Document](#presentation-duxbury-braille-translator-my-first-document-2025)
 - [Duxbury Braille Translator: Working in an Existing Document and Using Microsoft Word](#presentation-duxbury-braille-translator-working-in-an-existing-document-and-using-microsoft-word-2025)
+- [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20)](#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025)
+- [The European Accessibility Act and PDFs](#presentation-the-european-accessibility-act-and-pdfs-2025)
+- [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50)](#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025)
 - [Everyday Use Examples](#presentation-everyday-use-examples-2025)
 - [Everyday Use Examples Part 2](#presentation-everyday-use-examples-part-2-2025)
 - [Experience New macOS Beta Software with Confidence: Dual Boot macOS and Run Beta Software Alongside the Latest Public Release of macOS](#presentation-experience-new-macos-beta-software-with-confidence-dual-boot-macos-and-run-beta-software-alongside-the-latest-public-release-of-macos-2025)
 - [Export Google Docs to Tagged PDF \| Google Docs Update](#presentation-export-google-docs-to-tagged-pdf-google-docs-update-2025)
 - [February 2025 program on Navigating Daisy Books with NLS Braille eReaders](#presentation-february-2025-program-on-navigating-daisy-books-with-nls-braille-ereaders-2025)
 - [Finding Your Way Home in a (Home) Buttonless World: Using an iOS Device Without a Home Button the Ears Edition](#presentation-finding-your-way-home-in-a-home-buttonless-world-using-an-ios-device-without-a-home-button-the-ears-edition-2025)
+- [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51)](#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025)
 - [From WAV to MP3: Audio Made Easy with VLC for the Mac](#presentation-from-wav-to-mp3-audio-made-easy-with-vlc-for-the-mac-2025)
 - [Getting Started with Numbers on Mac: Lesson 1 -- Accessible Table Layout & Editing](#presentation-getting-started-with-numbers-on-mac-lesson-1-accessible-table-layout-editing-2025)
 - [Getting Started with Numbers on Mac: Lesson 2 - Table Formatting and Headers for Columns and Rows](#presentation-getting-started-with-numbers-on-mac-lesson-2-table-formatting-and-headers-for-columns-and-rows-2025)
@@ -8946,6 +9877,9 @@ Instructional technology and accessibility presentations that meet the directory
 - [Goodbye 9 Minutes --- Hello Custom Snooze! in Alarm on iOS](#presentation-goodbye-9-minutes-hello-custom-snooze-in-alarm-on-ios-2025)
 - [Google Doc to Accessible PDF \| ABBYY FineReader & Adobe Acrobat Pro DC](#presentation-google-doc-to-accessible-pdf-abbyy-finereader-adobe-acrobat-pro-dc-2025)
 - [Google Docs Accessibility: a Comprehensive Review](#presentation-google-docs-accessibility-a-comprehensive-review-2025)
+- [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25)](#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025)
+- [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24)](#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025)
+- [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28)](#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025)
 - [How to Add a Table Summary in Adobe Acrobat Pro DC](#presentation-how-to-add-a-table-summary-in-adobe-acrobat-pro-dc-2025)
 - [How to Add Alternate Text to Images in Adobe Acrobat Pro DC](#presentation-how-to-add-alternate-text-to-images-in-adobe-acrobat-pro-dc-2025)
 - [How to Add and Make Hyperlinks Accessible in Microsoft Word](#presentation-how-to-add-and-make-hyperlinks-accessible-in-microsoft-word-2025)
@@ -9001,19 +9935,34 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Write Alt Text for Graphs, Charts, and Diagrams for Math and STEM Content](#presentation-how-to-write-alt-text-for-graphs-charts-and-diagrams-for-math-and-stem-content-2025)
 - [In This TekTalk Presentation, Ron Miller Will Present Some Tips on Reading Electronic Books](#presentation-in-this-tektalk-presentation-ron-miller-will-present-some-tips-on-reading-electronic-books-2025)
 - [Inappropriate Nesting of Heading Tags in PDF Remediation](#presentation-inappropriate-nesting-of-heading-tags-in-pdf-remediation-2025)
+- [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39)](#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025)
 - [iPhone 16e First Look: Unboxing, Setup, and Initial Impressions](#presentation-iphone-16e-first-look-unboxing-setup-and-initial-impressions-2025)
+- [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46)](#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025)
+- [A Look into Alfred for Mac: Part 1 Overview of Alfred's Features and Functionalities](#presentation-a-look-into-alfred-for-mac-part-1-overview-of-alfred-s-features-and-functionalities-2025)
+- [A Look into Alfred for Mac: Part 2 Guide to the Settings Window and Overall Settings](#presentation-a-look-into-alfred-for-mac-part-2-guide-to-the-settings-window-and-overall-settings-2025)
+- [A Look into Alfred for Mac: Part 3 How to Clear the Trash, Reboot the Computer, and Perform Other Tasks Using Alfred Keywords](#presentation-a-look-into-alfred-for-mac-part-3-how-to-clear-the-trash-reboot-the-computer-and-perform-other-tasks-using-alfred-keywords-2025)
+- [A Look into Alfred for Mac: Part 4 Power User Tips for System Control & Clipboard Magic](#presentation-a-look-into-alfred-for-mac-part-4-power-user-tips-for-system-control-clipboard-magic-2025)
 - [Making Educational Technology Accessible for All Students](#presentation-making-educational-technology-accessible-for-all-students-2025)
 - [March 2025 program on Book Navigation](#presentation-march-2025-program-on-book-navigation-2025)
 - [Microsoft Word Accessibility \| 2025 Updates](#presentation-microsoft-word-accessibility-2025-updates-2025)
+- [More on Podcast Creation from a Blindness Perspective (Access On Episode 34)](#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025)
+- [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33)](#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025)
+- [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21)](#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025)
 - [NLS Braille eReader Searching, Tips and Tricks](#presentation-nls-braille-ereader-searching-tips-and-tricks-2025)
 - [NLS eReader Settings](#presentation-nls-ereader-settings-2025)
+- [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23)](#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025)
 - [Paige Connect: Bringing Traditional Braille Writers into the Digital Age](#presentation-paige-connect-bringing-traditional-braille-writers-into-the-digital-age-2025)
 - [PDF Decision Tree for ADA Title II (Updated 2026)](#presentation-pdf-decision-tree-for-ada-title-ii-updated-2026-2025)
+- [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7)](#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025)
 - [Play, Learn, Braille: A Family’s Guide to Polly](#presentation-play-learn-braille-a-family-s-guide-to-polly-2025)
+- [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32)](#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025)
 - [Principles of Accessibility Testing (Part 3)](#presentation-principles-of-accessibility-testing-part-3-2025)
 - [Quick Tip: Sending Messenger Messages Hands-Free with Siri on iOS](#presentation-quick-tip-sending-messenger-messages-hands-free-with-siri-on-ios-2025)
 - [Quiet the Noise: Managing VoiceOver Sensory Overload on iOS](#presentation-quiet-the-noise-managing-voiceover-sensory-overload-on-ios-2025)
 - [Resetting Control Center in iOS: a Fresh Start](#presentation-resetting-control-center-in-ios-a-fresh-start-2025)
+- [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55)](#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025)
+- [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13)](#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025)
+- [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30)](#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025)
 - [Set up an Accessible Word Template for EASY Conversion to PDF](#presentation-set-up-an-accessible-word-template-for-easy-conversion-to-pdf-2025)
 - [Silent Safety: Exploring SoSecure by ADT, an iOS App for Emergency Assistance](#presentation-silent-safety-exploring-sosecure-by-adt-an-ios-app-for-emergency-assistance-2025)
 - [Six Essential Tips for Improving Your Gmail Experience with JAWS](#presentation-six-essential-tips-for-improving-your-gmail-experience-with-jaws-2025)
@@ -9034,11 +9983,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Ten Tips for Boosting Productivity When Using Google Sheets with JAWS](#presentation-ten-tips-for-boosting-productivity-when-using-google-sheets-with-jaws-2025)
 - [Ten Tips for Managing Windows 11 with JAWS](#presentation-ten-tips-for-managing-windows-11-with-jaws-2025)
 - [Testing the Reading Order of a PDF](#presentation-testing-the-reading-order-of-a-pdf-2025)
-- [The Alt Media Files \| Accommodations for Students \| Episode 1](#presentation-the-alt-media-files-accommodations-for-students-episode-1-2025)
-- [The Alt Media Files \| Accommodations for Students \| Episode 2](#presentation-the-alt-media-files-accommodations-for-students-episode-2-2025)
-- [The Alt Media Files \| Accommodations for Students \| Episode 3](#presentation-the-alt-media-files-accommodations-for-students-episode-3-2025)
-- [The European Accessibility Act and PDFs](#presentation-the-european-accessibility-act-and-pdfs-2025)
 - [Tidy up Instantly: the Mac Shortcut You Didn't Know You Needed](#presentation-tidy-up-instantly-the-mac-shortcut-you-didn-t-know-you-needed-2025)
+- [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49)](#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025)
 - [Tools You Can Use: BlindShell Classic 3](#presentation-tools-you-can-use-blindshell-classic-3-2025)
 - [Transform PDFs with AI-Powered OCR: Your Guide to PDFgear for Mac](#presentation-transform-pdfs-with-ai-powered-ocr-your-guide-to-pdfgear-for-mac-2025)
 - [Use JAWS PlaceMarkers to Mark Specific Locations in Documents, Spreadsheets, and on Web Pages](#presentation-use-jaws-placemarkers-to-mark-specific-locations-in-documents-spreadsheets-and-on-web-pages-2025)
@@ -9048,18 +9994,18 @@ Instructional technology and accessibility presentations that meet the directory
 - [What in the VPAT Is This? a Wake-Up Call for Accessibility in 2025](#presentation-what-in-the-vpat-is-this-a-wake-up-call-for-accessibility-in-2025-2025)
 - [What's New in iOS 26](#presentation-what-s-new-in-ios-26-2025)
 - [What's New in iOS 26 Accessibility](#presentation-what-s-new-in-ios-26-accessibility-2025)
+- [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
 - [Why I Left Skool.com: Building a Truly Accessible LMS for My Community](#presentation-why-i-left-skool-com-building-a-truly-accessible-lms-for-my-community-2025)
+- [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 - [Zoom PodTrak P4Next Review and Demonstration (Episode 41)](#presentation-zoom-podtrak-p4next-review-and-demonstration-episode-41-2025)
 
 ### 2024
 
 - [5 Tips to Boost Nonprofit Accessibility](#presentation-5-tips-to-boost-nonprofit-accessibility-2024)
-- [A Comprehensive Guide to Foxit Accessibility Features](#presentation-a-comprehensive-guide-to-foxit-accessibility-features-2024)
-- [A Demonstration and Overview of iPhone Mirroring](#presentation-a-demonstration-and-overview-of-iphone-mirroring-2024)
-- [A Demonstration and Walkthrough of VoiceOver Command Customization on macOS](#presentation-a-demonstration-and-walkthrough-of-voiceover-command-customization-on-macos-2024)
 - [Accessible Documents (Part 2: Presentations)](#presentation-accessible-documents-part-2-presentations-2019)
 - [Accessible PDFs Explained: Laws, Regulations, and Navigating the Tags Tree](#presentation-accessible-pdfs-explained-laws-regulations-and-navigating-the-tags-tree-2024)
 - [Adding Alternate Text to Images in Google Slides](#presentation-adding-alternate-text-to-images-in-google-slides-2024)
+- [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
 - [Are Documents Signed with Adobe Acrobat Sign Accessible?](#presentation-are-documents-signed-with-adobe-acrobat-sign-accessible-2024)
 - [Are Documents Signed with DocuSign Accessible? a Comparison with Adobe Sign](#presentation-are-documents-signed-with-docusign-accessible-a-comparison-with-adobe-sign-2024)
 - [BARD 2.0: An Introduction and Demonstration](#presentation-bard-2-0-bard-2-0-an-introduction-and-demonstration-2024)
@@ -9070,8 +10016,11 @@ Instructional technology and accessibility presentations that meet the directory
 - [Call Cleanup: Simplifying Your iPhone Call History](#presentation-call-cleanup-simplifying-your-iphone-call-history-2024)
 - [Canva Accessibility: How to Add Alt Text to Images in Canva](#presentation-canva-accessibility-how-to-add-alt-text-to-images-in-canva-2024)
 - [Canva Inaccessibility](#presentation-canva-inaccessibility-2024)
+- [A Comprehensive Guide to Foxit Accessibility Features](#presentation-a-comprehensive-guide-to-foxit-accessibility-features-2024)
 - [Creating Accessible PowerPoint Presentations with ChatGPT-4.0](#presentation-creating-accessible-powerpoint-presentations-with-chatgpt-4-0-2024)
 - [Creating Descriptive URLs and Links \| Section 508 for Word](#presentation-creating-descriptive-urls-and-links-section-508-for-word-2024)
+- [A Demonstration and Overview of iPhone Mirroring](#presentation-a-demonstration-and-overview-of-iphone-mirroring-2024)
+- [A Demonstration and Walkthrough of VoiceOver Command Customization on macOS](#presentation-a-demonstration-and-walkthrough-of-voiceover-command-customization-on-macos-2024)
 - [Disabling In-App Review Requests on iOS](#presentation-disabling-in-app-review-requests-on-ios-2024)
 - [Discover Accessible Technology You Didn't Know You Had. 21-Nov-2024](#presentation-discover-accessible-technology-you-didn-t-know-you-had-21-nov-2024-2024)
 - [Don't Use Alt Text for Screenshots of Tables: Best Practices for Table Accessibility](#presentation-don-t-use-alt-text-for-screenshots-of-tables-best-practices-for-table-accessibility-2024)
@@ -9082,6 +10031,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Ensuring Color Contrast Compliance in Microsoft Word \| Section 508 for Word](#presentation-ensuring-color-contrast-compliance-in-microsoft-word-section-508-for-word-2024)
 - [Exploring the Latest Feature Additions to the Ray-Ban Meta Smart Glasses](#presentation-exploring-the-latest-feature-additions-to-the-ray-ban-meta-smart-glasses-2024)
 - [From Friendly to Professional: the Power of iOS Writing Tools](#presentation-from-friendly-to-professional-the-power-of-ios-writing-tools-2024)
+- [The Future of Accessibility: Tools for Success in Education and Beyond: Insights from Jesse Anderson](#presentation-the-future-of-accessibility-tools-for-success-in-education-and-beyond-insights-from-jesse-anderson-2024)
 - [Get More Out of Your iPhone: Recording and Transcription on iOS](#presentation-get-more-out-of-your-iphone-recording-and-transcription-on-ios-2024)
 - [Guide to Making Election Documents Accessible](#presentation-guide-to-making-election-documents-accessible-2024)
 - [How and When to Start Your Mac in Safe Mode](#presentation-how-and-when-to-start-your-mac-in-safe-mode-2024)
@@ -9166,11 +10116,13 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Use the List Feature in MS Word \| Section 508 for Word](#presentation-how-to-use-the-list-feature-in-ms-word-section-508-for-word-2024)
 - [How to Use the Scan and Ocr Feature in Adobe Acrobat Pro DC](#presentation-how-to-use-the-scan-and-ocr-feature-in-adobe-acrobat-pro-dc-2024)
 - [How to Write Effective PDF Tooltips for Forms in Adobe Acrobat Pro DC](#presentation-how-to-write-effective-pdf-tooltips-for-forms-in-adobe-acrobat-pro-dc-2024)
+- [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6)](#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024)
 - [Making Accessible Videos](#presentation-making-accessible-videos-2024)
 - [Making Charts and Graphs Accessible \| Section 508 for Word](#presentation-making-charts-and-graphs-accessible-section-508-for-word-2024)
 - [Making Google Slides Accessible: Layout and Reading Order](#presentation-making-google-slides-accessible-layout-and-reading-order-2024)
 - [Making Microsoft Word Documents Keyboard Accessible \| Section 508 for Word](#presentation-making-microsoft-word-documents-keyboard-accessible-section-508-for-word-2024)
 - [Navigating iOS: Mastering VoiceOver Basics with VO Starter](#presentation-navigating-ios-mastering-voiceover-basics-with-vo-starter-2024)
+- [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3)](#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024)
 - [Orientation to the ZUM-2 USB Podcast Mic Layout](#presentation-orientation-to-the-zum-2-usb-podcast-mic-layout-2024)
 - [Personalized Emojis Made Easy: Genmoji on iOS Explained](#presentation-personalized-emojis-made-easy-genmoji-on-ios-explained-2024)
 - [Polly: Learning Braille has Never Been More Fun!](#presentation-polly-learning-braille-has-never-been-more-fun-2024)
@@ -9186,7 +10138,6 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tek Talk Welcomes Ron Miller of Vispero to Discuss Tips for Using the Web](#presentation-tek-talk-welcomes-ron-miller-of-vispero-to-discuss-tips-for-using-the-web-2024)
 - [Tek Talk Welcomes Zhi Huang and Don Olson of NLS BARD to Discuss Playing Audio Books with BARD Express for Windows](#presentation-tek-talk-welcomes-zhi-huang-and-don-olson-of-nls-bard-to-discuss-playing-audio-books-with-bard-express-for-windows-2024)
 - [Testing with Screen Readers, September 2024 Edition](#presentation-testing-with-screen-readers-september-2024-edition-2024)
-- [The Future of Accessibility: Tools for Success in Education and Beyond: Insights from Jesse Anderson](#presentation-the-future-of-accessibility-tools-for-success-in-education-and-beyond-insights-from-jesse-anderson-2024)
 - [Transform Your Note-Taking with Otter AI: a Comprehensive Guide](#presentation-transform-your-note-taking-with-otter-ai-a-comprehensive-guide-2024)
 - [Transforming Text to Speech: Inside ElevenLabs Reader for iOS](#presentation-transforming-text-to-speech-inside-elevenlabs-reader-for-ios-2024)
 - [Using BARD on Advanced Search with the catalog](#presentation-using-bard-on-advanced-search-with-the-catalog-2024)
@@ -9198,6 +10149,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Using the Siri Shortcuts for BARD](#presentation-using-the-siri-shortcuts-for-bard-2024)
 - [Video Accessibility, August 2024](#presentation-video-accessibility-august-2024-2024)
 - [Web Accessibility (Accessible University July 2024 edition)](#presentation-web-accessibility-accessible-university-july-2024-edition-2024)
+- [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
 - [Welcome to SSB!](#presentation-welcome-to-ssb-2024)
 - [Zoom H1essential Accessible Voice Recorder: Button Layout and Audio Demo](#presentation-zoom-h1essential-accessible-voice-recorder-button-layout-and-audio-demo-2024)
 - [Zoom H1Essential Review and Demonstration (Episode 40)](#presentation-zoom-h1essential-review-and-demonstration-episode-40-2024)
@@ -11132,14 +12084,84 @@ Instructional technology and accessibility presentations that meet the directory
 
 ### National Federation of the Blind
 
+- [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
 - [Accessibility Testing Demonstrations (Part 4) (2025)](#presentation-accessibility-testing-demonstrations-part-4-2025)
+- [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
+- [Accessible Online Shopping (Access On Episode 53) (2025)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
+- [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8) (2025)](#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025)
+- [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70) (2026)](#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026)
 - [Advanced PDF Tagging Techniques: Forms (2025)](#presentation-advanced-pdf-tagging-techniques-forms-2025)
+- [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16) (2025)](#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025)
+- [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102) (2026)](#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026)
+- [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
+- [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
+- [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025)
+- [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
+- [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
+- [BlindShell Classic 3 Review (Access On Episode 103) (2026)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
+- [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
+- [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
+- [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
+- [Comparing Apples and Androids (Access On Episode 37) (2025)](#presentation-comparing-apples-and-androids-access-on-episode-37-2025)
+- [A Comprehensive Look at 1Password (Access On Episode 65) (2026)](#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026)
+- [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99) (2026)](#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026)
+- [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48) (2025)](#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025)
+- [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89) (2026)](#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026)
+- [Concluding Our Look at the Smart Home (Access On Episode 73) (2026)](#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026)
+- [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35) (2025)](#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025)
 - [Create Your Own Accessible Smart Home (2025)](#presentation-create-your-own-accessible-smart-home-2025)
+- [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76) (2026)](#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026)
+- [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19) (2025)](#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025)
 - [Digital Accessibility and Equivalent Access Requirements (Part 1) (2025)](#presentation-digital-accessibility-and-equivalent-access-requirements-part-1-2025)
 - [Document Accessibility Boutique (2025)](#presentation-document-accessibility-boutique-2025)
+- [The Dot Pad Multiline Braille Tablet (Access On Episode 60) (2026)](#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026)
+- [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20) (2025)](#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025)
+- [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50) (2025)](#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025)
+- [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51) (2025)](#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025)
+- [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58) (2026)](#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026)
+- [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25) (2025)](#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025)
+- [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24) (2025)](#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025)
+- [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59) (2026)](#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026)
+- [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28) (2025)](#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025)
+- [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75) (2026)](#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026)
 - [How to Read ACRs and VPATs (Part 2) (2025)](#presentation-how-to-read-acrs-and-vpats-part-2-2025)
+- [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39) (2025)](#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025)
+- [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106) (2026)](#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026)
+- [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6) (2024)](#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024)
+- [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46) (2025)](#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025)
+- [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74) (2026)](#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026)
+- [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68) (2026)](#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026)
+- [Making Music with AI, and AI-Assisted Coding (Access On Episode 87) (2026)](#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026)
+- [More from Our AI Seminar (Access On Episode 88) (2026)](#presentation-more-from-our-ai-seminar-access-on-episode-88-2026)
+- [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85) (2026)](#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026)
+- [More on Podcast Creation from a Blindness Perspective (Access On Episode 34) (2025)](#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025)
+- [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33) (2025)](#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025)
+- [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91) (2026)](#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026)
+- [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72) (2026)](#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026)
+- [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21) (2025)](#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025)
+- [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3) (2024)](#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024)
+- [NVDA in the Past, Present, and Future (Access On Episode 66) (2026)](#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026)
+- [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23) (2025)](#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025)
+- [An Overview of Outdoor Wayfinding Technology (Access On Episode 104) (2026)](#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026)
+- [An Overview of Some Accessible Games (Access On Episode 101) (2026)](#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026)
+- [Part One of Our Look at Creating Websites (Access On Episode 83) (2026)](#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026)
+- [Part Two of Our Look at Creating Websites (Access On Episode 84) (2026)](#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026)
+- [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7) (2025)](#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025)
+- [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32) (2025)](#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025)
 - [Principles of Accessibility Testing (Part 3) (2025)](#presentation-principles-of-accessibility-testing-part-3-2025)
+- [A Review of iOS 27 (Access On Episode 95) (2026)](#presentation-a-review-of-ios-27-access-on-episode-95-2026)
+- [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55) (2025)](#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025)
+- [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13) (2025)](#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025)
+- [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30) (2025)](#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025)
+- [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62) (2026)](#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026)
+- [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78) (2026)](#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026)
+- [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49) (2025)](#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025)
+- [Using AI to Improve Productivity on the Job (Access On Episode 63) (2026)](#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026)
+- [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
+- [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
 - [What's New in iOS 26 (2025)](#presentation-what-s-new-in-ios-26-2025)
+- [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
+- [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 
 ### National Library Service for the Blind and Print Disabled
 
@@ -11321,7 +12343,9 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tek Talk Welcomes Deane Blazie, David Goldfield, and Stephen Clower to Discuss the BT Speak, a Pocket Computer for the Blind with a Braille Keyboard and Speech Output by Blazie Technologies (2024)](#presentation-tek-talk-welcomes-deane-blazie-david-goldfield-and-stephen-clower-to-discuss-the-bt-speak-a-pocket-computer-for-the-blind-with-a-braille-keyboard-and-speech-output-by-blazie-technologies-2024)
 
 ### Dr. Stephen Blazie
+
 - [Road to the National Coding Symposium 2026: BT Code (2026)](#presentation-road-to-the-national-coding-symposium-2026-bt-code-2026)
+
 ### Elizabeth Whitaker
 
 - [JAWS Settings Center (2021)](#presentation-jaws-settings-center-2021)
@@ -11375,9 +12399,79 @@ Instructional technology and accessibility presentations that meet the directory
 
 ### Jonathan Mosen
 
+- [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
+- [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
+- [Accessible Online Shopping (Access On Episode 53) (2025)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
+- [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8) (2025)](#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025)
+- [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70) (2026)](#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026)
+- [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16) (2025)](#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025)
+- [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102) (2026)](#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026)
+- [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
+- [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
+- [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025)
+- [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
+- [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
+- [BlindShell Classic 3 Review (Access On Episode 103) (2026)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
+- [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
+- [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
+- [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
+- [Comparing Apples and Androids (Access On Episode 37) (2025)](#presentation-comparing-apples-and-androids-access-on-episode-37-2025)
+- [A Comprehensive Look at 1Password (Access On Episode 65) (2026)](#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026)
+- [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99) (2026)](#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026)
+- [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48) (2025)](#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025)
+- [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89) (2026)](#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026)
+- [Concluding Our Look at the Smart Home (Access On Episode 73) (2026)](#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026)
+- [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35) (2025)](#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025)
+- [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76) (2026)](#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026)
+- [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19) (2025)](#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025)
+- [The Dot Pad Multiline Braille Tablet (Access On Episode 60) (2026)](#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026)
+- [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20) (2025)](#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025)
+- [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50) (2025)](#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025)
 - [Faster Podcast Recording with Reaper Drop-Ins (Episode 27) (2022)](#presentation-faster-podcast-recording-with-reaper-drop-ins-episode-27-2022)
 - [Focusrite Vocaster Two from a Blindness Perspective (Episode 29) (2022)](#presentation-focusrite-vocaster-two-from-a-blindness-perspective-episode-29-2022)
+- [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51) (2025)](#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025)
+- [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58) (2026)](#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026)
+- [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25) (2025)](#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025)
+- [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24) (2025)](#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025)
+- [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59) (2026)](#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026)
+- [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28) (2025)](#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025)
+- [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75) (2026)](#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026)
+- [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39) (2025)](#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025)
+- [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106) (2026)](#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026)
+- [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6) (2024)](#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024)
+- [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46) (2025)](#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025)
+- [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74) (2026)](#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026)
+- [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68) (2026)](#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026)
+- [Making Music with AI, and AI-Assisted Coding (Access On Episode 87) (2026)](#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026)
+- [More from Our AI Seminar (Access On Episode 88) (2026)](#presentation-more-from-our-ai-seminar-access-on-episode-88-2026)
+- [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85) (2026)](#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026)
+- [More on Podcast Creation from a Blindness Perspective (Access On Episode 34) (2025)](#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025)
+- [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33) (2025)](#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025)
+- [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91) (2026)](#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026)
+- [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72) (2026)](#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026)
+- [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21) (2025)](#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025)
+- [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3) (2024)](#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024)
+- [NVDA in the Past, Present, and Future (Access On Episode 66) (2026)](#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026)
+- [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23) (2025)](#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025)
+- [An Overview of Outdoor Wayfinding Technology (Access On Episode 104) (2026)](#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026)
+- [An Overview of Some Accessible Games (Access On Episode 101) (2026)](#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026)
+- [Part One of Our Look at Creating Websites (Access On Episode 83) (2026)](#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026)
+- [Part Two of Our Look at Creating Websites (Access On Episode 84) (2026)](#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026)
+- [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7) (2025)](#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025)
+- [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32) (2025)](#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025)
 - [Recording Quality Screen Reader Demonstrations (Episode 6) (2021)](#presentation-recording-quality-screen-reader-demonstrations-episode-6-2021)
+- [A Review of iOS 27 (Access On Episode 95) (2026)](#presentation-a-review-of-ios-27-access-on-episode-95-2026)
+- [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55) (2025)](#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025)
+- [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13) (2025)](#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025)
+- [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30) (2025)](#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025)
+- [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62) (2026)](#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026)
+- [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78) (2026)](#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026)
+- [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49) (2025)](#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025)
+- [Using AI to Improve Productivity on the Job (Access On Episode 63) (2026)](#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026)
+- [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
+- [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
+- [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
+- [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 - [Zoom H1Essential Review and Demonstration (Episode 40) (2024)](#presentation-zoom-h1essential-review-and-demonstration-episode-40-2024)
 - [Zoom H4Essential Review and Demonstration (Episode 39) (2024)](#presentation-zoom-h4essential-review-and-demonstration-episode-39-2024)
 - [Zoom H6Essential Review and Demonstration (Episode 38) (2024)](#presentation-zoom-h6essential-review-and-demonstration-episode-38-2024)
@@ -11447,6 +12541,79 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tek Talk Welcomes Zhi Huang and Don Olson of NLS BARD to Discuss Playing Audio Books with BARD Express for Windows (2024)](#presentation-tek-talk-welcomes-zhi-huang-and-don-olson-of-nls-bard-to-discuss-playing-audio-books-with-bard-express-for-windows-2024)
 
 ## Appendix D: Presentations by Series
+
+### Access On
+
+- [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
+- [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
+- [Accessible Online Shopping (Access On Episode 53) (2025)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
+- [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8) (2025)](#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025)
+- [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70) (2026)](#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026)
+- [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16) (2025)](#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025)
+- [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102) (2026)](#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026)
+- [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
+- [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
+- [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025)
+- [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
+- [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
+- [BlindShell Classic 3 Review (Access On Episode 103) (2026)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
+- [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
+- [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
+- [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
+- [Comparing Apples and Androids (Access On Episode 37) (2025)](#presentation-comparing-apples-and-androids-access-on-episode-37-2025)
+- [A Comprehensive Look at 1Password (Access On Episode 65) (2026)](#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026)
+- [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99) (2026)](#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026)
+- [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48) (2025)](#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025)
+- [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89) (2026)](#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026)
+- [Concluding Our Look at the Smart Home (Access On Episode 73) (2026)](#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026)
+- [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35) (2025)](#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025)
+- [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76) (2026)](#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026)
+- [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19) (2025)](#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025)
+- [The Dot Pad Multiline Braille Tablet (Access On Episode 60) (2026)](#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026)
+- [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20) (2025)](#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025)
+- [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50) (2025)](#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025)
+- [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51) (2025)](#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025)
+- [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58) (2026)](#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026)
+- [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25) (2025)](#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025)
+- [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24) (2025)](#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025)
+- [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59) (2026)](#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026)
+- [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28) (2025)](#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025)
+- [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75) (2026)](#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026)
+- [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39) (2025)](#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025)
+- [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106) (2026)](#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026)
+- [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6) (2024)](#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024)
+- [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46) (2025)](#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025)
+- [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74) (2026)](#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026)
+- [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68) (2026)](#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026)
+- [Making Music with AI, and AI-Assisted Coding (Access On Episode 87) (2026)](#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026)
+- [More from Our AI Seminar (Access On Episode 88) (2026)](#presentation-more-from-our-ai-seminar-access-on-episode-88-2026)
+- [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85) (2026)](#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026)
+- [More on Podcast Creation from a Blindness Perspective (Access On Episode 34) (2025)](#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025)
+- [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33) (2025)](#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025)
+- [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91) (2026)](#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026)
+- [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72) (2026)](#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026)
+- [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21) (2025)](#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025)
+- [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3) (2024)](#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024)
+- [NVDA in the Past, Present, and Future (Access On Episode 66) (2026)](#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026)
+- [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23) (2025)](#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025)
+- [An Overview of Outdoor Wayfinding Technology (Access On Episode 104) (2026)](#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026)
+- [An Overview of Some Accessible Games (Access On Episode 101) (2026)](#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026)
+- [Part One of Our Look at Creating Websites (Access On Episode 83) (2026)](#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026)
+- [Part Two of Our Look at Creating Websites (Access On Episode 84) (2026)](#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026)
+- [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7) (2025)](#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025)
+- [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32) (2025)](#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025)
+- [A Review of iOS 27 (Access On Episode 95) (2026)](#presentation-a-review-of-ios-27-access-on-episode-95-2026)
+- [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55) (2025)](#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025)
+- [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13) (2025)](#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025)
+- [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30) (2025)](#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025)
+- [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62) (2026)](#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026)
+- [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78) (2026)](#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026)
+- [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49) (2025)](#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025)
+- [Using AI to Improve Productivity on the Job (Access On Episode 63) (2026)](#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026)
+- [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
+- [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
+- [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
+- [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 
 ### AT3 Center Webinars
 
@@ -11569,6 +12736,7 @@ Instructional technology and accessibility presentations that meet the directory
 
 ## Appendix E: Presentations by Title
 
+- [(e)Mailing It In: JAWS and Gmail in Standard View (2021)](#presentation-e-mailing-it-in-jaws-and-gmail-in-standard-view-2021)
 - [20 Minute Tech Tips: Chat with Picture Smart AI (Year unknown)](#presentation-20-minute-tech-tips-chat-with-picture-smart-ai-year-unknown)
 - [2025 Vision Explore the Latest Updates in Fusion ZoomText and JAWS (2025)](#presentation-2025-vision-explore-the-latest-updates-in-fusion-zoomtext-and-jaws-2025)
 - [3 Ways to Convert a PDF to Excel Using ABBYY FineReader (2025)](#presentation-3-ways-to-convert-a-pdf-to-excel-using-abbyy-finereader-2025)
@@ -11581,6 +12749,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [5 Tips to Boost Nonprofit Accessibility (2024)](#presentation-5-tips-to-boost-nonprofit-accessibility-2024)
 - [82 Years Since 1st Stereo Recording and a SoundForge on the Mac Demo (2016)](#presentation-82-years-since-1st-stereo-recording-and-a-soundforge-on-the-mac-demo-2016)
 - [ABLR Works: BVI Training Program for Digital Accessibility Testers -- Meet CEO, Disability Awareness Speaker and Author, John Samuel (2022)](#presentation-ablr-works-bvi-training-program-for-digital-accessibility-testers-meet-ceo-disability-awareness-speaker-and-author-john-samuel-2022)
+- [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
 - [Access, Explore, Read and Learn with the Bible (2018)](#presentation-access-explore-read-and-learn-with-the-bible-2018)
 - [Accessibility First: How to choose the right phone or computer (2025)](#presentation-accessibility-first-how-to-choose-the-right-phone-or-computer-2025)
 - [Accessibility for Microsoft Store Applications: At a Glance (Year unknown)](#presentation-accessibility-for-microsoft-store-applications-at-a-glance-year-unknown)
@@ -11592,15 +12761,19 @@ Instructional technology and accessibility presentations that meet the directory
 - [Accessibility Testing Demonstrations (Part 4) (2025)](#presentation-accessibility-testing-demonstrations-part-4-2025)
 - [Accessible Animation: At a Glance (Year unknown)](#presentation-accessible-animation-at-a-glance-year-unknown)
 - [Accessible Audio Post-Production with Auphonic (Episode 32) (2023)](#presentation-accessible-audio-post-production-with-auphonic-episode-32-2023)
-- [Accessible Design is Good Design -- At a Glance (Year unknown)](#presentation-accessible-design-is-good-design-at-a-glance-year-unknown)
 - [Accessible Design is Good Design (Part 2) -- At a Glance (Year unknown)](#presentation-accessible-design-is-good-design-part-2-at-a-glance-year-unknown)
 - [Accessible Design is Good Design (Part 3) -- At a Glance (Year unknown)](#presentation-accessible-design-is-good-design-part-3-at-a-glance-year-unknown)
+- [Accessible Design is Good Design -- At a Glance (Year unknown)](#presentation-accessible-design-is-good-design-at-a-glance-year-unknown)
 - [Accessible Documents (Part 2: Presentations) (2024)](#presentation-accessible-documents-part-2-presentations-2019)
 - [Accessible Fonts for Section 508 Compliance (2023)](#presentation-accessible-fonts-for-section-508-compliance-2023)
+- [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
 - [Accessible Lists and Tables in PDF (2020)](#presentation-accessible-lists-and-tables-in-pdf-2020)
+- [Accessible Online Shopping (Access On Episode 53) (2025)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
 - [Accessible PDF Forms (2020)](#presentation-accessible-pdf-forms-2020)
 - [Accessible PDF Forms Made Easy \| Word to PDF (2025)](#presentation-accessible-pdf-forms-made-easy-word-to-pdf-2025)
 - [Accessible PDFs Explained: Laws, Regulations, and Navigating the Tags Tree (2024)](#presentation-accessible-pdfs-explained-laws-regulations-and-navigating-the-tags-tree-2024)
+- [Accessible Shopping with Innosearch.ai, Podcast Apps for Your iPhone, and Organizing Travel with TripIt (Access On Episode 8) (2025)](#presentation-accessible-shopping-with-innosearch-ai-podcast-apps-for-your-iphone-and-organizing-travel-with-tripit-access-on-episode-8-2025)
+- [Accessible Web-Based Podcast Creation Tools for Students, and Concerns with the New Outlook (Access On Episode 70) (2026)](#presentation-accessible-web-based-podcast-creation-tools-for-students-and-concerns-with-the-new-outlook-access-on-episode-70-2026)
 - [ADA Title II 2024 Rule: PDF Accessibility Requirements for U.S. Government Websites (2025)](#presentation-ada-title-ii-2024-rule-pdf-accessibility-requirements-for-u-s-government-websites-2025)
 - [Adding Alternate Text to Images in Google Slides (2024)](#presentation-adding-alternate-text-to-images-in-google-slides-2024)
 - [Adding Alternative Text to Images and Other Objects (Module 7) (Year unknown)](#presentation-adding-alternative-text-to-images-and-other-objects-module-7-year-unknown)
@@ -11611,10 +12784,14 @@ Instructional technology and accessibility presentations that meet the directory
 - [Advanced Searching on the DA2 (2026)](#presentation-advanced-searching-on-the-da2-2026)
 - [Advances in Low Vision Technology and Devices (2020)](#presentation-advances-in-low-vision-technology-and-devices-2020)
 - [AI apps for everyday accessibility. 25-Feb-2025 (2025)](#presentation-ai-apps-for-everyday-accessibility-25-feb-2025-2025)
+- [AI Prompt Engineering: How to Communicate with AI to Get the Results You Want (Access On Episode 16) (2025)](#presentation-ai-prompt-engineering-how-to-communicate-with-ai-to-get-the-results-you-want-access-on-episode-16-2025)
+- [AI-Assisted Coding, or Vibe Coding, from a Blindness Perspective (Access On Episode 102) (2026)](#presentation-ai-assisted-coding-or-vibe-coding-from-a-blindness-perspective-access-on-episode-102-2026)
 - [Aira Goes Live! Instant Access to Information Demonstrated in Jacksonville Florida (2017)](#presentation-aira-goes-live-instant-access-to-information-demonstrated-in-jacksonville-florida-2017)
 - [Aira Goes Wearable Again: Unlocking Freedom with Meta Glasses (2026)](#presentation-aira-goes-wearable-again-unlocking-freedom-with-meta-glasses-2026)
 - [Aira Workshop on Employment, Education, and Aira as a Reasonable Accommodation. Seeing AI Developer Joins the AI Team at Aira! (Transcript Provided) (2018)](#presentation-aira-workshop-on-employment-education-and-aira-as-a-reasonable-accommodation-seeing-ai-developer-joins-the-ai-team-at-aira-transcript-provided-2018)
 - [Alexa with Amazon Music VS. Siri with Apple Music (2016)](#presentation-alexa-with-amazon-music-vs-siri-with-apple-music-2016)
+- [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
+- [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
 - [The Alt Media Files \| Accommodations for Students \| Episode 1 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-1-2025)
 - [The Alt Media Files \| Accommodations for Students \| Episode 2 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-2-2025)
 - [The Alt Media Files \| Accommodations for Students \| Episode 3 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-3-2025)
@@ -11632,24 +12809,26 @@ Instructional technology and accessibility presentations that meet the directory
 - [Apple AirTag; Locating a Lost or Misplaced Item (2021)](#presentation-apple-airtag-locating-a-lost-or-misplaced-item-2021)
 - [Apple Watch Quick Tip: Accessing and Sending Animated Emoji (2016)](#presentation-apple-watch-quick-tip-accessing-and-sending-animated-emoji-2016)
 - [AppleVis Extra #112: Stephen Lovely on Rethinking Visual Accessibility with Vision AI Assistant (2025)](#presentation-applevis-extra-112-stephen-lovely-on-rethinking-visual-accessibility-with-vision-ai-assistant-2025)
+- [AppleVis Extra #42: Fitness Edition (2016)](#presentation-applevis-extra-42-fitness-edition-2016)
 - [AppleVis Extra 114: Blind Developer Showcase: A Chat with Ashley Cox of Simulcast (2026)](#presentation-applevis-extra-114-blind-developer-showcase-a-chat-with-ashley-cox-of-simulcast-2026)
 - [AppleVis Extra 115: Blind Developer Showcase: A Chat with Quinton Williams of VAL: Voice, Alarm & Chimes (2026)](#presentation-applevis-extra-115-blind-developer-showcase-a-chat-with-quinton-williams-of-val-voice-alarm-chimes-2026)
-- [AppleVis Extra #42: Fitness Edition (2016)](#presentation-applevis-extra-42-fitness-edition-2016)
 - [Apps and Resources for Students and a Perspective from a Parent of a Blind Teen Now Schooling from Home (2020)](#presentation-apps-and-resources-for-students-and-a-perspective-from-a-parent-of-a-blind-teen-now-schooling-from-home-2020)
 - [Are Documents Signed with Adobe Acrobat Sign Accessible? (2024)](#presentation-are-documents-signed-with-adobe-acrobat-sign-accessible-2024)
 - [Are Documents Signed with DocuSign Accessible? a Comparison with Adobe Sign (2024)](#presentation-are-documents-signed-with-docusign-accessible-a-comparison-with-adobe-sign-2024)
+- [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025)
 - [Assigning Sounds to Zoom PodTrak P4 Soundpads (Episode 14) (2021)](#presentation-assigning-sounds-to-zoom-podtrak-p4-soundpads-episode-14-2021)
 - [Audient EVO 16 Audio Interface Demonstration (Episode 34) (2023)](#presentation-audient-evo-16-audio-interface-demonstration-episode-34-2023)
 - [Audio Customization in Video Games (Year unknown)](#presentation-audio-customization-in-video-games-year-unknown)
 - [Audio Descriptions - At a Glance (Year unknown)](#presentation-audio-descriptions-at-a-glance-year-unknown)
+- [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
 - [AudioWizards -- an Accessible Audible Game from myTrueSound: an Audiotastic Journey Available on the App Store and on the Google Play Store! (2019)](#presentation-audiowizards-an-accessible-audible-game-from-mytruesound-an-audiotastic-journey-available-on-the-app-store-and-on-the-google-play-store-2019)
 - [Automated Accessibility Testing (2021)](#presentation-automated-accessibility-testing-2021)
 - [Automatic Downloading on the DA2 (2026)](#presentation-automatic-downloading-on-the-da2-2026)
 - [Backpack Live for Accessible Podcasting and Streaming (Episode 18) (2021)](#presentation-backpack-live-for-accessible-podcasting-and-streaming-episode-18-2021)
 - [BARD -- Braille and Audio Reading Download from the National Library Services (NLS): Free Downloadable Books and Magazines (2019)](#presentation-bard-braille-and-audio-reading-download-from-the-national-library-services-nls-free-downloadable-books-and-magazines-2019)
-- [BARD 2.0: An Introduction and Demonstration (2024)](#presentation-bard-2-0-bard-2-0-an-introduction-and-demonstration-2024)
 - [BARD 2.0 Tips and Tricks to Improve Your Experience (2025)](#presentation-bard-2-0-tips-and-tricks-to-improve-your-experience-2025)
 - [BARD 2.0 Website (2025)](#presentation-on-bard-2-0-website-2025)
+- [BARD 2.0: An Introduction and Demonstration (2024)](#presentation-bard-2-0-bard-2-0-an-introduction-and-demonstration-2024)
 - [BARD Mobile for Android (2026)](#presentation-bard-mobile-for-android-2026)
 - [BARD My Talking Books skill (2024)](#presentation-bard-my-talking-books-skill-2024)
 - [Basic Web Accessibility Testing on the Cheap (2019)](#presentation-basic-web-accessibility-testing-on-the-cheap-2019)
@@ -11657,10 +12836,11 @@ Instructional technology and accessibility presentations that meet the directory
 - [Beginners' Guide to the iPhone: an Introduction to VoiceOver Gestures Part 2 (2016)](#presentation-beginners-guide-to-the-iphone-an-introduction-to-voiceover-gestures-part-2-2016)
 - [Beginners' Guide to the iPhone: an Overview of the About Section of the iOS Settings (2016)](#presentation-beginners-guide-to-the-iphone-an-overview-of-the-about-section-of-the-ios-settings-2016)
 - [Beginners' Guide to the iPhone: Exploring the 'FaceTime' Section of the iOS Settings (2016)](#presentation-beginners-guide-to-the-iphone-exploring-the-facetime-section-of-the-ios-settings-2016)
+- [Beginners' Guide to the iPhone: Exploring the 'Touch ID & Passcode' Section of the iOS Settings (2016)](#presentation-beginners-guide-to-the-iphone-exploring-the-touch-id-passcode-section-of-the-ios-settings-2016)
 - [Beginners' Guide to the iPhone: Exploring the iOS Background App Refresh Settings (2016)](#presentation-beginners-guide-to-the-iphone-exploring-the-ios-background-app-refresh-settings-2016)
 - [Beginners' Guide to the iPhone: Exploring the Power of the VoiceOver Rotor (2016)](#presentation-beginners-guide-to-the-iphone-exploring-the-power-of-the-voiceover-rotor-2016)
-- [Beginners' Guide to the iPhone: Exploring the 'Touch ID & Passcode' Section of the iOS Settings (2016)](#presentation-beginners-guide-to-the-iphone-exploring-the-touch-id-passcode-section-of-the-ios-settings-2016)
 - [Beginners' Guide to the iPhone: Share Your Internet Connection with Personal Hotspot (2016)](#presentation-beginners-guide-to-the-iphone-share-your-internet-connection-with-personal-hotspot-2016)
+- [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
 - [BeSpecular App: If Your Camera Could Speak! (2016)](#presentation-bespecular-app-if-your-camera-could-speak-2016)
 - [Best Practices in Assistive Technology Training Instruction for Blind and Visually Impaired Adults (2020)](#presentation-best-practices-in-assistive-technology-training-instruction-for-blind-and-visually-impaired-adults-2020)
 - [BITS Has the Solutions: Empowering Blind Tech Users Through Community, Training, and Opportunity (2025)](#presentation-bits-has-the-solutions-empowering-blind-tech-users-through-community-training-and-opportunity-2025)
@@ -11669,6 +12849,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Blind Abilities, Tech Abilities, Job Insights, iPhone 101, QuickBytes, Success Stories and a Sony Headphone with Noise Reduction, Dual Pairing and Alexa Ready (2022)](#presentation-blind-abilities-tech-abilities-job-insights-iphone-101-quickbytes-success-stories-and-a-sony-headphone-with-noise-reduction-dual-pairing-and-alexa-ready-2022)
 - [BlindAbilitiesQuickHit: AudioHijackDemo, Recording iPhone and Microphone Using QuickTime Player (2016)](#presentation-blindabilitiesquickhit-audiohijackdemo-recording-iphone-and-microphone-using-quicktime-player-2016)
 - [Blindfold Barnyard: Beat the Clock and Return the Farm Animals to Their Barn (2018)](#presentation-blindfold-barnyard-beat-the-clock-and-return-the-farm-animals-to-their-barn-2018)
+- [BlindShell Classic 3 Review (Access On Episode 103) (2026)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
 - [Braille 2000: Textbook Transcription from Start to Finish - Part 1 (2022)](#presentation-braille-2000-textbook-transcription-from-start-to-finish-part-1-2022)
 - [Braille 2000: Textbook Transcription from Start to Finish - Part 2 (2022)](#presentation-braille-2000-textbook-transcription-from-start-to-finish-part-2-2022)
 - [Braille 2000: Textbook Transcription from Start to Finish - Part 3 (2022)](#presentation-braille-2000-textbook-transcription-from-start-to-finish-part-3-2022)
@@ -11679,12 +12860,14 @@ Instructional technology and accessibility presentations that meet the directory
 - [Braille Doodle: Creating Touchable Drawings. and the Perfect Solution for Teaching and Learning Braille While Remote Learning (2021)](#presentation-braille-doodle-creating-touchable-drawings-and-the-perfect-solution-for-teaching-and-learning-braille-while-remote-learning-2021)
 - [Braille Trail Reader: First Steps for You and Your Emerging Braille Readers (2020)](#presentation-braille-trail-reader-first-steps-for-you-and-your-emerging-braille-readers-2020)
 - [Braille Trail Reader: Getting Started (2020)](#presentation-braille-trail-reader-getting-started-2020)
+- [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
 - [Bridging Access to Braille: an In-Depth Look at Braille Access on iOS 26 (2025)](#presentation-bridging-access-to-braille-an-in-depth-look-at-braille-access-on-ios-26-2025)
 - [Bridging Devices: iOS Files App Meets Windows (2024)](#presentation-bridging-devices-ios-files-app-meets-windows-2024)
 - [Build More Accessible UIs with Jetpack Compose (Year unknown)](#presentation-build-more-accessible-uis-with-jetpack-compose-year-unknown)
 - [Building an Organizational Chart in Visio from Excel (2024)](#presentation-building-an-organizational-chart-in-visio-from-excel-2024)
 - [Building the Future: Jenine Stanley Explains Aira's New Build AI Program (2026)](#presentation-building-the-future-jenine-stanley-explains-aira-s-new-build-ai-program-2026)
 - [Bye-Bye, Spam! How to Block Annoying Senders in Apple Mail on iOS (2024)](#presentation-bye-bye-spam-how-to-block-annoying-senders-in-apple-mail-on-ios-2024)
+- [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
 - [The Caliber Organizer and PermaBraille Index Cards from APH (2016)](#presentation-the-caliber-organizer-and-permabraille-index-cards-from-aph-2016)
 - [Call Cleanup: Simplifying Your iPhone Call History (2024)](#presentation-call-cleanup-simplifying-your-iphone-call-history-2024)
 - [Canva Accessibility: How to Add Alt Text to Images in Canva (2024)](#presentation-canva-accessibility-how-to-add-alt-text-to-images-in-canva-2024)
@@ -11693,16 +12876,24 @@ Instructional technology and accessibility presentations that meet the directory
 - [Capti Narrator for iOS: Listen to Everything That You Want to Read (2016)](#presentation-capti-narrator-for-ios-listen-to-everything-that-you-want-to-read-2016)
 - [Captioning Video Meetings and Trainings (2020)](#presentation-captioning-video-meetings-and-trainings-2020)
 - [Challenge Your Reflexes with Zany Touch for iOS (2017)](#presentation-challenge-your-reflexes-with-zany-touch-for-ios-2017)
+- [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
 - [Classic Vs. Unified: Choosing Your Phone View on iOS (2025)](#presentation-classic-vs-unified-choosing-your-phone-view-on-ios-2025)
 - [Cleanfeed for Accessible Remote Recording (Episode 21) (2021)](#presentation-cleanfeed-for-accessible-remote-recording-episode-21-2021)
 - [Collaboration Station: How to Track Changes and Comments with JAWS (2021)](#presentation-collaboration-station-how-to-track-changes-and-comments-with-jaws-2021)
-- [Color Contrast Analyzer (Module 14) (Year unknown)](#presentation-color-contrast-analyzer-module-14-year-unknown)
 - [Color Contrast (Module 13) (Year unknown)](#presentation-color-contrast-module-13-year-unknown)
+- [Color Contrast Analyzer (Module 14) (Year unknown)](#presentation-color-contrast-analyzer-module-14-year-unknown)
 - [Comments and Formatting Marks Are Not Accessible \| MS Word Accessibility (2025)](#presentation-comments-and-formatting-marks-are-not-accessible-ms-word-accessibility-2025)
 - [Compact Vs Classic: Choosing Your Safari Tab Style (2025)](#presentation-compact-vs-classic-choosing-your-safari-tab-style-2025)
+- [Comparing Apples and Androids (Access On Episode 37) (2025)](#presentation-comparing-apples-and-androids-access-on-episode-37-2025)
 - [A Comprehensive Demonstration and Review of the Envision Smart Glasses (Episode 202) (2022)](#presentation-a-comprehensive-demonstration-and-review-of-the-envision-smart-glasses-episode-202-2022)
 - [A Comprehensive Demonstration of the Be My Eyes Virtual Volunteer, and Chat GPT Pontificates on the Pros and Cons of Being Blind (Episode 222) (2023)](#presentation-a-comprehensive-demonstration-of-the-be-my-eyes-virtual-volunteer-and-chat-gpt-pontificates-on-the-pros-and-cons-of-being-blind-episode-222-2023)
 - [A Comprehensive Guide to Foxit Accessibility Features (2024)](#presentation-a-comprehensive-guide-to-foxit-accessibility-features-2024)
+- [A Comprehensive Look at 1Password (Access On Episode 65) (2026)](#presentation-a-comprehensive-look-at-1password-access-on-episode-65-2026)
+- [A Comprehensive Review and Demonstration of BT Braille from Blazie Technologies (Access On Episode 99) (2026)](#presentation-a-comprehensive-review-and-demonstration-of-bt-braille-from-blazie-technologies-access-on-episode-99-2026)
+- [A Comprehensive Review and Demonstration of Orbit Speak from Orbit Research (Access On Episode 48) (2025)](#presentation-a-comprehensive-review-and-demonstration-of-orbit-speak-from-orbit-research-access-on-episode-48-2025)
+- [Concluding Our AI Seminar: Note Taking and Visual Interpretation (Access On Episode 89) (2026)](#presentation-concluding-our-ai-seminar-note-taking-and-visual-interpretation-access-on-episode-89-2026)
+- [Concluding Our Look at the Smart Home (Access On Episode 73) (2026)](#presentation-concluding-our-look-at-the-smart-home-access-on-episode-73-2026)
+- [Concluding Our Series on Creating Podcasts, and the Unsend Feature in Gmail (Access On Episode 35) (2025)](#presentation-concluding-our-series-on-creating-podcasts-and-the-unsend-feature-in-gmail-access-on-episode-35-2025)
 - [Conquering Canvas with JAWS Beyond the Basics (2023)](#presentation-conquering-canvas-with-jaws-beyond-the-basics-2023)
 - [Considering Keyboard Only Users - At a Glance (Year unknown)](#presentation-considering-keyboard-only-users-at-a-glance-year-unknown)
 - [Convert a PowerPoint to an Accessible WCAG-Compliant PDF (2023)](#presentation-convert-a-powerpoint-to-an-accessible-wcag-compliant-pdf-2023)
@@ -11720,6 +12911,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Create the Required Color Contrast (Module 12) (Year unknown)](#presentation-create-the-required-color-contrast-module-12-year-unknown)
 - [Create Unambiguous Names for Links (Module 7) (Year unknown)](#presentation-create-unambiguous-names-for-links-module-7-year-unknown)
 - [Create Your Own Accessible Smart Home (2025)](#presentation-create-your-own-accessible-smart-home-2025)
+- [Create Your Own Private Secure Network with Tailscale, and Moving Apps on the Windows Taskbar (Access On Episode 76) (2026)](#presentation-create-your-own-private-secure-network-with-tailscale-and-moving-apps-on-the-windows-taskbar-access-on-episode-76-2026)
 - [Creating a FaceTime Shortcut to Speed up Calling Your Selected Contacts (2023)](#presentation-creating-a-facetime-shortcut-to-speed-up-calling-your-selected-contacts-2023)
 - [Creating Accessible Documents and Slides: Microsoft, Google, and Canva (2025)](#presentation-creating-accessible-documents-and-slides-microsoft-google-and-canva-2019)
 - [Creating Accessible Forms in Microsoft Word: a Step-by-Step Guide (2023)](#presentation-creating-accessible-forms-in-microsoft-word-a-step-by-step-guide-2023)
@@ -11730,6 +12922,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Creating Descriptive URLs and Links \| Section 508 for Word (2024)](#presentation-creating-descriptive-urls-and-links-section-508-for-word-2024)
 - [Creating Links with Unique and Descriptive Names (Module 8) (Year unknown)](#presentation-creating-links-with-unique-and-descriptive-names-module-8-year-unknown)
 - [Creating More Accessible Social Media (2021)](#presentation-creating-more-accessible-social-media-2021)
+- [Creating PowerPoint Presentations with a Screen Reader (Access On Episode 19) (2025)](#presentation-creating-powerpoint-presentations-with-a-screen-reader-access-on-episode-19-2025)
 - [Creating PowerPoint Templates (Year unknown)](#presentation-creating-powerpoint-templates-year-unknown)
 - [Creating the Presentation's Layout Design and Establishing the Logical Reading Order (Module 1) (Year unknown)](#presentation-creating-the-presentation-s-layout-design-and-establishing-the-logical-reading-order-module-1-year-unknown)
 - [CSS Content and Positioning (Module 17) (Year unknown)](#presentation-css-content-and-positioning-module-17-year-unknown)
@@ -11740,9 +12933,9 @@ Instructional technology and accessibility presentations that meet the directory
 - [Demonstrating the Home App on MacOS (2018)](#presentation-demonstrating-the-home-app-on-macos-2018)
 - [Demonstrating the Orcam: OCR, Object and Facial Recognition (2017)](#presentation-demonstrating-the-orcam-ocr-object-and-facial-recognition-2017)
 - [A Demonstration and Overview of iPhone Mirroring (2024)](#presentation-a-demonstration-and-overview-of-iphone-mirroring-2024)
+- [A Demonstration and Walk-through of Mine Racer for Mac (2017)](#presentation-a-demonstration-and-walk-through-of-mine-racer-for-mac-2017)
 - [A Demonstration and Walkthrough of Be My Eyes for Mac (2026)](#presentation-a-demonstration-and-walkthrough-of-be-my-eyes-for-mac-2026)
 - [A Demonstration and Walkthrough of macOS Recovery (2023)](#presentation-a-demonstration-and-walkthrough-of-macos-recovery-2023)
-- [A Demonstration and Walk-through of Mine Racer for Mac (2017)](#presentation-a-demonstration-and-walk-through-of-mine-racer-for-mac-2017)
 - [A Demonstration and Walkthrough of Multi-User Support on macOS (2025)](#presentation-a-demonstration-and-walkthrough-of-multi-user-support-on-macos-2025)
 - [A Demonstration and Walkthrough of Safari Web Apps on macOS (2023)](#presentation-a-demonstration-and-walkthrough-of-safari-web-apps-on-macos-2023)
 - [A Demonstration and Walkthrough of the Storage-Management Features of macOS (2022)](#presentation-a-demonstration-and-walkthrough-of-the-storage-management-features-of-macos-2022)
@@ -11773,6 +12966,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Does Braille Formatting Spark Joy? (2021)](#presentation-does-braille-formatting-spark-joy-2021)
 - [Don't Use Alt Text for Screenshots of Tables: Best Practices for Table Accessibility (2024)](#presentation-don-t-use-alt-text-for-screenshots-of-tables-best-practices-for-table-accessibility-2024)
 - [Don't Use Text Boxes in Microsoft Word (2024)](#presentation-don-t-use-text-boxes-in-microsoft-word-2024)
+- [The Dot Pad Multiline Braille Tablet (Access On Episode 60) (2026)](#presentation-the-dot-pad-multiline-braille-tablet-access-on-episode-60-2026)
 - [Downloading Digital Books with JAWS (2020)](#presentation-downloading-digital-books-with-jaws-2020)
 - [Drafts 5 for iOS, Quickly Capture Text to Save, Copy, Share or Deep Link into Other Apps and Services (2018)](#presentation-drafts-5-for-ios-quickly-capture-text-to-save-copy-share-or-deep-link-into-other-apps-and-services-2018)
 - [DubBot Web Accessibility Training (2025)](#presentation-dubbot-web-accessibility-training-2019)
@@ -11783,7 +12977,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Duxbury Braille Translator: Working in an Existing Document and Using Microsoft Word (2025)](#presentation-duxbury-braille-translator-working-in-an-existing-document-and-using-microsoft-word-2025)
 - [Earn Your Green Thumb in the Plant Nanny for iOS (2019)](#presentation-earn-your-green-thumb-in-the-plant-nanny-for-ios-2019)
 - [Easily Take Selfies with SelfieX for iOS (2016)](#presentation-easily-take-selfies-with-selfiex-for-ios-2016)
-- [(e)Mailing It In: JAWS and Gmail in Standard View (2021)](#presentation-e-mailing-it-in-jaws-and-gmail-in-standard-view-2021)
+- [Echo Vision Smart Glasses, Accessible Televisions, and Audio Transcription Solutions (Access On Episode 20) (2025)](#presentation-echo-vision-smart-glasses-accessible-televisions-and-audio-transcription-solutions-access-on-episode-20-2025)
 - [Enabling colorblind gamers (Year unknown)](#presentation-enabling-colorblind-gamers-year-unknown)
 - [Enabling Deaf Gamers with Subtitles and Captions (Year unknown)](#presentation-enabling-deaf-gamers-with-subtitles-and-captions-year-unknown)
 - [Enhance Accessibility: Adding Voices to VoiceOver Rotor Voices on iOS (2024)](#presentation-enhance-accessibility-adding-voices-to-voiceover-rotor-voices-on-ios-2024)
@@ -11800,6 +12994,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Envision AI; Use Your iPhone's Camera and Artificial Intelligence to Recognize Text, Objects, Products, and More (2022)](#presentation-envision-ai-use-your-iphone-s-camera-and-artificial-intelligence-to-recognize-text-objects-products-and-more-2022)
 - [Erich Manser Goes the Distance with Aira! Erich Talks Boston Marathon, Autonomous Vehicles, IBM and Adjusting to Blindness (2017)](#presentation-erich-manser-goes-the-distance-with-aira-erich-talks-boston-marathon-autonomous-vehicles-ibm-and-adjusting-to-blindness-2017)
 - [The European Accessibility Act and PDFs (2025)](#presentation-the-european-accessibility-act-and-pdfs-2025)
+- [An Evaluation of Indoor Navigation Solutions, and New Accessible Recorders from Zoom (Access On Episode 50) (2025)](#presentation-an-evaluation-of-indoor-navigation-solutions-and-new-accessible-recorders-from-zoom-access-on-episode-50-2025)
 - [Everyday Use Examples (2025)](#presentation-everyday-use-examples-2025)
 - [Everyday Use Examples Part 2 (2025)](#presentation-everyday-use-examples-part-2-2025)
 - [Excluding Flashing Objects (Module 12) (Year unknown)](#presentation-excluding-flashing-objects-module-12-year-unknown)
@@ -11812,15 +13007,15 @@ Instructional technology and accessibility presentations that meet the directory
 - [Explore the World in 3d Sound with Travelear for iOS (2018)](#presentation-explore-the-world-in-3d-sound-with-travelear-for-ios-2018)
 - [Exploring iLehra, a Lehra / Nagma Player for iOS That Provides Accompaniment for Tabla Solos (2021)](#presentation-exploring-ilehra-a-lehra-nagma-player-for-ios-that-provides-accompaniment-for-tabla-solos-2021)
 - [Exploring LiDAR with Super LiDAR and Seeing AI on iOS (2021)](#presentation-exploring-lidar-with-super-lidar-and-seeing-ai-on-ios-2021)
+- [Exploring Technology Webinar 5 - Apple (Year unknown)](#presentation-exploring-technology-webinar-5-apple-year-unknown)
+- [Exploring Technology Webinar 6 - In the Kitchen (Year unknown)](#presentation-exploring-technology-webinar-6-in-the-kitchen-year-unknown)
+- [Exploring Technology with David Woodbridge - Back to School (Year unknown)](#presentation-exploring-technology-with-david-woodbridge-back-to-school-year-unknown)
 - [Exploring Technology: Different Ways of Accessing the Printed Word (Year unknown)](#presentation-exploring-technology-different-ways-of-accessing-the-printed-word-year-unknown)
 - [Exploring Technology: Get the Most Out of Your Android Devices (Year unknown)](#presentation-exploring-technology-get-the-most-out-of-your-android-devices-year-unknown)
 - [Exploring Technology: Getting Out and About (Year unknown)](#presentation-exploring-technology-getting-out-and-about-year-unknown)
 - [Exploring Technology: Meet the ARx AI Gen 1.5 Headset (Year unknown)](#presentation-exploring-technology-meet-the-arx-ai-gen-1-5-headset-year-unknown)
 - [Exploring Technology: Technology 101 - Back to Basics (2022)](#presentation-exploring-technology-technology-101-back-to-basics-2022)
 - [Exploring Technology: Tips for Using Your Computer Efficiently and Effectively (2022)](#presentation-exploring-technology-tips-for-using-your-computer-efficiently-and-effectively-2022)
-- [Exploring Technology Webinar 5 - Apple (Year unknown)](#presentation-exploring-technology-webinar-5-apple-year-unknown)
-- [Exploring Technology Webinar 6 - In the Kitchen (Year unknown)](#presentation-exploring-technology-webinar-6-in-the-kitchen-year-unknown)
-- [Exploring Technology with David Woodbridge - Back to School (Year unknown)](#presentation-exploring-technology-with-david-woodbridge-back-to-school-year-unknown)
 - [Exploring the Changed Gestures and Button Functions on iPhone and iPad Models Without a Home Button (2017)](#presentation-exploring-the-changed-gestures-and-button-functions-on-iphone-and-ipad-models-without-a-home-button-2017)
 - [Exploring the Latest Feature Additions to the Ray-Ban Meta Smart Glasses (2024)](#presentation-exploring-the-latest-feature-additions-to-the-ray-ban-meta-smart-glasses-2024)
 - [Export Google Docs to Tagged PDF \| Google Docs Update (2025)](#presentation-export-google-docs-to-tagged-pdf-google-docs-update-2025)
@@ -11843,6 +13038,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Frames (Module 11) (Year unknown)](#presentation-frames-module-11-year-unknown)
 - [The Free WayAround App Will Get You Tagging Nearly Anything and with the Tag Selection Available, Look Out Kids, Papa's Got a Brand New Tag! (2019)](#presentation-the-free-wayaround-app-will-get-you-tagging-nearly-anything-and-with-the-tag-selection-available-look-out-kids-papa-s-got-a-brand-new-tag-2019)
 - [Fresh from the Summer Transition Program, Working as an AT Specialist and Volunteering for Apple, Microsoft and Google, Yahya Abdikadir Picks the U of M for His Programming and Computer Science Goals (2019)](#presentation-fresh-from-the-summer-transition-program-working-as-an-at-specialist-and-volunteering-for-apple-microsoft-and-google-yahya-abdikadir-picks-the-u-of-m-for-his-programming-and-computer-science-goals-2019)
+- [A Fresh Look at Windows Narrator, and Using Edge to Obtain an AI Page Summary (Access On Episode 51) (2025)](#presentation-a-fresh-look-at-windows-narrator-and-using-edge-to-obtain-an-ai-page-summary-access-on-episode-51-2025)
 - [From Friendly to Professional: the Power of iOS Writing Tools (2024)](#presentation-from-friendly-to-professional-the-power-of-ios-writing-tools-2024)
 - [From Gestures to Jobs: Learning Assistive Tech That Actually Matters (2026)](#presentation-from-gestures-to-jobs-learning-assistive-tech-that-actually-matters-2026)
 - [From WAV to MP3: Audio Made Easy with VLC for the Mac (2025)](#presentation-from-wav-to-mp3-audio-made-easy-with-vlc-for-the-mac-2025)
@@ -11875,7 +13071,11 @@ Instructional technology and accessibility presentations that meet the directory
 - [Goodbye 9 Minutes --- Hello Custom Snooze! in Alarm on iOS (2025)](#presentation-goodbye-9-minutes-hello-custom-snooze-in-alarm-on-ios-2025)
 - [Google Doc to Accessible PDF \| ABBYY FineReader & Adobe Acrobat Pro DC (2025)](#presentation-google-doc-to-accessible-pdf-abbyy-finereader-adobe-acrobat-pro-dc-2025)
 - [Google Docs Accessibility: a Comprehensive Review (2025)](#presentation-google-docs-accessibility-a-comprehensive-review-2025)
+- [Greg Stilson from APH Talks All Things Monarch (Access On Episode 58) (2026)](#presentation-greg-stilson-from-aph-talks-all-things-monarch-access-on-episode-58-2026)
+- [A Guide to Google Meet, a Bug in AirPods 4, and Accessible Control of Bosch Dishwashers (Access On Episode 25) (2025)](#presentation-a-guide-to-google-meet-a-bug-in-airpods-4-and-accessible-control-of-bosch-dishwashers-access-on-episode-25-2025)
 - [Guide to Making Election Documents Accessible (2024)](#presentation-guide-to-making-election-documents-accessible-2024)
+- [A Guide to Microsoft Teams Meetings, Audio Description on YouTube TV, and a Samsung SmartThings Regression (Access On Episode 24) (2025)](#presentation-a-guide-to-microsoft-teams-meetings-audio-description-on-youtube-tv-and-a-samsung-smartthings-regression-access-on-episode-24-2025)
+- [Hands-On with the Monarch Tactile Dynamic Multi-Line Braille Device (Access On Episode 59) (2026)](#presentation-hands-on-with-the-monarch-tactile-dynamic-multi-line-braille-device-access-on-episode-59-2026)
 - [Haptic Feedback -- At a Glance (Year unknown)](#presentation-haptic-feedback-at-a-glance-year-unknown)
 - [The Harbolt Company Introduces & Demos the Accessible Charger (2017)](#presentation-the-harbolt-company-introduces-demos-the-accessible-charger-2017)
 - [Heading Levels (Module 6) (Year unknown)](#presentation-heading-levels-module-6-year-unknown)
@@ -11888,6 +13088,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [HomePod Mini: Using the Intercom (2020)](#presentation-homepod-mini-using-the-intercom-2020)
 - [HomePod Mini: Using the Touch Display and Gestures (2020)](#presentation-homepod-mini-using-the-touch-display-and-gestures-2020)
 - [The Hooke Verse Records in 3d Wirelessly to Your iPhone or Android! (2017)](#presentation-the-hooke-verse-records-in-3d-wirelessly-to-your-iphone-or-android-2017)
+- [Hosting and Attending Zoom Meetings, and Shopping Online at the NFB's Independence Market (Access On Episode 28) (2025)](#presentation-hosting-and-attending-zoom-meetings-and-shopping-online-at-the-nfb-s-independence-market-access-on-episode-28-2025)
 - [How and When to Start Your Mac in Safe Mode (2024)](#presentation-how-and-when-to-start-your-mac-in-safe-mode-2024)
 - [How Do I Apply Accessible Hyperlinks in Canvas? (2022)](#presentation-how-do-i-apply-accessible-hyperlinks-in-canvas-2022)
 - [How Do I Apply Headings in Canvas? (2022)](#presentation-how-do-i-apply-headings-in-canvas-2022)
@@ -11918,8 +13119,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Add Nicknames to Contacts on iOS (2020)](#presentation-how-to-add-nicknames-to-contacts-on-ios-2020)
 - [How to Add Page Numbers in MS Word (2024)](#presentation-how-to-add-page-numbers-in-ms-word-2024)
 - [How to Add Recovery Contact for Recovery Assistance on iOS (2021)](#presentation-how-to-add-recovery-contact-for-recovery-assistance-on-ios-2021)
-- [How to Add, Remove, and Customize Widgets in iOS (2020)](#presentation-how-to-add-remove-and-customize-widgets-in-ios-2020)
 - [How to Add Slide Numbers in PowerPoint (2024)](#presentation-how-to-add-slide-numbers-in-powerpoint-2024)
+- [How to Add, Remove, and Customize Widgets in iOS (2020)](#presentation-how-to-add-remove-and-customize-widgets-in-ios-2020)
 - [How to Adjust Page Margins in MS Word (2024)](#presentation-how-to-adjust-page-margins-in-ms-word-2024)
 - [How to Adjust the Toolbar in Adobe Acrobat Pro DC (2024)](#presentation-how-to-adjust-the-toolbar-in-adobe-acrobat-pro-dc-2024)
 - [How to Apply Alternate Text to Images in Canvas (2022)](#presentation-how-to-apply-alternate-text-to-images-in-canvas-2022)
@@ -11995,15 +13196,15 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Encrypt an External Disk on macOS (2024)](#presentation-how-to-encrypt-an-external-disk-on-macos-2024)
 - [How to Ensure Your PDF Is Tagged \| Section 508 for PDF (2025)](#presentation-how-to-ensure-your-pdf-is-tagged-section-508-for-pdf-2025)
 - [How to Explore People, Objects, Text, and Tables Within Images in More Detail with VoiceOver on iOS (2021)](#presentation-how-to-explore-people-objects-text-and-tables-within-images-in-more-detail-with-voiceover-on-ios-2021)
-- [How to Find, Open, and Move Misplaced Apps on iOS (2022)](#presentation-how-to-find-open-and-move-misplaced-apps-on-ios-2022)
 - [How to Find the Estimated Value of Your Device with Apple GiveBack (2019)](#presentation-how-to-find-the-estimated-value-of-your-device-with-apple-giveback-2019)
-- [How to Fix 'Document Language Metadata Primary Sub Tag Unknown Error' in PAC 2024 (2024)](#presentation-how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024-2024)
+- [How to Find, Open, and Move Misplaced Apps on iOS (2022)](#presentation-how-to-find-open-and-move-misplaced-apps-on-ios-2022)
 - [How to Fix "Link Annotation Not Nested" Error for WCAG Compliance (2024)](#presentation-how-to-fix-link-annotation-not-nested-error-for-wcag-compliance-2024)
-- [How to Fix Missing Alternative Descriptions for Annotations in PDFs \| PAC 2024 (2024)](#presentation-how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024-2024)
 - [How to Fix "Path Object Not Tagged" Error \| PAC 2024 (2024)](#presentation-how-to-fix-path-object-not-tagged-error-pac-2024-2024)
+- [How to Fix "Text Objects Not Tagged" Error in PDFs \| PAC 2024 (2024)](#presentation-how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024-2024)
+- [How to Fix 'Document Language Metadata Primary Sub Tag Unknown Error' in PAC 2024 (2024)](#presentation-how-to-fix-document-language-metadata-primary-sub-tag-unknown-error-in-pac-2024-2024)
+- [How to Fix Missing Alternative Descriptions for Annotations in PDFs \| PAC 2024 (2024)](#presentation-how-to-fix-missing-alternative-descriptions-for-annotations-in-pdfs-pac-2024-2024)
 - [How to Fix Poorly Scanned PDFs Using ABBYY FineReader OCR Editor (2025)](#presentation-how-to-fix-poorly-scanned-pdfs-using-abbyy-finereader-ocr-editor-2025)
 - [How to Fix Table Header Cell Issues in PDFs \| PAC 2024 Tool (2024)](#presentation-how-to-fix-table-header-cell-issues-in-pdfs-pac-2024-tool-2024)
-- [How to Fix "Text Objects Not Tagged" Error in PDFs \| PAC 2024 (2024)](#presentation-how-to-fix-text-objects-not-tagged-error-in-pdfs-pac-2024-2024)
 - [How to Fix the Focus Order Error in the PAC 2024 Tool (2024)](#presentation-how-to-fix-the-focus-order-error-in-the-pac-2024-tool-2024)
 - [How to Fix the Invalid CID to GID Map Entry in Type 2 CID Fonts \| PAC 2024 (2025)](#presentation-how-to-fix-the-invalid-cid-to-gid-map-entry-in-type-2-cid-fonts-pac-2024-2025)
 - [How to Fix the Invalid Use of an LBody Structure Element in PDFs \| PAC Tool (2024)](#presentation-how-to-fix-the-invalid-use-of-an-lbody-structure-element-in-pdfs-pac-tool-2024)
@@ -12034,6 +13235,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Make Charts and Graphs Accessible in MS Word and PDF (2024)](#presentation-how-to-make-charts-and-graphs-accessible-in-ms-word-and-pdf-2024)
 - [How to Make Complex Tables Accessible in Adobe Acrobat Pro DC (2023)](#presentation-how-to-make-complex-tables-accessible-in-adobe-acrobat-pro-dc-2023)
 - [How to Make Google Slides Accessible (2024)](#presentation-how-to-make-google-slides-accessible-2024)
+- [How to Make iOS Dictation More Accurate, and New Research on Blind People and AI (Access On Episode 75) (2026)](#presentation-how-to-make-ios-dictation-more-accurate-and-new-research-on-blind-people-and-ai-access-on-episode-75-2026)
 - [How to Make Math Accessible in STEM Education (2025)](#presentation-how-to-make-math-accessible-in-stem-education-2025)
 - [How to Make Math in a PDF Accessible (2025)](#presentation-how-to-make-math-in-a-pdf-accessible-2025)
 - [How to Make PDFs Accessible \| Episode 10: Clovis Community College (2023)](#presentation-how-to-make-pdfs-accessible-episode-10-clovis-community-college-2023)
@@ -12176,8 +13378,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [How to Use the Accessibility Checker in Canvas (2022)](#presentation-how-to-use-the-accessibility-checker-in-canvas-2022)
 - [How to Use the Accessibility Checker in Microsoft Word (2022)](#presentation-how-to-use-the-accessibility-checker-in-microsoft-word-2022)
 - [How to Use the Accessibility Checker in PowerPoint (2024)](#presentation-how-to-use-the-accessibility-checker-in-powerpoint-2024)
-- [How to Use the AI Assistant in Adobe Acrobat Pro DC (2025)](#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2025)
 - [How to Use the AI Assistant in Adobe Acrobat Pro DC (2024)](#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2024)
+- [How to Use the AI Assistant in Adobe Acrobat Pro DC (2025)](#presentation-how-to-use-the-ai-assistant-in-adobe-acrobat-pro-dc-2025)
 - [How to Use the AI Assistant in Foxit PDF Editor (2024)](#presentation-how-to-use-the-ai-assistant-in-foxit-pdf-editor-2024)
 - [How to Use the App Library on iOS (2020)](#presentation-how-to-use-the-app-library-on-ios-2020)
 - [How to Use the Color Contrast Analyzer (CCA) (Year unknown)](#presentation-how-to-use-the-color-contrast-analyzer-cca-year-unknown)
@@ -12221,8 +13423,10 @@ Instructional technology and accessibility presentations that meet the directory
 - [In This TekTalk Presentation, Ron Miller Will Present Some Tips on Reading Electronic Books (2025)](#presentation-in-this-tektalk-presentation-ron-miller-will-present-some-tips-on-reading-electronic-books-2025)
 - [Inappropriate Nesting of Heading Tags in PDF Remediation (2025)](#presentation-inappropriate-nesting-of-heading-tags-in-pdf-remediation-2025)
 - [Inclusive Events: Captioning for Events (Year unknown)](#presentation-inclusive-events-captioning-for-events-year-unknown)
-- [Inclusive Presentation Skills - At a Glance (Year unknown)](#presentation-inclusive-presentation-skills-at-a-glance-year-unknown)
 - [Inclusive Presentation Skills (audio described version) - At a Glance (Year unknown)](#presentation-inclusive-presentation-skills-audio-described-version-at-a-glance-year-unknown)
+- [Inclusive Presentation Skills - At a Glance (Year unknown)](#presentation-inclusive-presentation-skills-at-a-glance-year-unknown)
+- [Innovations in AI, a Meeting Headset Recommendation, and Adjusting JAWS and System Volume from Within JAWS (Access On Episode 39) (2025)](#presentation-innovations-in-ai-a-meeting-headset-recommendation-and-adjusting-jaws-and-system-volume-from-within-jaws-access-on-episode-39-2025)
+- [InsideSupra, and Changing Your iOS Rotor Gestures (Access On Episode 106) (2026)](#presentation-insidesupra-and-changing-your-ios-rotor-gestures-access-on-episode-106-2026)
 - [InstaCart App: Get Your Groceries Delivered to Your Door! (2017)](#presentation-instacart-app-get-your-groceries-delivered-to-your-door-2017)
 - [Integrated Audio Description: At a Glance (Year unknown)](#presentation-integrated-audio-description-at-a-glance-year-unknown)
 - [Introducing a New Series -- iPhone101 (2017)](#presentation-introducing-a-new-series-iphone101-2017)
@@ -12240,6 +13444,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Introduction to UIA - At a Glance (Year unknown)](#presentation-introduction-to-uia-at-a-glance-year-unknown)
 - [iOS 14 and watchOS 7, Demonstrations of Some New Features with VoiceOver (Episode 65) (2020)](#presentation-ios-14-and-watchos-7-demonstrations-of-some-new-features-with-voiceover-episode-65-2020)
 - [iOS 16, Demo and Explanation of Some of Its New Features (Episode 197) (2022)](#presentation-ios-16-demo-and-explanation-of-some-of-its-new-features-episode-197-2022)
+- [iOS 18.2, AudibleSync and the Victor Reader Stream 3, and Funding for Access Technology (Access On Episode 6) (2024)](#presentation-ios-18-2-audiblesync-and-the-victor-reader-stream-3-and-funding-for-access-technology-access-on-episode-6-2024)
 - [iOS Long Press: the Hidden Feature You Didn't Know You Needed (2023)](#presentation-ios-long-press-the-hidden-feature-you-didn-t-know-you-needed-2023)
 - [IOS Messaging -- More Than Just Text, Exploring Images, Emoji and Animation (2016)](#presentation-ios-messaging-more-than-just-text-exploring-images-emoji-and-animation-2016)
 - [iPhone 101: Introduction to Voiceover Settings -- Part 1 (2017)](#presentation-iphone-101-introduction-to-voiceover-settings-part-1-2017)
@@ -12255,6 +13460,18 @@ Instructional technology and accessibility presentations that meet the directory
 - [iPhone101 -- Photos, Links and Documents in the Messages App: No More Fruitless Searching in Apple's Orchard. (2022)](#presentation-iphone101-photos-links-and-documents-in-the-messages-app-no-more-fruitless-searching-in-apple-s-orchard-2022)
 - [iPhone101 -- Resources: iPhone Prices in the Apple Store and on Amazon (2017)](#presentation-iphone101-resources-iphone-prices-in-the-apple-store-and-on-amazon-2017)
 - [iPhone101 -- Screen Effects: Sending Audio Enhanced Special Screen Effects with the Messages App and Responding with the React Feature to Messages (2021)](#presentation-iphone101-screen-effects-sending-audio-enhanced-special-screen-effects-with-the-messages-app-and-responding-with-the-react-feature-to-messages-2021)
+- [Iphone101 QuickByte: a Refreshing Look at the App Store Setting and 2 Refreshing Gestures (2021)](#presentation-iphone101-quickbyte-a-refreshing-look-at-the-app-store-setting-and-2-refreshing-gestures-2021)
+- [iPhone101 QuickByte: Adding Locations to the Weather App. How's Your Weather? How About Montreal, Jacksonville and Colorado Springs? (2021)](#presentation-iphone101-quickbyte-adding-locations-to-the-weather-app-how-s-your-weather-how-about-montreal-jacksonville-and-colorado-springs-2021)
+- [iPhone101 QuickByte: Pinning People and Groups in the Messages App: Organizing Your Favs by Pinning Their Messages to the Top of the List (2022)](#presentation-iphone101-quickbyte-pinning-people-and-groups-in-the-messages-app-organizing-your-favs-by-pinning-their-messages-to-the-top-of-the-list-2022)
+- [iPhone101 QuickByte: Pronunciation -- Let Your VoiceOver Voices Pronounce Words and Names the Way You Want Them Pronounced. Is It Aira or Ira? Jeff or Jawff? You Decide. (2021)](#presentation-iphone101-quickbyte-pronunciation-let-your-voiceover-voices-pronounce-words-and-names-the-way-you-want-them-pronounced-is-it-aira-or-ira-jeff-or-jawff-you-decide-2021)
+- [iPhone101 QuickByte: Revealing and Copying and Pasting Your Password Made Easy (2022)](#presentation-iphone101-quickbyte-revealing-and-copying-and-pasting-your-password-made-easy-2022)
+- [iPhone101 QuickByte: Safari Ticking Be Gone! You Won't Miss It! (2022)](#presentation-iphone101-quickbyte-safari-ticking-be-gone-you-won-t-miss-it-2022)
+- [iPhone101 QuickByte: Setting a Sleep Focus for a Good Night Sleep for All Concerned, and Siri Announcing All Notifications (2021)](#presentation-iphone101-quickbyte-setting-a-sleep-focus-for-a-good-night-sleep-for-all-concerned-and-siri-announcing-all-notifications-2021)
+- [iPhone101 QuickByte: Speeding up a YouTube Video Just Like Speeding up an Audio Book, Sort of, Kind Of (2022)](#presentation-iphone101-quickbyte-speeding-up-a-youtube-video-just-like-speeding-up-an-audio-book-sort-of-kind-of-2022)
+- [iPhone101 QuickBytes: 6 Quick Bytes for the iPhone, and More! Searching in Settings, Back Tapping Double Tap and Triple Tap, Keyboard Clicks, Lock Sound and System Haptics. (2021)](#presentation-iphone101-quickbytes-6-quick-bytes-for-the-iphone-and-more-searching-in-settings-back-tapping-double-tap-and-triple-tap-keyboard-clicks-lock-sound-and-system-haptics-2021)
+- [iPhone101, Episode 2, How To's, and Resource Books (2017)](#presentation-iphone101-episode-2-how-to-s-and-resource-books-2017)
+- [iPhone101/QuickByte: Get Your Widgets Moving! the Battery Widget Is a Must and You Want It Where? You Want It How Big? OK, Let's Do It! (2021)](#presentation-iphone101-quickbyte-get-your-widgets-moving-the-battery-widget-is-a-must-and-you-want-it-where-you-want-it-how-big-ok-let-s-do-it-2021)
+- [iPhone101/QuickByte: MagSafe Battery Pack from Apple: Not the Fastest, nor the Juiciest, It Just Works... and Works Smart! (2021)](#presentation-iphone101-quickbyte-magsafe-battery-pack-from-apple-not-the-fastest-nor-the-juiciest-it-just-works-and-works-smart-2021)
 - [iPhone101: 2 Ways to Skin This Cat! Managing Your Subscriptions with iTunes and Apps on Your iPhone (2019)](#presentation-iphone101-2-ways-to-skin-this-cat-managing-your-subscriptions-with-itunes-and-apps-on-your-iphone-2019)
 - [iPhone101: 3d Touch -- a Light Sensitivity to a Firm Touch (2018)](#presentation-iphone101-3d-touch-a-light-sensitivity-to-a-firm-touch-2018)
 - [iPhone101: a Deeper Dive -- Screen Recording on the iPhone and Other iDevices -- It's Not Just for Videos. (2022)](#presentation-iphone101-a-deeper-dive-screen-recording-on-the-iphone-and-other-idevices-it-s-not-just-for-videos-2022)
@@ -12267,7 +13484,6 @@ Instructional technology and accessibility presentations that meet the directory
 - [iPhone101: Dictation Tips and Tricks -- Put Your Mouth Where Your Keyboard Is! (2019)](#presentation-iphone101-dictation-tips-and-tricks-put-your-mouth-where-your-keyboard-is-2019)
 - [IPhone101: Emergency SOS by Satellite Has Been Activated! the iPhone 14 Lineup Can Conduct a Demo of the Emergency SOS by Satellite Feature and Here Is a Demo! (2022)](#presentation-iphone101-emergency-sos-by-satellite-has-been-activated-the-iphone-14-lineup-can-conduct-a-demo-of-the-emergency-sos-by-satellite-feature-and-here-is-a-demo-2022)
 - [iPhone101: Emoji in Text Replacement Made Easy. Yes, Double Demo Day! (2021)](#presentation-iphone101-emoji-in-text-replacement-made-easy-yes-double-demo-day-2021)
-- [iPhone101, Episode 2, How To's, and Resource Books (2017)](#presentation-iphone101-episode-2-how-to-s-and-resource-books-2017)
 - [iPhone101: Even More Tips and Tricks with the Single Finger Double Tap and Hold Gesture (2018)](#presentation-iphone101-even-more-tips-and-tricks-with-the-single-finger-double-tap-and-hold-gesture-2018)
 - [iPhone101: Finishing up with VoiceOver Gestures (2018)](#presentation-iphone101-finishing-up-with-voiceover-gestures-2018)
 - [iPhone101: Getting Your Home Screens Organized -- Part 1 (2021)](#presentation-iphone101-getting-your-home-screens-organized-part-1-2021)
@@ -12277,15 +13493,6 @@ Instructional technology and accessibility presentations that meet the directory
 - [iPhone101: Low Data Usage -- Conserving Your Data Usage on Video and Streaming Services (2021)](#presentation-iphone101-low-data-usage-conserving-your-data-usage-on-video-and-streaming-services-2021)
 - [iPhone101: Music Recognition and Shazam -- Hey! Who Sings This? What Song Is This? a Variety of Ways to Use Music Recognition and That Magical App Shazam (2021)](#presentation-iphone101-music-recognition-and-shazam-hey-who-sings-this-what-song-is-this-a-variety-of-ways-to-use-music-recognition-and-that-magical-app-shazam-2021)
 - [iPhone101: Period Shortcut and Auto Cap Shortcut (2021)](#presentation-iphone101-period-shortcut-and-auto-cap-shortcut-2021)
-- [Iphone101 QuickByte: a Refreshing Look at the App Store Setting and 2 Refreshing Gestures (2021)](#presentation-iphone101-quickbyte-a-refreshing-look-at-the-app-store-setting-and-2-refreshing-gestures-2021)
-- [iPhone101 QuickByte: Adding Locations to the Weather App. How's Your Weather? How About Montreal, Jacksonville and Colorado Springs? (2021)](#presentation-iphone101-quickbyte-adding-locations-to-the-weather-app-how-s-your-weather-how-about-montreal-jacksonville-and-colorado-springs-2021)
-- [iPhone101 QuickByte: Pinning People and Groups in the Messages App: Organizing Your Favs by Pinning Their Messages to the Top of the List (2022)](#presentation-iphone101-quickbyte-pinning-people-and-groups-in-the-messages-app-organizing-your-favs-by-pinning-their-messages-to-the-top-of-the-list-2022)
-- [iPhone101 QuickByte: Pronunciation -- Let Your VoiceOver Voices Pronounce Words and Names the Way You Want Them Pronounced. Is It Aira or Ira? Jeff or Jawff? You Decide. (2021)](#presentation-iphone101-quickbyte-pronunciation-let-your-voiceover-voices-pronounce-words-and-names-the-way-you-want-them-pronounced-is-it-aira-or-ira-jeff-or-jawff-you-decide-2021)
-- [iPhone101 QuickByte: Revealing and Copying and Pasting Your Password Made Easy (2022)](#presentation-iphone101-quickbyte-revealing-and-copying-and-pasting-your-password-made-easy-2022)
-- [iPhone101 QuickByte: Safari Ticking Be Gone! You Won't Miss It! (2022)](#presentation-iphone101-quickbyte-safari-ticking-be-gone-you-won-t-miss-it-2022)
-- [iPhone101 QuickByte: Setting a Sleep Focus for a Good Night Sleep for All Concerned, and Siri Announcing All Notifications (2021)](#presentation-iphone101-quickbyte-setting-a-sleep-focus-for-a-good-night-sleep-for-all-concerned-and-siri-announcing-all-notifications-2021)
-- [iPhone101 QuickByte: Speeding up a YouTube Video Just Like Speeding up an Audio Book, Sort of, Kind Of (2022)](#presentation-iphone101-quickbyte-speeding-up-a-youtube-video-just-like-speeding-up-an-audio-book-sort-of-kind-of-2022)
-- [iPhone101 QuickBytes: 6 Quick Bytes for the iPhone, and More! Searching in Settings, Back Tapping Double Tap and Triple Tap, Keyboard Clicks, Lock Sound and System Haptics. (2021)](#presentation-iphone101-quickbytes-6-quick-bytes-for-the-iphone-and-more-searching-in-settings-back-tapping-double-tap-and-triple-tap-keyboard-clicks-lock-sound-and-system-haptics-2021)
 - [iPhone101: Screen Recordings and Screen Shots -- Setting up, Creating, Taking and Sharing with Siri and Voiceover Accessibility (2021)](#presentation-iphone101-screen-recordings-and-screen-shots-setting-up-creating-taking-and-sharing-with-siri-and-voiceover-accessibility-2021)
 - [iPhone101: SeeingAI Update: Channel Switching and Exploring a Photo (2019)](#presentation-iphone101-seeingai-update-channel-switching-and-exploring-a-photo-2019)
 - [iPhone101: Setting up Your New iPhone and Apple IOS Device (2017)](#presentation-iphone101-setting-up-your-new-iphone-and-apple-ios-device-2017)
@@ -12301,13 +13508,12 @@ Instructional technology and accessibility presentations that meet the directory
 - [iPhone101: Voiceover Gestures -- the 2-finger Folly! (2017)](#presentation-iphone101-voiceover-gestures-the-2-finger-folly-2017)
 - [iPhone101: Voiceover Gestures Part 3, the 3-finger Gestures (2017)](#presentation-iphone101-voiceover-gestures-part-3-the-3-finger-gestures-2017)
 - [iPhone101: VoiceOver Recognition -- Image Descriptions, Screen Recognition, Text Recognition, and Using the Rotor and Setting up Quick Settings. (2021)](#presentation-iphone101-voiceover-recognition-image-descriptions-screen-recognition-text-recognition-and-using-the-rotor-and-setting-up-quick-settings-2021)
-- [iPhone101/QuickByte: Get Your Widgets Moving! the Battery Widget Is a Must and You Want It Where? You Want It How Big? OK, Let's Do It! (2021)](#presentation-iphone101-quickbyte-get-your-widgets-moving-the-battery-widget-is-a-must-and-you-want-it-where-you-want-it-how-big-ok-let-s-do-it-2021)
-- [iPhone101/QuickByte: MagSafe Battery Pack from Apple: Not the Fastest, nor the Juiciest, It Just Works... and Works Smart! (2021)](#presentation-iphone101-quickbyte-magsafe-battery-pack-from-apple-not-the-fastest-nor-the-juiciest-it-just-works-and-works-smart-2021)
 - [It Takes a Gamer to Raise a Community: a Walk-through of Knight Commander for iOS (2018)](#presentation-it-takes-a-gamer-to-raise-a-community-a-walk-through-of-knight-commander-for-ios-2018)
 - [It's Not Your Regular Reverb: a Demonstration of Reverb for iOS (2017)](#presentation-it-s-not-your-regular-reverb-a-demonstration-of-reverb-for-ios-2017)
 - [JAWS and Citation Styles: Did someone say citation styles? (2021)](#presentation-jaws-and-citation-styles-did-someone-say-citation-styles-2021)
 - [JAWS and Gmail (2020)](#presentation-jaws-and-gmail-2020)
 - [JAWS and Text Analyzer: Do You What I Hear? (2021)](#presentation-jaws-and-text-analyzer-do-you-what-i-hear-2021)
+- [JAWS in the Past, Present, and Future, and Accessible Self-Checkout with Target (Access On Episode 46) (2025)](#presentation-jaws-in-the-past-present-and-future-and-accessible-self-checkout-with-target-access-on-episode-46-2025)
 - [JAWS Settings Center (2021)](#presentation-jaws-settings-center-2021)
 - [JAWS with Google Chrome (2020)](#presentation-jaws-with-google-chrome-2020)
 - [JAWS with Google Classroom (2020)](#presentation-jaws-with-google-classroom-2020)
@@ -12322,9 +13528,9 @@ Instructional technology and accessibility presentations that meet the directory
 - [Juno Tips and Tricks: OCR (2022)](#presentation-juno-tips-and-tricks-ocr-2022)
 - [Juno Tips and Tricks: The Final Chapter (2022)](#presentation-juno-tips-and-tricks-the-final-chapter-2022)
 - [Keep Track of Sunrise and Sunset Times with DayNight for iOS (2017)](#presentation-keep-track-of-sunrise-and-sunset-times-with-daynight-for-ios-2017)
-- [Keyboard Ninja: JAWS Commands Series Part 1 (2016)](#presentation-keyboard-ninja-jaws-commands-series-part-1-2016)
 - [Keyboard Ninja Jaws Commands: Text Analyzer and Formatting (2016)](#presentation-keyboard-ninja-jaws-commands-text-analyzer-and-formatting-2016)
 - [Keyboard Ninja with JAWS Commands: Headings in Word (2016)](#presentation-keyboard-ninja-with-jaws-commands-headings-in-word-2016)
+- [Keyboard Ninja: JAWS Commands Series Part 1 (2016)](#presentation-keyboard-ninja-jaws-commands-series-part-1-2016)
 - [Kristy Has Gone Viral! YouTuber, Kristy Viers, Talks Braille Screen Input, Dystopia Beta, 3d Printing, College and a Little About Cats (2020)](#presentation-kristy-has-gone-viral-youtuber-kristy-viers-talks-braille-screen-input-dystopia-beta-3d-printing-college-and-a-little-about-cats-2020)
 - [Language Accessibility - At a Glance (Year unknown)](#presentation-language-accessibility-at-a-glance-year-unknown)
 - [Language of Parts (Module 9) (Year unknown)](#presentation-language-of-parts-module-9-year-unknown)
@@ -12363,12 +13569,14 @@ Instructional technology and accessibility presentations that meet the directory
 - [Listening to Audiobooks on the Go with Audible's iOS App (2016)](#presentation-listening-to-audiobooks-on-the-go-with-audible-s-ios-app-2016)
 - [Lists in PowerPoint Accessibility (2022)](#presentation-lists-in-powerpoint-accessibility-2022)
 - [Live Regions (Module 18) (Year unknown)](#presentation-live-regions-module-18-year-unknown)
+- [A Look at Some Smartphone Visual Interpretation Apps (Access On Episode 74) (2026)](#presentation-a-look-at-some-smartphone-visual-interpretation-apps-access-on-episode-74-2026)
 - [A Look into Alfred for Mac: Part 1 Overview of Alfred's Features and Functionalities (2025)](#presentation-a-look-into-alfred-for-mac-part-1-overview-of-alfred-s-features-and-functionalities-2025)
 - [A Look into Alfred for Mac: Part 2 Guide to the Settings Window and Overall Settings (2025)](#presentation-a-look-into-alfred-for-mac-part-2-guide-to-the-settings-window-and-overall-settings-2025)
 - [A Look into Alfred for Mac: Part 3 How to Clear the Trash, Reboot the Computer, and Perform Other Tasks Using Alfred Keywords (2025)](#presentation-a-look-into-alfred-for-mac-part-3-how-to-clear-the-trash-reboot-the-computer-and-perform-other-tasks-using-alfred-keywords-2025)
 - [A Look into Alfred for Mac: Part 4 Power User Tips for System Control & Clipboard Magic (2025)](#presentation-a-look-into-alfred-for-mac-part-4-power-user-tips-for-system-control-clipboard-magic-2025)
 - [The Luminato Festival Is Back with Christine Malec Providing All the Details -- Starting June 7! Plus, Podcasts for a Comprehensive Understanding of Art Literacy for Blind and Visually Impaired Individuals! Available Now. (2023)](#presentation-the-luminato-festival-is-back-with-christine-malec-providing-all-the-details-starting-june-7-plus-podcasts-for-a-comprehensive-understanding-of-art-literacy-for-blind-and-visually-impaired-individuals-available-now-2023)
 - [Mac101 Demo: App Store Navigation on the Mac Using Command Plus 1 Through 8 (2022)](#presentation-mac101-demo-app-store-navigation-on-the-mac-using-command-plus-1-through-8-2022)
+- [Machine-Driven Custom Audio Description with Omni Describer (Access On Episode 68) (2026)](#presentation-machine-driven-custom-audio-description-with-omni-describer-access-on-episode-68-2026)
 - [The Make Accessible Action Wizard (2023)](#presentation-the-make-accessible-action-wizard-2023)
 - [Make Captioning Easy with Microsoft - At a Glance (Year unknown)](#presentation-make-captioning-easy-with-microsoft-at-a-glance-year-unknown)
 - [Make scanned documents accessible in Acrobat (2026)](#presentation-make-scanned-documents-accessible-in-acrobat-2026)
@@ -12386,6 +13594,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Making It Simple and Easy with Telegram with the Bright Guide Messenger for iOS (2020)](#presentation-making-it-simple-and-easy-with-telegram-with-the-bright-guide-messenger-for-ios-2020)
 - [Making Lemonade from Lemons: a Walk-Through of Classic Lemonade Stand for iOS (2017)](#presentation-making-lemonade-from-lemons-a-walk-through-of-classic-lemonade-stand-for-ios-2017)
 - [Making Microsoft Word Documents Keyboard Accessible \| Section 508 for Word (2024)](#presentation-making-microsoft-word-documents-keyboard-accessible-section-508-for-word-2024)
+- [Making Music with AI, and AI-Assisted Coding (Access On Episode 87) (2026)](#presentation-making-music-with-ai-and-ai-assisted-coding-access-on-episode-87-2026)
 - [Making PDFs Accessible with Word: At a Glance (Year unknown)](#presentation-making-pdfs-accessible-with-word-at-a-glance-year-unknown)
 - [Making Tables Accessible in Adobe Acrobat Pro -- a Comprehensive Guide (2023)](#presentation-making-tables-accessible-in-adobe-acrobat-pro-a-comprehensive-guide-2023)
 - [Making Vital Background Information Accessible (Module 9) (Year unknown)](#presentation-making-vital-background-information-accessible-module-9-year-unknown)
@@ -12409,6 +13618,13 @@ Instructional technology and accessibility presentations that meet the directory
 - [Microsoft Word for Beginners (2023)](#presentation-microsoft-word-for-beginners-2023)
 - [Mixonset, Your Smart DJ for Music Streaming (2022)](#presentation-mixonset-your-smart-dj-for-music-streaming-2022)
 - [Monitor and Manage Your Diabetes via Your iPhone and Apple Watch with the Dexcom G6 CGM System (2019)](#presentation-monitor-and-manage-your-diabetes-via-your-iphone-and-apple-watch-with-the-dexcom-g6-cgm-system-2019)
+- [More from Our AI Seminar (Access On Episode 88) (2026)](#presentation-more-from-our-ai-seminar-access-on-episode-88-2026)
+- [More on Creating Websites from a Blindness Perspective, and Using the Plaud Note Pro (Access On Episode 85) (2026)](#presentation-more-on-creating-websites-from-a-blindness-perspective-and-using-the-plaud-note-pro-access-on-episode-85-2026)
+- [More on Podcast Creation from a Blindness Perspective (Access On Episode 34) (2025)](#presentation-more-on-podcast-creation-from-a-blindness-perspective-access-on-episode-34-2025)
+- [More on Podcasting as a Blind Person, Smart Glasses with Hearing Aids, and JAWS Pricing Feedback (Access On Episode 33) (2025)](#presentation-more-on-podcasting-as-a-blind-person-smart-glasses-with-hearing-aids-and-jaws-pricing-feedback-access-on-episode-33-2025)
+- [More on Structured Discovery in Tech, and Processing Printed Receipts (Access On Episode 91) (2026)](#presentation-more-on-structured-discovery-in-tech-and-processing-printed-receipts-access-on-episode-91-2026)
+- [More on the Smart Home, and iOS Status Cells Explained (Access On Episode 72) (2026)](#presentation-more-on-the-smart-home-and-ios-status-cells-explained-access-on-episode-72-2026)
+- [More on Using AI Tools, Innosearch by Phone, and Netflix on Various Devices (Access On Episode 21) (2025)](#presentation-more-on-using-ai-tools-innosearch-by-phone-and-netflix-on-various-devices-access-on-episode-21-2025)
 - [Mpow 071 Headset Microphone Demonstration (Episode 8) (2021)](#presentation-mpow-071-headset-microphone-demonstration-episode-8-2021)
 - [NaadSadhana: Tune, Synthesise and Create Indian Classical Music on iOS with the Assistance of Artificial Intelligence (2021)](#presentation-naadsadhana-tune-synthesise-and-create-indian-classical-music-on-ios-with-the-assistance-of-artificial-intelligence-2021)
 - [Navigate with Cameras and Confidence with the new StellarTrek (2023)](#presentation-navigate-with-cameras-and-confidence-with-the-new-stellartrek-2023)
@@ -12421,8 +13637,11 @@ Instructional technology and accessibility presentations that meet the directory
 - [Nice Threads! Code Jumper Lesson 4 and Core Practices in Computer Science Instruction (2021)](#presentation-nice-threads-code-jumper-lesson-4-and-core-practices-in-computer-science-instruction-2021)
 - [NLS Braille eReader Searching, Tips and Tricks (2025)](#presentation-nls-braille-ereader-searching-tips-and-tricks-2025)
 - [NLS eReader Settings (2025)](#presentation-nls-ereader-settings-2025)
+- [Noise-Free Navigation with HapticNav, Recovering Vanished Apple Notes, and Ray-Ban Meta Smart Glasses Feedback (Access On Episode 3) (2024)](#presentation-noise-free-navigation-with-hapticnav-recovering-vanished-apple-notes-and-ray-ban-meta-smart-glasses-feedback-access-on-episode-3-2024)
 - [NVDA Coach: from First Keystroke to Confidence---A Free Tool Changing How NVDA Is Learned (2026)](#presentation-nvda-coach-from-first-keystroke-to-confidence-a-free-tool-changing-how-nvda-is-learned-2026)
+- [NVDA in the Past, Present, and Future (Access On Episode 66) (2026)](#presentation-nvda-in-the-past-present-and-future-access-on-episode-66-2026)
 - [Office Lens: Free OCR App from Microsoft (2017)](#presentation-office-lens-free-ocr-app-from-microsoft-2017)
+- [Online Meeting Tips and Tricks, Perplexity's Siri Competitor, and the YouTube for iOS Speed Control (Access On Episode 23) (2025)](#presentation-online-meeting-tips-and-tricks-perplexity-s-siri-competitor-and-the-youtube-for-ios-speed-control-access-on-episode-23-2025)
 - [Orientation and Basic Navigation in Google Docs with JAWS (2019)](#presentation-orientation-and-basic-navigation-in-google-docs-with-jaws-2019)
 - [Orientation to the ZUM-2 USB Podcast Mic Layout (2024)](#presentation-orientation-to-the-zum-2-usb-podcast-mic-layout-2024)
 - [Our Chromebook Tutorial, Amazon Removes Some Email Functionality from Alexa, a Radio App for Your Apple Watch and More (Episode 156) (Part 2) (2021)](#presentation-our-chromebook-tutorial-amazon-removes-some-email-functionality-from-alexa-a-radio-app-for-your-apple-watch-and-more-episode-156-part-2-2021)
@@ -12430,20 +13649,26 @@ Instructional technology and accessibility presentations that meet the directory
 - [An Overview and Demonstration of the English VoiceOver Voices Available on iOS (2018)](#presentation-an-overview-and-demonstration-of-the-english-voiceover-voices-available-on-ios-2018)
 - [Overview of Accessibility in Android (Year unknown)](#presentation-overview-of-accessibility-in-android-year-unknown)
 - [Overview of ANDI (Module 1) (Year unknown)](#presentation-overview-of-andi-module-1-year-unknown)
+- [An Overview of Outdoor Wayfinding Technology (Access On Episode 104) (2026)](#presentation-an-overview-of-outdoor-wayfinding-technology-access-on-episode-104-2026)
+- [An Overview of Some Accessible Games (Access On Episode 101) (2026)](#presentation-an-overview-of-some-accessible-games-access-on-episode-101-2026)
 - [The PAC 2024 Tool: a Step-by-Step Guide (2023)](#presentation-the-pac-2024-tool-a-step-by-step-guide-2023)
 - [Page Language (Module 8) (Year unknown)](#presentation-page-language-module-8-year-unknown)
 - [Page Title (Module 10) (Year unknown)](#presentation-page-title-module-10-year-unknown)
 - [Paige Connect: Bringing Traditional Braille Writers into the Digital Age (2025)](#presentation-paige-connect-bringing-traditional-braille-writers-into-the-digital-age-2025)
 - [Parcel for iOS, Know Where Your Deliveries Are and When They Will Arrive (2022)](#presentation-parcel-for-ios-know-where-your-deliveries-are-and-when-they-will-arrive-2022)
+- [Part One of Our Look at Creating Websites (Access On Episode 83) (2026)](#presentation-part-one-of-our-look-at-creating-websites-access-on-episode-83-2026)
+- [Part Two of Our Look at Creating Websites (Access On Episode 84) (2026)](#presentation-part-two-of-our-look-at-creating-websites-access-on-episode-84-2026)
 - [PDF Decision Tree for ADA Title II (Updated 2026) (2025)](#presentation-pdf-decision-tree-for-ada-title-ii-updated-2026-2025)
 - [PDF Extraction with Adobe Acrobat (New): a Step-by-Step Guide (2023)](#presentation-pdf-extraction-with-adobe-acrobat-new-a-step-by-step-guide-2023)
 - [Personalized Emojis Made Easy: Genmoji on iOS Explained (2024)](#presentation-personalized-emojis-made-easy-genmoji-on-ios-explained-2024)
+- [The Plaud NotePin, the Most Accessible Way to Learn a Language, and Smart Glasses Feedback (Access On Episode 7) (2025)](#presentation-the-plaud-notepin-the-most-accessible-way-to-learn-a-language-and-smart-glasses-feedback-access-on-episode-7-2025)
 - [Play, Learn, Braille: A Family’s Guide to Polly (2025)](#presentation-play-learn-braille-a-family-s-guide-to-polly-2025)
 - [Player Spotlight: Learn about Ben's Adaptive Gaming Setup (Year unknown)](#presentation-player-spotlight-learn-about-ben-s-adaptive-gaming-setup-year-unknown)
 - [Player Spotlight: Learn about Jake's Adaptive Gaming Setup (Year unknown)](#presentation-player-spotlight-learn-about-jake-s-adaptive-gaming-setup-year-unknown)
 - [Player Spotlight: Learn About Kevin's Adaptive Gaming Setup (Year unknown)](#presentation-player-spotlight-learn-about-kevin-s-adaptive-gaming-setup-year-unknown)
 - [Player Spotlight: Learn about Mike's Adaptive Gaming Setup (Year unknown)](#presentation-player-spotlight-learn-about-mike-s-adaptive-gaming-setup-year-unknown)
 - [Podcast Chapters for OS X: Separate Podcasts into Chapters for Easier Listening and Navigation (2016)](#presentation-podcast-chapters-for-os-x-separate-podcasts-into-chapters-for-easier-listening-and-navigation-2016)
+- [Podcasting as a Blind Person, NFB-NEWSLINE's New Android App, and Recovering a Closed Browser Tab (Access On Episode 32) (2025)](#presentation-podcasting-as-a-blind-person-nfb-newsline-s-new-android-app-and-recovering-a-closed-browser-tab-access-on-episode-32-2025)
 - [Polly: Learning Braille has Never Been More Fun! (2024)](#presentation-polly-learning-braille-has-never-been-more-fun-2024)
 - [Possible Inappropriate Use of a Figure Structure Element \| PAC 2021 \| PDF UA Compliance (2023)](#presentation-possible-inappropriate-use-of-a-figure-structure-element-pac-2021-pdf-ua-compliance-2023)
 - [Practical Podcasting: an Introduction to Our Practical Podcasting Series (2016)](#presentation-practical-podcasting-an-introduction-to-our-practical-podcasting-series-2016)
@@ -12454,10 +13679,10 @@ Instructional technology and accessibility presentations that meet the directory
 - [Prevent Document Frustration: JAWS and PDFs (2021)](#presentation-prevent-document-frustration-jaws-and-pdfs-2021)
 - [Principles of Accessibility Testing (Part 3) (2025)](#presentation-principles-of-accessibility-testing-part-3-2025)
 - [Privacy Unlocked: Advanced Tracking and Fingerprinting Protection for iOS (2023)](#presentation-privacy-unlocked-advanced-tracking-and-fingerprinting-protection-for-ios-2023)
+- [The Process of Creating a Podcast (Part 2) (2016)](#presentation-the-process-of-creating-a-podcast-part-2-2016)
 - [The Process of Creating a Podcast -- Part 3 -- Editing and Applying Effects (2016)](#presentation-the-process-of-creating-a-podcast-part-3-editing-and-applying-effects-2016)
 - [The Process of Creating a Podcast -- Part 7 (2016)](#presentation-the-process-of-creating-a-podcast-part-7-2016)
 - [The Process of Creating a Podcast -- Part 8 (2016)](#presentation-the-process-of-creating-a-podcast-part-8-2016)
-- [The Process of Creating a Podcast (Part 2) (2016)](#presentation-the-process-of-creating-a-podcast-part-2-2016)
 - [Productivity Tools in Windows 11 (Year unknown)](#presentation-productivity-tools-in-windows-11-year-unknown)
 - [Put Your Dog Care Skills to the Test with Blindfold Doggy, a Dog Ownership Simulation Game for iOS (2019)](#presentation-put-your-dog-care-skills-to-the-test-with-blindfold-doggy-a-dog-ownership-simulation-game-for-ios-2019)
 - [Put Your Mickey Ears on for Disney+ for iOS (2019)](#presentation-put-your-mickey-ears-on-for-disney-for-ios-2019)
@@ -12524,18 +13749,23 @@ Instructional technology and accessibility presentations that meet the directory
 - [Resolving Content Navigation Issues in Microsoft Word: a Practical Guide (2023)](#presentation-resolving-content-navigation-issues-in-microsoft-word-a-practical-guide-2023)
 - [Review and Demonstration of the Mantis Q40 Braille Display from APH (Episode 82) (2020)](#presentation-review-and-demonstration-of-the-mantis-q40-braille-display-from-aph-episode-82-2020)
 - [Review and Demonstration of the Samsung TU8500 Smart TV from a Blindness Perspective (Episode 43) (2020)](#presentation-review-and-demonstration-of-the-samsung-tu8500-smart-tv-from-a-blindness-perspective-episode-43-2020)
+- [A Review of iOS 27 (Access On Episode 95) (2026)](#presentation-a-review-of-ios-27-access-on-episode-95-2026)
 - [Review of the RAY-BAN META SMART GLASSES (2024)](#presentation-review-of-the-ray-ban-meta-smart-glasses-2024)
 - [The ReVision Fitness App: Let's Change the Way We Look at It! Tyler Merren's New App Is Ready for Your Workout! (2022)](#presentation-the-revision-fitness-app-let-s-change-the-way-we-look-at-it-tyler-merren-s-new-app-is-ready-for-your-workout-2022)
 - [Revisiting: How to Enable Wi-Fi Calling on Your iPhone (2021)](#presentation-revisiting-how-to-enable-wi-fi-calling-on-your-iphone-2021)
 - [Revisiting: How to Use Back Tap on iOS (2021)](#presentation-revisiting-how-to-use-back-tap-on-ios-2021)
 - [Road to the National Coding Symposium 2026: BT Code (2026)](#presentation-road-to-the-national-coding-symposium-2026-bt-code-2026)
 - [RODECaster Pro II Accessibility Walkthrough (Episode 28) (2022)](#presentation-rodecaster-pro-ii-accessibility-walkthrough-episode-28-2022)
+- [Samuel Greene from Zoom North America on Accessible Audio Recorders (Access On Episode 55) (2025)](#presentation-samuel-greene-from-zoom-north-america-on-accessible-audio-recorders-access-on-episode-55-2025)
 - [Save as a Word Document (.docx) with a Descriptive Filename (Module 1) (Year unknown)](#presentation-save-as-a-word-document-docx-with-a-descriptive-filename-module-1-year-unknown)
 - [Saving in the .pptx Format with a Descriptive Filename (Module 13) (Year unknown)](#presentation-saving-in-the-pptx-format-with-a-descriptive-filename-module-13-year-unknown)
 - [Saving in the .xlsx Format with a Descriptive Filename (Module 10) (Year unknown)](#presentation-saving-in-the-xlsx-format-with-a-descriptive-filename-module-10-year-unknown)
 - [Scan and OCR a PDF in Adobe Acrobat Pro DC (2022)](#presentation-scan-and-ocr-a-pdf-in-adobe-acrobat-pro-dc-2022)
 - [Screen Readers Simplified: Introducing the SRT Screen Reader Training Website -- Meet Co-creators Allison Mello and Max Avendano, Assistive Technology Specialists at the California School for the Blind (2023)](#presentation-screen-readers-simplified-introducing-the-srt-screen-reader-training-website-meet-co-creators-allison-mello-and-max-avendano-assistive-technology-specialists-at-the-california-school-for-the-blind-2023)
 - [Screen Recording on iOS and iPadOS: Tips and Tricks for Beginners (2023)](#presentation-screen-recording-on-ios-and-ipados-tips-and-tricks-for-beginners-2023)
+- [Scribe for Documents and When Automated Remediation Is the Right Answer (Access On Episode 13) (2025)](#presentation-scribe-for-documents-and-when-automated-remediation-is-the-right-answer-access-on-episode-13-2025)
+- [The Search for the Perfect Windows Email Client, Tech at National Convention, and Advocacy on Autonomous Vehicles (Access On Episode 30) (2025)](#presentation-the-search-for-the-perfect-windows-email-client-tech-at-national-convention-and-advocacy-on-autonomous-vehicles-access-on-episode-30-2025)
+- [Section 508 of the Rehabilitation Act: Its Provisions and How Well It Is Enforced (Access On Episode 62) (2026)](#presentation-section-508-of-the-rehabilitation-act-its-provisions-and-how-well-it-is-enforced-access-on-episode-62-2026)
 - [September 2024 program on Using Your eReader to Read Books with Third-party Apps on an iPhone (2024)](#presentation-september-2024-program-on-using-your-ereader-to-read-books-with-third-party-apps-on-an-iphone-2024)
 - [Set up an Accessible Word Template for EASY Conversion to PDF (2025)](#presentation-set-up-an-accessible-word-template-for-easy-conversion-to-pdf-2025)
 - [Set up your workspace for accessible PDFs (2026)](#presentation-set-up-your-workspace-for-accessible-pdfs-2026)
@@ -12588,9 +13818,9 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tek Talk Welcomes CEO Patrick Long of Innosearch AI to Discuss How It Enables Accessible Online Shopping, Travel Booking, and On-demand Food and Grocery Delivery (2026)](#presentation-tek-talk-welcomes-ceo-patrick-long-of-innosearch-ai-to-discuss-how-it-enables-accessible-online-shopping-travel-booking-and-on-demand-food-and-grocery-delivery-2026)
 - [Tek Talk Welcomes David Kingsbury, an Assistive Technology Instructor at the Carroll Center for the Blind, to Discuss His New Book the Fourth Edition of the Windows Screen Reader Primer: All the Basics and More (2025)](#presentation-tek-talk-welcomes-david-kingsbury-an-assistive-technology-instructor-at-the-carroll-center-for-the-blind-to-discuss-his-new-book-the-fourth-edition-of-the-windows-screen-reader-primer-all-the-basics-and-more-2025)
 - [Tek Talk Welcomes Deane Blazie, David Goldfield, and Stephen Clower to Discuss the BT Speak, a Pocket Computer for the Blind with a Braille Keyboard and Speech Output by Blazie Technologies (2024)](#presentation-tek-talk-welcomes-deane-blazie-david-goldfield-and-stephen-clower-to-discuss-the-bt-speak-a-pocket-computer-for-the-blind-with-a-braille-keyboard-and-speech-output-by-blazie-technologies-2024)
+- [Tek Talk Welcomes J.J. Meddaugh of a. T. Guys to Discuss the Hable Easy and Hable One (2025)](#presentation-tek-talk-welcomes-j-j-meddaugh-of-a-t-guys-to-discuss-the-hable-easy-and-hable-one-2025)
 - [Tek Talk Welcomes Jeff Bishop to Discuss How to Demystify the Clutter of Microsoft Edge (2025)](#presentation-tek-talk-welcomes-jeff-bishop-to-discuss-how-to-demystify-the-clutter-of-microsoft-edge-2025)
 - [Tek Talk Welcomes Jeff Bishop to Discuss Reminders and Calendaring Using Assistive Technology (2025)](#presentation-tek-talk-welcomes-jeff-bishop-to-discuss-reminders-and-calendaring-using-assistive-technology-2025)
-- [Tek Talk Welcomes J.J. Meddaugh of a. T. Guys to Discuss the Hable Easy and Hable One (2025)](#presentation-tek-talk-welcomes-j-j-meddaugh-of-a-t-guys-to-discuss-the-hable-easy-and-hable-one-2025)
 - [Tek Talk Welcomes Joe Alfonso and Kürşat Ceylan of WeWALK to Discuss Its WeWALK Smart Cane 2. We Encourage Participants to Attend the Recording to Learn About This Product and to Ask Questions (2024)](#presentation-tek-talk-welcomes-joe-alfonso-and-k-r-at-ceylan-of-wewalk-to-discuss-its-wewalk-smart-cane-2-we-encourage-participants-to-attend-the-recording-to-learn-about-this-product-and-to-ask-questions-2024)
 - [Tek Talk Welcomes Joel Zimba and Rachel Ramos, HumanWare Product Specialists, to Discuss the New BrailleNote Evolve (2026)](#presentation-tek-talk-welcomes-joel-zimba-and-rachel-ramos-humanware-product-specialists-to-discuss-the-new-braillenote-evolve-2026)
 - [Tek Talk Welcomes Matthew Horspool, General Manager at the Braillists Foundation, to Discuss Connecting a Braille Display (2024)](#presentation-tek-talk-welcomes-matthew-horspool-general-manager-at-the-braillists-foundation-to-discuss-connecting-a-braille-display-2024)
@@ -12614,6 +13844,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Tidy up Instantly: the Mac Shortcut You Didn't Know You Needed (2025)](#presentation-tidy-up-instantly-the-mac-shortcut-you-didn-t-know-you-needed-2025)
 - [Tiera Confident Independent Navigation with AI (2026)](#presentation-tiera-confident-independent-navigation-with-ai-2026)
 - [Tips for accessible virtual meetings: At a glance (Year unknown)](#presentation-tips-for-accessible-virtual-meetings-at-a-glance-year-unknown)
+- [Tips for Creating Well Formatted Microsoft Word Documents (Access On Episode 78) (2026)](#presentation-tips-for-creating-well-formatted-microsoft-word-documents-access-on-episode-78-2026)
+- [Tips on Advocating for Better Technology Outcomes, and a Look at the Smart Glasses Market (Access On Episode 49) (2025)](#presentation-tips-on-advocating-for-better-technology-outcomes-and-a-look-at-the-smart-glasses-market-access-on-episode-49-2025)
 - [Toggle Between Adobe Acrobat Versions: a Simple Guide (2023)](#presentation-toggle-between-adobe-acrobat-versions-a-simple-guide-2023)
 - [Tools for Testing Color Contrast Ratios (2023)](#presentation-tools-for-testing-color-contrast-ratios-2023)
 - [Tools You Can Use: BlindShell Classic 3 (2025)](#presentation-tools-you-can-use-blindshell-classic-3-2025)
@@ -12654,6 +13886,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Use Track Changes and Comments to Revise Word Documents with JAWS (2026)](#presentation-use-track-changes-and-comments-to-revise-word-documents-with-jaws-2026)
 - [Using a Theme in PowerPoint (2022)](#presentation-using-a-theme-in-powerpoint-2022)
 - [Using Accessible Media with Students who are Blind or Low Vision (2021)](#presentation-using-accessible-media-with-students-who-are-blind-or-low-vision-2021)
+- [Using AI to Improve Productivity on the Job (Access On Episode 63) (2026)](#presentation-using-ai-to-improve-productivity-on-the-job-access-on-episode-63-2026)
 - [Using BARD on Advanced Search with the catalog (2024)](#presentation-using-bard-on-advanced-search-with-the-catalog-2024)
 - [Using BARD on the HIMS SensePlayer (2024)](#presentation-using-bard-on-the-hims-senseplayer-2024)
 - [Using BARD on Your Smart Speaker: A Demonstration (2024)](#presentation-using-bard-on-your-smart-speaker-a-demonstration-2024)
@@ -12666,6 +13899,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Using Microsoft Dynamics with a Screen Reader (Year unknown)](#presentation-using-microsoft-dynamics-with-a-screen-reader-year-unknown)
 - [Using Narrator with the Numeric Keypad: At a Glance (Year unknown)](#presentation-using-narrator-with-the-numeric-keypad-at-a-glance-year-unknown)
 - [Using PowerPoint with JAWS (2020)](#presentation-using-powerpoint-with-jaws-2020)
+- [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
 - [Using Super Agent for Safari on iOS (2022)](#presentation-using-super-agent-for-safari-on-ios-2022)
 - [Using the Audio Player in BARD Express: A Demonstration (2024)](#presentation-using-the-audio-player-in-bard-express-a-demonstration-2024)
 - [Using the Find Utility of BARD Express (2025)](#presentation-using-the-find-utility-of-bard-express-2025)
@@ -12681,12 +13915,13 @@ Instructional technology and accessibility presentations that meet the directory
 - [Visual contrast in video games (Year unknown)](#presentation-visual-contrast-in-video-games-year-unknown)
 - [Voice over Karaoke on the Apple Music App? Kind of, Sort of, in a Way. Demonstration of the Lyrics Feature with VoiceOver. (2021)](#presentation-voice-over-karaoke-on-the-apple-music-app-kind-of-sort-of-in-a-way-demonstration-of-the-lyrics-feature-with-voiceover-2021)
 - [A Walk-Through and Demo of Dark Defender for Mac (2017)](#presentation-a-walk-through-and-demo-of-dark-defender-for-mac-2017)
-- [A Walkthrough and Demonstration of Bible Gateway for iOS (2017)](#presentation-a-walkthrough-and-demonstration-of-bible-gateway-for-ios-2017)
 - [A Walk-Through and Demonstration of Dropbox for iOS (2016)](#presentation-a-walk-through-and-demonstration-of-dropbox-for-ios-2016)
+- [A Walkthrough and Demonstration of Bible Gateway for iOS (2017)](#presentation-a-walkthrough-and-demonstration-of-bible-gateway-for-ios-2017)
 - [A Walkthrough of Connecting the Braille Actilino Smart Braille Display to an iOS Device (2017)](#presentation-a-walkthrough-of-connecting-the-braille-actilino-smart-braille-display-to-an-ios-device-2017)
 - [A Walkthrough of Mindfulness Bell for iOS (2022)](#presentation-a-walkthrough-of-mindfulness-bell-for-ios-2022)
 - [A Walkthrough of Sleep Cycle Alarm Clock for iOS (2018)](#presentation-a-walkthrough-of-sleep-cycle-alarm-clock-for-ios-2018)
 - [Want a Cookie While Blindfolded? If So, This Is the Game for You (2018)](#presentation-want-a-cookie-while-blindfolded-if-so-this-is-the-game-for-you-2018)
+- [We're with U Coming This Saturday, a Comprehensive Review of Fantastical for iOS, What's Your Favourite Food Delivery Service and Why (Episode 173) (2022)](#presentation-we-re-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-what-s-your-favourite-food-delivery-service-and-why-episode-173-2022)
 - [Web Accessibility (Accessible University July 2024 edition) (2024)](#presentation-web-accessibility-accessible-university-july-2024-edition-2024)
 - [Web Accessibility Perspectives: Clear Layout and Design (2019)](#presentation-web-accessibility-perspectives-clear-layout-and-design-2019)
 - [Web Accessibility Perspectives: Colors with Good Contrast (2019)](#presentation-web-accessibility-perspectives-colors-with-good-contrast-2019)
@@ -12699,8 +13934,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Web Accessibility Perspectives: Understandable Content (2019)](#presentation-web-accessibility-perspectives-understandable-content-2019)
 - [Web Accessibility Perspectives: Video Captions (2019)](#presentation-web-accessibility-perspectives-video-captions-2019)
 - [Web Accessibility Tools (2022)](#presentation-web-accessibility-tools-2019)
+- [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
 - [Welcome to SSB! (2024)](#presentation-welcome-to-ssb-2024)
-- [We're with U Coming This Saturday, a Comprehensive Review of Fantastical for iOS, What's Your Favourite Food Delivery Service and Why (Episode 173) (2022)](#presentation-we-re-with-u-coming-this-saturday-a-comprehensive-review-of-fantastical-for-ios-what-s-your-favourite-food-delivery-service-and-why-episode-173-2022)
 - [Whaaaat? Using Made for iPhone Hearing Aids from a VoiceOver Users Perspe.... Whaaaaat? (2019)](#presentation-whaaaat-using-made-for-iphone-hearing-aids-from-a-voiceover-users-perspe-whaaaaat-2019)
 - [What Are Headings and Why Do I Need Them? (2022)](#presentation-what-are-headings-and-why-do-i-need-them-2022)
 - [What Are PDF Tags? (2022)](#presentation-what-are-pdf-tags-2022)
@@ -12712,19 +13947,21 @@ Instructional technology and accessibility presentations that meet the directory
 - [What's New in iOS 26 (2025)](#presentation-what-s-new-in-ios-26-2025)
 - [What's New in iOS 26 Accessibility (2025)](#presentation-what-s-new-in-ios-26-accessibility-2025)
 - [What’s new with JAWS, ZoomText and Fusion in 2023? (2022)](#presentation-what-s-new-with-jaws-zoomtext-and-fusion-in-2023-2022)
+- [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
 - [When the iPhone Itch Comes Calling: Upgrade or Not? Plus, iPhone101/QuickByte: Battery Health, Peak Performance and Optimizing Battery Charging (2022)](#presentation-when-the-iphone-itch-comes-calling-upgrade-or-not-plus-iphone101-quickbyte-battery-health-peak-performance-and-optimizing-battery-charging-2022)
 - [Where Is ART and How Do I Use It? (Year unknown)](#presentation-where-is-art-and-how-do-i-use-it-year-unknown)
 - [Why I Left Skool.com: Building a Truly Accessible LMS for My Community (2025)](#presentation-why-i-left-skool-com-building-a-truly-accessible-lms-for-my-community-2025)
 - [Widget Annotation Not Nested Inside a Form Structure Element \| PAC 2021 Error \|PDF UA Compliance (2023)](#presentation-widget-annotation-not-nested-inside-a-form-structure-element-pac-2021-error-pdf-ua-compliance-2023)
 - [WikiTrip: VoiceOver-Accessible Wikipedia-Powered Audio Guide for Road Trips on iOS (2026)](#presentation-wikitrip-voiceover-accessible-wikipedia-powered-audio-guide-for-road-trips-on-ios-2026)
+- [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 - [World Champion Lex Gillette -- the Journeyman, and Inspiring Young Athlete, Mitch Smedley -- the Apprentice, Talk Olympics, Goals and Having a Vision (2019)](#presentation-world-champion-lex-gillette-the-journeyman-and-inspiring-young-athlete-mitch-smedley-the-apprentice-talk-olympics-goals-and-having-a-vision-2019)
 - [Xbox Accessibility Guidelines -- At a Glance (Year unknown)](#presentation-xbox-accessibility-guidelines-at-a-glance-year-unknown)
-- [Xbox Adaptive Controller: How to Remap Joystick Buttons (Year unknown)](#presentation-xbox-adaptive-controller-how-to-remap-joystick-buttons-year-unknown)
 - [Xbox Adaptive Controller User Guide: Advanced functionalities (Year unknown)](#presentation-xbox-adaptive-controller-user-guide-advanced-functionalities-year-unknown)
 - [Xbox Adaptive Controller User Guide: Customization with the Xbox Accessories App (Year unknown)](#presentation-xbox-adaptive-controller-user-guide-customization-with-the-xbox-accessories-app-year-unknown)
 - [Xbox Adaptive Controller User Guide: Getting Started (Year unknown)](#presentation-xbox-adaptive-controller-user-guide-getting-started-year-unknown)
 - [Xbox Adaptive Controller User Guide: Using External Buttons (Year unknown)](#presentation-xbox-adaptive-controller-user-guide-using-external-buttons-year-unknown)
 - [Xbox Adaptive Controller User Guide: Using External Joysticks (Year unknown)](#presentation-xbox-adaptive-controller-user-guide-using-external-joysticks-year-unknown)
+- [Xbox Adaptive Controller: How to Remap Joystick Buttons (Year unknown)](#presentation-xbox-adaptive-controller-how-to-remap-joystick-buttons-year-unknown)
 - [XPress Yourself in New Ways with the Animoji Feature ON the iPhone X (2018)](#presentation-xpress-yourself-in-new-ways-with-the-animoji-feature-on-the-iphone-x-2018)
 - [Zoom H1essential Accessible Voice Recorder: Button Layout and Audio Demo (2024)](#presentation-zoom-h1essential-accessible-voice-recorder-button-layout-and-audio-demo-2024)
 - [Zoom H1Essential Review and Demonstration (Episode 40) (2024)](#presentation-zoom-h1essential-review-and-demonstration-episode-40-2024)
