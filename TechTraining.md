@@ -1,6 +1,6 @@
 ---
 title: Tech Training
-subtitle: "A Directory of 1,237 Free Video and Audio Presentations Teaching Topics on Technology and Access"
+subtitle: "A Directory of 1,241 Free Video and Audio Presentations Teaching Topics on Technology and Access"
 description: "A free directory of audio and video presentations for learning about technology and accessibility, each linking straight to the recording."
 author: "Jamal Mazrui"
 lang: en-US
@@ -12,7 +12,7 @@ license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 Tech Training is a free directory of audiovisual presentations for learning about technology and accessibility. Some people prefer to learn technology from demonstrations, webinars, podcasts, and other audio or video presentations rather than from electronic text alone; that preference inspired this project. Extensive collaboration between **Jamal Mazrui and ChatGPT** was used to search public sources, review and organize candidates, remove duplicates and material that was mainly promotional or noninstructional, and assemble the strongest results into one directory.
 
-The current release, dated 17 December 2026, contains **1237 unique presentations in 20 topic categories**. A presentation title links directly to the audio or video file, or to the actual free public presentation on a media host such as YouTube; none required a sign-in when the directory was assembled. Entries with a known year are from 2016 or later. For 151 entries the year could not be confirmed, and their titles say "Year unknown" in its place.
+The current release, dated 21 December 2026, contains **1241 unique presentations in 20 topic categories**. A presentation title links directly to the audio or video file, or to the actual free public presentation on a media host such as YouTube; none required a sign-in when the directory was assembled. Entries with a known year are from 2016 or later. For 151 entries the year could not be confirmed, and their titles say "Year unknown" in its place.
 
 The directory also comes as TechTraining, a database included with [DbDo](https://github.com/JamalMazrui/DbDo), a free database program designed for screen reader users. There, one key plays a presentation, several can be marked and played as a list, and the presentations can be sorted by length or filtered by topic.
 
@@ -38,7 +38,7 @@ In this directory, a **source** is the person, organization, project, or publish
 - Jonathan Mosen (16)
 - Microsoft (57)
 - Minnesota STAR Program (2)
-- National Federation of the Blind (78)
+- National Federation of the Blind (82)
 - National Library Service for the Blind and Print Disabled (30)
 - U.S. General Services Administration (61)
 - University of Washington (12)
@@ -61,17 +61,17 @@ The purpose of Tech Training is to make useful technology and accessibility inst
 - [Apple Watch, TV, HomePod, and AirPods (39)](#apple-watch-tv-homepod-and-airpods)
 - [Assistive Technology Devices (19)](#assistive-technology-devices)
 - [Audio, Music, and Recording (77)](#audio-music-and-recording)
-- [Braille, Reading, and OCR (59)](#braille-reading-and-ocr)
+- [Braille, Reading, and OCR (60)](#braille-reading-and-ocr)
 - [Gaming Accessibility (35)](#gaming-accessibility)
-- [iPhone and iPad: Apps and Everyday Tasks (257)](#iphone-and-ipad-apps-and-everyday-tasks)
-- [iPhone and iPad: VoiceOver and System Features (85)](#iphone-and-ipad-voiceover-and-system-features)
+- [iPhone and iPad: Apps and Everyday Tasks (258)](#iphone-and-ipad-apps-and-everyday-tasks)
+- [iPhone and iPad: VoiceOver and System Features (86)](#iphone-and-ipad-voiceover-and-system-features)
 - [Mac Accessibility (33)](#mac-accessibility)
 - [Microsoft Office: Excel and Other Office Apps (24)](#microsoft-office-excel-and-other-office-apps)
 - [Microsoft Office: PowerPoint (35)](#microsoft-office-powerpoint)
 - [Microsoft Office: Word (33)](#microsoft-office-word)
 - [Navigation and Transportation (29)](#navigation-and-transportation)
 - [Screen Readers and Magnification (120)](#screen-readers-and-magnification)
-- [Smart Home and Consumer Technology (18)](#smart-home-and-consumer-technology)
+- [Smart Home and Consumer Technology (19)](#smart-home-and-consumer-technology)
 - [Technology Basics and Productivity (16)](#technology-basics-and-productivity)
 - [Web Accessibility and Development (57)](#web-accessibility-and-development)
 - [Miscellaneous (73)](#miscellaneous)
@@ -84,8 +84,8 @@ The purpose of Tech Training is to make useful technology and accessibility inst
 
 ## By the Numbers {#by-the-numbers}
 
-- 1,237 presentations; the largest category is iPhone and iPad: Apps and Everyday Tasks, with 257 (21%).
-- Of the 820 with a known length, half run 14 minutes or less.
+- 1,241 presentations; the largest category is iPhone and iPad: Apps and Everyday Tasks, with 258 (21%).
+- Of the 824 with a known length, half run 14 minutes or less.
 - The largest source is AppleVis, with 383 presentations.
 
 ## Accessible Documents and PDFs (191) {#accessible-documents-and-pdfs}
@@ -2768,7 +2768,7 @@ Training on accessible audio, music, recording, podcasting, multimedia, captioni
 
 **Source:** [The Blind Podmaker](https://the-blind-podmaker.pinecast.co/)
 
-## Braille, Reading, and OCR (59) {#braille-reading-and-ocr}
+## Braille, Reading, and OCR (60) {#braille-reading-and-ocr}
 
 Training on braille, accessible reading, optical character recognition, electronic books, and related literacy technologies.
 
@@ -3300,6 +3300,16 @@ Training on braille, accessible reading, optical character recognition, electron
 
 **Source:** [National Library Service for the Blind and Print Disabled](https://www.loc.gov/nls/news-and-updates/that-all-may-eread/)
 
+### [What's New with NLS, Including Newsline and the Digital Book Player (2021)](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-22-21_Technology.m4a) {#presentation-whats-new-with-nls-including-newsline-and-the-digital-book-player-2021}
+
+**Description:** A class for blind seniors on what is new from the National Library Service, including Newsline and its digital book player.
+
+**Length:** 1 hour
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Source:** [National Federation of the Blind](https://seniors.nfb.org/archived-senior-retreats)
+
 ## Gaming Accessibility (35) {#gaming-accessibility}
 
 Training on accessible games, gaming technologies, and techniques for making or using games with disabilities.
@@ -3566,7 +3576,7 @@ Training on accessible games, gaming technologies, and techniques for making or 
 
 **Source:** [Microsoft](https://www.youtube.com/watch?v=uroBr_EKAy8)
 
-## iPhone and iPad: Apps and Everyday Tasks (257) {#iphone-and-ipad-apps-and-everyday-tasks}
+## iPhone and iPad: Apps and Everyday Tasks (258) {#iphone-and-ipad-apps-and-everyday-tasks}
 
 Training on accessible iPhone and iPad apps and practical tasks that extend beyond core VoiceOver operation.
 
@@ -3945,6 +3955,16 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 **Length:** 11 min
 
 **Source:** [AppleVis](https://applevis.com/podcasts/getting-around-indoors-clew-ios)
+
+### [Grocery Shopping with Instacart and Walmart (2021)](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-21-21_Technology.m4a) {#presentation-grocery-shopping-with-instacart-and-walmart-2021}
+
+**Description:** A class for blind seniors on living independently by shopping for groceries with the Instacart and Walmart apps.
+
+**Length:** 1 hour 1 min
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Source:** [National Federation of the Blind](https://seniors.nfb.org/archived-senior-retreats)
 
 ### [How to Access and Use the Back Button Menu on iOS (2020)](https://www.applevis.com/sites/default/files/podcasts/AppleVisPodcast1345.mp3) {#presentation-how-to-access-and-use-the-back-button-menu-on-ios-2020}
 
@@ -5616,9 +5636,19 @@ Training on accessible iPhone and iPad apps and practical tasks that extend beyo
 
 **Source:** [Blind Abilities](https://blindabilities.com/?p=7441)
 
-## iPhone and iPad: VoiceOver and System Features (85) {#iphone-and-ipad-voiceover-and-system-features}
+## iPhone and iPad: VoiceOver and System Features (86) {#iphone-and-ipad-voiceover-and-system-features}
 
 Training on VoiceOver and built-in iPhone and iPad accessibility features, gestures, commands, settings, and navigation.
+
+### [Accessibility Settings and the Value of Siri (2021)](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-23-21_Technology.m4a) {#presentation-accessibility-settings-and-the-value-of-siri-2021}
+
+**Description:** A class for blind seniors on a device's accessibility settings and on what Siri can do for them.
+
+**Length:** 1 hour 49 min
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Source:** [National Federation of the Blind](https://seniors.nfb.org/archived-senior-retreats)
 
 ### [Assigning a Braille Keyboard Command, and a Workaround for a Braille Screen Input Bug (Access On Episode 43) (2025)](https://pinecast.com/listen/c511c09c-0f32-4960-ba35-f0a0a296ce95.mp3?source=rss&ext=asset.mp3) {#presentation-assigning-a-braille-keyboard-command-and-a-workaround-for-a-braille-screen-input-bug-access-on-episode-43-2025}
 
@@ -8425,7 +8455,7 @@ Training on screen readers, screen magnifiers, and related techniques for nonvis
 
 **Source:** [American Printing House for the Blind](https://www.aph.org/webinars/)
 
-## Smart Home and Consumer Technology (18) {#smart-home-and-consumer-technology}
+## Smart Home and Consumer Technology (19) {#smart-home-and-consumer-technology}
 
 Training on accessible smart-home devices, consumer electronics, voice assistants, and related technologies.
 
@@ -8520,6 +8550,16 @@ Training on accessible smart-home devices, consumer electronics, voice assistant
 ### [Exploring Technology Webinar 6 - In the Kitchen (Year unknown)](https://www.youtube.com/watch?v=JVODmlqHGw8) {#presentation-exploring-technology-webinar-6-in-the-kitchen-year-unknown}
 
 **Source:** [Vision Australia](https://visionaustralia.org/technology-products/resources/webinars)
+
+### [Having Fun with Alexa (2021)](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-24-21_Technology.m4a) {#presentation-having-fun-with-alexa-2021}
+
+**Description:** A class for blind seniors on enjoying and making use of Amazon's Alexa voice assistant.
+
+**Length:** 59 min
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Source:** [National Federation of the Blind](https://seniors.nfb.org/archived-senior-retreats)
 
 ### [How to Add Apple Music to an Amazon Echo Device (2019)](https://applevis.com/sites/default/files/podcasts/AppleVisPodcast1198.mp3) {#presentation-how-to-add-apple-music-to-an-amazon-echo-device-2019}
 
@@ -10394,6 +10434,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [A Demonstration of Using the Eclipse Integrated Development Environment with VoiceOver on macOS](#presentation-a-demonstration-of-using-the-eclipse-integrated-development-environment-with-voiceover-on-macos-2021)
 - [Accessibility for Web Content Authors](#presentation-accessibility-for-web-content-authors-2021)
 - [Accessibility in Web-Based Multimedia](#presentation-accessibility-in-web-based-multimedia-2021)
+- [Accessibility Settings and the Value of Siri](#presentation-accessibility-settings-and-the-value-of-siri-2021)
 - [Alternatives to PDF](#presentation-alternatives-to-pdf-2019)
 - [Apple AirTag; Checking the Current Battery Level and Replacing a Battery](#presentation-apple-airtag-checking-the-current-battery-level-and-replacing-a-battery-2021)
 - [Apple AirTag; Initial Setup](#presentation-apple-airtag-initial-setup-2021)
@@ -10417,6 +10458,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Get Rolling with DeyesFree for Apple Watch](#presentation-get-rolling-with-deyesfree-for-apple-watch-2021)
 - [Get Savings with GoodRx: Prescription Coupons for iOS](#presentation-get-savings-with-goodrx-prescription-coupons-for-ios-2021)
 - [Getting Started with Audacity (Episode 5)](#presentation-getting-started-with-audacity-episode-5-2021)
+- [Grocery Shopping with Instacart and Walmart](#presentation-grocery-shopping-with-instacart-and-walmart-2021)
+- [Having Fun with Alexa](#presentation-having-fun-with-alexa-2021)
 - [How to Add Recovery Contact for Recovery Assistance on iOS](#presentation-how-to-add-recovery-contact-for-recovery-assistance-on-ios-2021)
 - [How to Automatically Delete Messages on iOS, iPadOS, and macOS](#presentation-how-to-automatically-delete-messages-on-ios-ipados-and-macos-2021)
 - [How to Automatically Deny App Tracking Requests in iOS and iPadOS](#presentation-how-to-automatically-deny-app-tracking-requests-in-ios-and-ipados-2021)
@@ -10501,6 +10544,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Using Accessible Media with Students who are Blind or Low Vision](#presentation-using-accessible-media-with-students-who-are-blind-or-low-vision-2021)
 - [Voice over Karaoke on the Apple Music App? Kind of, Sort of, in a Way. Demonstration of the Lyrics Feature with VoiceOver.](#presentation-voice-over-karaoke-on-the-apple-music-app-kind-of-sort-of-in-a-way-demonstration-of-the-lyrics-feature-with-voiceover-2021)
 - [What's New in iOS 14.5: New Siri Voices](#presentation-what-s-new-in-ios-14-5-new-siri-voices-2021)
+- [What's New with NLS, Including Newsline and the Digital Book Player](#presentation-whats-new-with-nls-including-newsline-and-the-digital-book-player-2021)
 - [Zoom PodTrak P4 Demonstration (Episode 13)](#presentation-zoom-podtrak-p4-demonstration-episode-13-2021)
 - [ZoomText: Web Browsing Tips for Students and Teachers](#presentation-zoomtext-web-browsing-tips-for-students-and-teachers-2021)
 
@@ -12085,6 +12129,7 @@ Instructional technology and accessibility presentations that meet the directory
 ### National Federation of the Blind
 
 - [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
+- [Accessibility Settings and the Value of Siri (2021)](#presentation-accessibility-settings-and-the-value-of-siri-2021)
 - [Accessibility Testing Demonstrations (Part 4) (2025)](#presentation-accessibility-testing-demonstrations-part-4-2025)
 - [Accessible Kitchen Appliances, and the Google and Aira AI Visual Interpretation Pilot (Access On Episode 27) (2025)](#presentation-accessible-kitchen-appliances-and-the-google-and-aira-ai-visual-interpretation-pilot-access-on-episode-27-2025)
 - [Accessible Online Shopping (Access On Episode 53) (2025)](#presentation-accessible-online-shopping-access-on-episode-53-2025)
@@ -12099,6 +12144,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Audiom Accessible Maps, Facebook Accessibility Fixes, and Learning a Language (Access On Episode 10) (2025)](#presentation-audiom-accessible-maps-facebook-accessibility-fixes-and-learning-a-language-access-on-episode-10-2025)
 - [Beginning Our Series on the Smart Home (Access On Episode 71) (2026)](#presentation-beginning-our-series-on-the-smart-home-access-on-episode-71-2026)
 - [BlindShell Classic 3 Review (Access On Episode 103) (2026)](#presentation-blindshell-classic-3-review-access-on-episode-103-2026)
+- [Grocery Shopping with Instacart and Walmart (2021)](#presentation-grocery-shopping-with-instacart-and-walmart-2021)
+- [Having Fun with Alexa (2021)](#presentation-having-fun-with-alexa-2021)
 - [The BrailleNote Evolve from HumanWare (Access On Episode 80) (2026)](#presentation-the-braillenote-evolve-from-humanware-access-on-episode-80-2026)
 - [The Cadence Tactile Graphics Tablet from Tactile Engineering (Access On Episode 105) (2026)](#presentation-the-cadence-tactile-graphics-tablet-from-tactile-engineering-access-on-episode-105-2026)
 - [Choosing the Earbuds That Are Right for You, Gmail Sign-In Changes, and Amazon Upgrades Alexa (Access On Episode 15) (2025)](#presentation-choosing-the-earbuds-that-are-right-for-you-gmail-sign-in-changes-and-amazon-upgrades-alexa-access-on-episode-15-2025)
@@ -12160,6 +12207,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Using Principles of Structured Discovery When Learning Technology (Access On Episode 90) (2026)](#presentation-using-principles-of-structured-discovery-when-learning-technology-access-on-episode-90-2026)
 - [Welcome to Access On, and AI to Help You Use Your Technology (Access On Episode 1) (2024)](#presentation-welcome-to-access-on-and-ai-to-help-you-use-your-technology-access-on-episode-1-2024)
 - [What's New in iOS 26 (2025)](#presentation-what-s-new-in-ios-26-2025)
+- [What's New with NLS, Including Newsline and the Digital Book Player (2021)](#presentation-whats-new-with-nls-including-newsline-and-the-digital-book-player-2021)
 - [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
 - [Working with Webex Online Meetings, the NFB and Innosearch Partnership, and DecTalk on an iPhone (Access On Episode 26) (2025)](#presentation-working-with-webex-online-meetings-the-nfb-and-innosearch-partnership-and-dectalk-on-an-iphone-access-on-episode-26-2025)
 
@@ -12542,6 +12590,13 @@ Instructional technology and accessibility presentations that meet the directory
 
 ## Appendix D: Presentations by Series
 
+### 2021 NFB Seniors Division Virtual Senior Retreat
+
+- [Accessibility Settings and the Value of Siri (2021)](#presentation-accessibility-settings-and-the-value-of-siri-2021)
+- [Grocery Shopping with Instacart and Walmart (2021)](#presentation-grocery-shopping-with-instacart-and-walmart-2021)
+- [Having Fun with Alexa (2021)](#presentation-having-fun-with-alexa-2021)
+- [What's New with NLS, Including Newsline and the Digital Book Player (2021)](#presentation-whats-new-with-nls-including-newsline-and-the-digital-book-player-2021)
+
 ### Access On
 
 - [Access On Live from the NFB National Convention, and JAWS Licensing Explained (Access On Episode 36) (2025)](#presentation-access-on-live-from-the-nfb-national-convention-and-jaws-licensing-explained-access-on-episode-36-2025)
@@ -12757,6 +12812,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [Accessibility in Web-Based Multimedia (2021)](#presentation-accessibility-in-web-based-multimedia-2021)
 - [Accessibility Insights for Windows - Color Contrast Analyzer (Year unknown)](#presentation-accessibility-insights-for-windows-color-contrast-analyzer-year-unknown)
 - [Accessibility Services and the Android Accessibility Model (Year unknown)](#presentation-accessibility-services-and-the-android-accessibility-model-year-unknown)
+- [Accessibility Settings and the Value of Siri (2021)](#presentation-accessibility-settings-and-the-value-of-siri-2021)
 - [Accessibility settings menu in Xbox app on PC (Year unknown)](#presentation-accessibility-settings-menu-in-xbox-app-on-pc-year-unknown)
 - [Accessibility Testing Demonstrations (Part 4) (2025)](#presentation-accessibility-testing-demonstrations-part-4-2025)
 - [Accessible Animation: At a Glance (Year unknown)](#presentation-accessible-animation-at-a-glance-year-unknown)
@@ -12792,6 +12848,8 @@ Instructional technology and accessibility presentations that meet the directory
 - [Alexa with Amazon Music VS. Siri with Apple Music (2016)](#presentation-alexa-with-amazon-music-vs-siri-with-apple-music-2016)
 - [All the News About NFB-NEWSLINE (Access On Episode 98) (2026)](#presentation-all-the-news-about-nfb-newsline-access-on-episode-98-2026)
 - [Ally from Envision, Using the Thunderbird Email Client with a Screen Reader, and Accessibility Across Meta Products (Access On Episode 5) (2024)](#presentation-ally-from-envision-using-the-thunderbird-email-client-with-a-screen-reader-and-accessibility-across-meta-products-access-on-episode-5-2024)
+- [Grocery Shopping with Instacart and Walmart (2021)](#presentation-grocery-shopping-with-instacart-and-walmart-2021)
+- [Having Fun with Alexa (2021)](#presentation-having-fun-with-alexa-2021)
 - [The Alt Media Files \| Accommodations for Students \| Episode 1 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-1-2025)
 - [The Alt Media Files \| Accommodations for Students \| Episode 2 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-2-2025)
 - [The Alt Media Files \| Accommodations for Students \| Episode 3 (2025)](#presentation-the-alt-media-files-accommodations-for-students-episode-3-2025)
@@ -13946,6 +14004,7 @@ Instructional technology and accessibility presentations that meet the directory
 - [What's New in iOS 14.5: New Siri Voices (2021)](#presentation-what-s-new-in-ios-14-5-new-siri-voices-2021)
 - [What's New in iOS 26 (2025)](#presentation-what-s-new-in-ios-26-2025)
 - [What's New in iOS 26 Accessibility (2025)](#presentation-what-s-new-in-ios-26-accessibility-2025)
+- [What's New with NLS, Including Newsline and the Digital Book Player (2021)](#presentation-whats-new-with-nls-including-newsline-and-the-digital-book-player-2021)
 - [What’s new with JAWS, ZoomText and Fusion in 2023? (2022)](#presentation-what-s-new-with-jaws-zoomtext-and-fusion-in-2023-2022)
 - [When AI Isn't the Right Tool, and Aira and Be My Eyes on Your PC (Access On Episode 18) (2025)](#presentation-when-ai-isn-t-the-right-tool-and-aira-and-be-my-eyes-on-your-pc-access-on-episode-18-2025)
 - [When the iPhone Itch Comes Calling: Upgrade or Not? Plus, iPhone101/QuickByte: Battery Health, Peak Performance and Optimizing Battery Charging (2022)](#presentation-when-the-iphone-itch-comes-calling-upgrade-or-not-plus-iphone101-quickbyte-battery-health-peak-performance-and-optimizing-battery-charging-2022)
